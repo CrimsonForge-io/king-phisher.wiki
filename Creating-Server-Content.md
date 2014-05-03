@@ -1,0 +1,19 @@
+The King Phisher server hosts static HTML content from the directory configured as the web_root.  It tracks users and associates them with campaigns by monitoring request parameters and using cookies.
+
+## Configuring Landing Pages
+Landing pages are HTML pages which are presented to users when they are enticed to click a link from a message.  The content of these pages can be anything from informing the user of the phishing attempt and educating them to presenting the user with a fake login page in an attempt to harvest credentials.
+
+King Phisher includes a template education landing page which is available in the [data directory](https://github.com/securestate/king-phisher/tree/master/data/server/king_phisher).
+
+When creating a new landing, page the King Phisher javascript resource ```/kp.js``` should be included in the html head tags. This resource is used to facilitate injecting dynamic javascript into pages that are served to victims.
+
+### Pages For Harvesting Credentials
+King Phisher can be used to harvest credentials as part of a social engineering attack when a user visits the page. The login page needs to be written in such a way that a username and password parameter are sent to any resource on the server via either a GET or POST request. The server will then record the values of these parameters in the campaign database.
+
+### Pages For Exploitation
+Server pages can also host any javascript including [BeEF hooks](https://github.com/beefproject/beef) which can facilitate launching browser based exploits.
+
+## Configuring The Web Root
+The King Phisher server ```require_id``` setting can be configured to only serve pages when a resource is requested with a uid that can be associated with a campaign. This helps to prevent undesired attention to the landing pages.
+
+Additinally the server setting ```vhost_directories``` can be used to divide the web root into sub-directories based on the requested VHOST. This is useful when multiple DNS entries are pointing to the same server. For example if a request is received with a VHOST of "example.com" and the ```web_root``` setting is configured to "/var/www" then "/var/www/example.com" will be used as the web root for the request.

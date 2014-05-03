@@ -5,6 +5,9 @@ The general work flow of a phishing campaign with King Phisher begins with creat
 ## Starting A Campaign
 Start the King Phisher client and from the open campaign dialog enter the campaigns name and select "New Campaign"
 
+### Configuring The Server
+The King Phisher server hosts static HTML content and tracks users by monitoring parameters in requests. Before messages are sent in a campaign, a landing page should be configured in the web root of the server.
+
 ### Creating An Email
 Once a campaign is selected, the "Send Messages" tab is used to create the email which will be sent to the targets.
 

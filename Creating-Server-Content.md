@@ -8,10 +8,10 @@ King Phisher includes a template education landing page which is available in th
 When creating a new landing page, the King Phisher javascript resource ```/kp.js``` should be included in the html head tags. This resource is used to facilitate injecting dynamic javascript (such as BeEF hooks) into pages that are served to victims. This resource can be included with a simple script tag such as ```<script src="/kp.js" type="text/javascript"></script>```.
 
 ### Pages For Harvesting Credentials
-King Phisher can be used to harvest credentials as part of a social engineering attack when a user visits the page. The login page needs to be written in such a way that a username and password parameter are sent to any resource on the server via either a GET or POST request. The server will then record the values of these parameters in the campaign database.
+King Phisher can be used to harvest credentials as part of a social engineering attack when a user visits the page. The login page needs to be written in such a way that a "username" and a "password" parameter are sent to any resource on the King Phisher server via either a GET or POST request. The server will then record the values of these parameters in the campaign database.
 
 ### Pages For Exploitation
-Server pages can also host any javascript including [BeEF hooks](https://github.com/beefproject/beef) which can facilitate launching browser based exploits.
+Server pages can also host any javascript including [BeEF hooks](https://github.com/beefproject/beef) which can facilitate launching browser based exploits. While javascript can be placed directly in any HTML content in the web root, a BeEF hook URL can be set through the client's GUI configuration dialog. By setting the BeEF hook through the King Phisher configuration, clients will load the hook on all pages which load the King Phisher javascript resource.
 
 ## Configuring The Web Root
 The King Phisher server setting ```require_id``` can be configured to true to only serve pages when a resource is requested with a uid that can be associated with a campaign. This helps to prevent undesired attention to the landing pages.

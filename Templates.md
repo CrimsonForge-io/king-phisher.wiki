@@ -52,8 +52,13 @@ client.visit_id*           | The visit_id of the visitor
 server.address             | The servers IP address
 server.hostname            | The requested VHOST name
 
-\* All client variables other than ```client.address``` require a valid identifier.  To check if these variables are available check that ```client.message_id``` is defined with ```{% if client.message_id is defined %}```.
+\* Most client variables require a valid identifier. To check if these variables are available check that ```client.message_id``` is defined with ```{% if client.message_id is defined %}```.
 
 Pages can also determine if the client is visiting the page for the first time by checking that a message_id is set and a visit_id is not set.
 
 The King Phisher server will also load all variables from the ```server.page_variables``` section of the configuration into the global name space. This allows custom templates to use variables that can be set in the server configuration file.
+
+### Autoescape Extension
+King Phisher enables the Jinja autoescape extension. This will escape characters that are placed in html templates in server pages.
+
+To disable the autoescape extension, place the desired code in a ```{% autoescape false %} {% endautoescape %}``` block.

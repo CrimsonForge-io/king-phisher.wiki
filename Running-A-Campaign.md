@@ -19,20 +19,11 @@ King Phisher accepts a list of targets defined from a CSV file.  The format of t
 #### Editing The Message HTML
 The "Edit" tab can be used to edit the template of the HTML email, use the "Preview" tab to view it rendered.  King Phisher comes with a few [email templates](https://github.com/securestate/king-phisher/tree/master/data/client/king_phisher/email_templates) which can be used to get started.
 
-Messages need to have a link for the users to click which, will take them to the web site hosted on the King Phisher server.  This link **MUST** be set to pass the ```$uid``` variable to the webserver as the ``id`` parameter. A simple link example is: ```<a href="$webserver_url?id=$uid">Click Here</a>```
+Messages need to have a link for the users to click which, will take them to the web site hosted on the King Phisher server.  This link **MUST** be set to pass the ```uid``` variable to the webserver as the ``id`` parameter. The ```url.webserver``` variable has the uid parameter already configured. A simple link example is: ```<a href=" {{ url.webserver }}">Click Here</a>```.
 
-Messages can contain variables which will be substituted when the message is sent. The following variables can be used:
+Messages can contain variables which will be substituted when the message is sent. For a list of available variables, see the [Mesage Variables](../Templates#message-variables) section.
 
-Variable Name              | Variable Value
----------------------------|---------------
-$webserver\_url            | Phishing Server URL
-$uid                       | Unique Tracking Identifier
-$first\_name               | The target's first name
-$last\_name                | The target's last name
-$company\_name             | Company Name
-$email\_address            | The target's email address
-$tracking\_dot\_url        | URL of an image used for message tracking
-$tracking\_dot\_image\_tag | The tracking image in a preformatted ```<img />``` tag
+The Jinja engine is used for formating messages.
 
 ### Sending Messages
-The "Send Messages" tab can be used to send the messages to each of the targets. Rate limiting is available through the configuration dialog.
+The "Send Messages" tab can be used to send the emails to each of the targets. Rate limiting is available through the configuration dialog.

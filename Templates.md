@@ -1,0 +1,59 @@
+King Phisher uses the [Jinja2](http://jinja.pocoo.org/) for both email and web page templates. Jinja provides a number of powerful features to create dynamic content. For a definitive references please see the Jinja [Template Designer Documentation](http://jinja.pocoo.org/docs/templates/).
+
+## Global Variables & Function
+These variables and filters are available in both email templates and web page templates.
+
+Variable Name              | Variable Value
+---------------------------|---------------
+time.local                 | Local server time
+time.utc                   | UTC time
+version                    | Version of King Phisher
+
+Functions/Filters          | Description
+---------------------------|------------
+strftime                   | Format a datetime instance such as time.local
+tomorrow                   | Adjust a datetime instance to reflect tomorrow's date
+yesterday                  | Adjust a datetime instance to reflect yesterday's date
+
+### Time Format Examples
+Print tomorrow's date:
+
+Jinja Code: ```{{ time.local|tomorrow|strftime('%A %B %d, %Y') }}```
+Output: ```Sunday May 25, 2014```
+
+## Message Variables
+The following variables are available for creating emails using the King Phisher client.
+
+Variable Name              | Variable Value
+---------------------------|---------------
+uid                        | Unique Tracking Identifier
+first\_name                | The target's first name
+last\_name                 | The target's last name
+company\_name              | Company Name
+email\_address             | The target's email address
+tracking\_dot\_image\_tag  | The tracking image in a preformatted ```<img />``` tag
+url.tracking\_dot          | URL of an image used for message tracking
+url.webserver              | Phishing Server URL with the uid paramater
+url.webserver_raw          | Phishing Server URL without any parameters
+
+## Web Page Variables
+The following variables are available for writing web pages hosted on the King Phisher server.
+
+Variable Name              | Variable Value
+---------------------------|---------------
+client.address             | The clients IP address
+client.company_name*       | The company name configured in the sent message
+client.email*              | The email address that was targetd
+client.first_name*         | The first name of the user that the message was sent to
+client.last_name*          | The last name of the user that the message was sent to
+client.is_trained*         | Whether or not the user has been trained
+client.message_id*         | The message_id of the visitor
+client.visit_id*           | The visit_id of the visitor
+server.address             | The servers IP address
+server.hostname            | The requested VHOST name
+
+\* All client variables other than ```client.address``` require a valid identifier.  To check if these variables are available check that ```client.message_id``` is defined with ```{% if client.message_id is defined %}```.
+
+Pages can also determine if the client is visiting the page for the first time by checking that a message_id is set and a visit_id is not set.
+
+The King Phisher server will also load all variables from the ```server.page_variables``` section of the configuration into the global name space. This allows custom templates to use variables that can be set in the server configuration file.

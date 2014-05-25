@@ -1,7 +1,7 @@
-Welcome to the king-phisher wiki!
+Welcome to the King Phisher wiki!
 
 # Overview
-King Phisher is a tool for testing and promoting user awareness for phishing focused attacks. King Phisher features an easy to use, yet flexible architecture allowing full control over both emails and server content.
+King Phisher is a tool for testing and promoting user awareness by simulating real world phishing attacks. It features an easy to use, yet flexible architecture allowing full control over both emails and server content.
 
 King Phisher is only to be used for legal applications when the explicit permission of the targeted organization has been obtained.
 

@@ -33,7 +33,7 @@ company\_name              | Company Name
 email\_address             | The target's email address
 tracking\_dot\_image\_tag  | The tracking image in a preformatted ```<img />``` tag
 url.tracking\_dot          | URL of an image used for message tracking
-url.webserver              | Phishing Server URL with the uid paramater
+url.webserver              | Phishing Server URL with the uid parameter
 url.webserver_raw          | Phishing Server URL without any parameters
 
 ## Web Page Variables
@@ -43,12 +43,13 @@ Variable Name              | Variable Value
 ---------------------------|---------------
 client.address             | The clients IP address
 client.company_name*       | The company name configured in the sent message
-client.email*              | The email address that was targetd
+client.email*              | The email address that was targeted
 client.first_name*         | The first name of the user that the message was sent to
 client.last_name*          | The last name of the user that the message was sent to
 client.is_trained*         | Whether or not the user has been trained
 client.message_id*         | The message_id of the visitor
-client.visit_id*           | The visit_id of the visitor
+client.visit_count*        | The number of visits for the message_id
+client.visit_id*           | The unique visit_id of the current visitor
 server.address             | The servers IP address
 server.hostname            | The requested VHOST name
 

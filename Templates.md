@@ -30,15 +30,16 @@ The following variables are available for creating emails using the King Phisher
 
 Variable Name              | Variable Value
 ---------------------------|---------------
-uid                        | Unique Tracking Identifier
-first\_name                | The target's first name
-last\_name                 | The target's last name
-company\_name              | Company Name
-email\_address             | The target's email address
-tracking\_dot\_image\_tag  | The tracking image in a preformatted ```<img />``` tag
+client.company\_name       | The target's company name
+client.email\_address      | The target's email address
+client.first\_name         | The target's first name
+client.last\_name          | The target's last name
+client.message_id          | The unique tracking identifier (this is the same as uid)
 url.tracking\_dot          | URL of an image used for message tracking
-url.webserver              | Phishing Server URL with the uid parameter
-url.webserver_raw          | Phishing Server URL without any parameters
+url.webserver              | Phishing server URL with the uid parameter
+url.webserver_raw          | Phishing server URL without any parameters
+tracking\_dot\_image\_tag  | The tracking image in a preformatted ```<img />``` tag
+uid                        | The unique tracking identifier (this is the same as client.message_id)
 
 ## Web Page Variables
 The following variables are available for writing web pages hosted on the King Phisher server.
@@ -47,7 +48,7 @@ Variable Name              | Variable Value
 ---------------------------|---------------
 client.address             | The clients IP address
 client.company_name*       | The company name configured in the sent message
-client.email*              | The email address that was targeted
+client.email_address*      | The email address that was targeted
 client.first_name*         | The first name of the user that the message was sent to
 client.last_name*          | The last name of the user that the message was sent to
 client.is_trained*         | Whether or not the user has been trained
@@ -57,7 +58,7 @@ client.visit_id*           | The unique visit_id of the current visitor
 server.address             | The servers IP address
 server.hostname            | The requested VHOST name
 
-\* Most client variables require a valid identifier. To check if these variables are available check that ```client.message_id``` is defined with ```{% if client.message_id is defined %}```.
+\* Most client variables require a valid identifier. To check if these variables are available, check that ```client.message_id``` is defined with ```{% if client.message_id is defined %}```.
 
 Pages can also determine if the client is visiting the page for the first time by checking that a message_id is set and a visit_id is not set.
 
@@ -71,6 +72,6 @@ To disable the autoescape extension, place the desired code in a ```{% autoescap
 ## Advanced Template Recipes
 **Create a formatted username**
 
-Jinja Recipe: ```DOMAIN\{{ first_name|truncate(1, True, '')|lower }}{{ last_name|lower }}```
+Jinja Recipe: ```DOMAIN\{{ client.first_name|truncate(1, True, '')|lower }}{{ client.last_name|lower }}```
 
 Example Output: ```DOMAIN\aliddle```

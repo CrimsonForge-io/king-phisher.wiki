@@ -1,19 +1,23 @@
-King Phisher uses the [Jinja2](http://jinja.pocoo.org/) for both email and web page templates. Jinja provides a number of powerful features to create dynamic content. For a definitive references please see the Jinja [Template Designer Documentation](http://jinja.pocoo.org/docs/templates/).
+King Phisher uses the [Jinja2](http://jinja.pocoo.org/) for both email and web page templates. Jinja provides a number of powerful features to create dynamic content. For a definitive reference, please see the Jinja [Template Designer Documentation](http://jinja.pocoo.org/docs/templates/).
 
 ## Global Variables & Function
 These variables and filters are available in both email templates and web page templates.
 
-Variable Name              | Variable Value
----------------------------|---------------
-time.local                 | Local server time
-time.utc                   | UTC time
-version                    | Version of King Phisher
+Variable Name           | Variable Value
+------------------------|---------------
+time.local              | Local server time
+time.utc                | UTC time
+version                 | Version of King Phisher
 
-Functions/Filters          | Description
----------------------------|------------
-strftime                   | Format a datetime instance such as time.local
-tomorrow                   | Adjust a datetime instance to reflect tomorrow's date
-yesterday                  | Adjust a datetime instance to reflect yesterday's date
+Filters                 | Description
+------------------------|------------
+strftime                | Format a datetime instance such as time.local
+tomorrow                | Adjust a datetime instance to reflect tomorrow's date
+yesterday               | Adjust a datetime instance to reflect yesterday's date
+
+Functions               | Parameters   | Description
+------------------------|--------------|------------
+random_integer          | lower, upper | Generate a pseudo-random number within the specified range
 
 ### Time Format Examples
 Print tomorrow's date:
@@ -63,3 +67,10 @@ The King Phisher server will also load all variables from the ```server.page_var
 King Phisher enables the Jinja autoescape extension. This will escape characters that are placed in html templates in server pages.
 
 To disable the autoescape extension, place the desired code in a ```{% autoescape false %} {% endautoescape %}``` block.
+
+## Advanced Template Recipes
+**Create a formatted username**
+
+Jinja Recipe: ```DOMAIN\{{ first_name|truncate(1, True, '')|lower }}{{ last_name|lower }}```
+
+Example Output: ```DOMAIN\aliddle```

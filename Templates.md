@@ -70,8 +70,25 @@ King Phisher enables the Jinja autoescape extension. This will escape characters
 To disable the autoescape extension, place the desired code in a ```{% autoescape false %} {% endautoescape %}``` block.
 
 ## Advanced Template Recipes
+**Change the domain in an email address**
+
+Jinja Recipe: ```{{ client.email | replace("gmail.com", "yahoo.com") }}```
+
+Example changes ```Alice.Liddle@gmail.com``` to ```Alice.Liddle@yahoo.com```
+
 **Create a formatted username**
 
-Jinja Recipe: ```DOMAIN\{{ client.first_name|truncate(1, True, '')|lower }}{{ client.last_name|lower }}```
+Jinja Recipe: ```DOMAIN\{{ client.first_name | truncate(1, True, '') | lower }}{{ client.last_name | lower }}```
 
 Example Output: ```DOMAIN\aliddle```
+
+**Redirect a returning user to a different URL**
+
+Jinja Recipe:
+```
+{% if client.visit_count == 1 %}
+    <meta http-equiv="refresh" content="0;url=http://google.com">
+{% else %}
+    <meta http-equiv="refresh" content="0;url=./phishing-website.html">
+{% endif %}
+```

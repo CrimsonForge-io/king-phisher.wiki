@@ -15,15 +15,21 @@ strftime                | Format a datetime instance such as time.local
 tomorrow                | Adjust a datetime instance to reflect tomorrow's date
 yesterday               | Adjust a datetime instance to reflect yesterday's date
 
-Functions               | Parameters   | Description
-------------------------|--------------|------------
-random_integer          | lower, upper | Generate a pseudo-random number within the specified range
-
 ### Time Format Examples
 Print tomorrow's date:
 
 Jinja Code: ```{{ time.local|tomorrow|strftime('%A %B %d, %Y') }}```
 Output: ```Sunday May 25, 2014```
+
+Functions               | Parameters   | Description
+------------------------|--------------|------------
+random_integer          | lower, upper | Generate a pseudo-random number within the specified range
+
+### Random Integer Example
+Print random integer as a order number:
+
+Jinja Code: ```Order number: #{{ random_integer(100,999) }}-{{ random_integer(100,999) }}-{{ random_integer(100000,999999) }}```
+Output: ```Order number: #123-123456-123456```
 
 ## Message Variables
 The following variables are available for creating emails using the King Phisher client.
@@ -40,6 +46,7 @@ url.webserver              | Phishing server URL with the uid parameter
 url.webserver_raw          | Phishing server URL without any parameters
 tracking\_dot\_image\_tag  | The tracking image in a preformatted ```<img />``` tag
 uid                        | The unique tracking identifier (this is the same as client.message_id)
+
 
 ## Web Page Variables
 The following variables are available for writing web pages hosted on the King Phisher server.

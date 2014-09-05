@@ -86,7 +86,7 @@ Example Output: ```DOMAIN\aliddle```
 
 Jinja Recipe:
 ```
-{% if client.visit_count == 1 %}
+{% if client.visit_count >= 1 %}
     <meta http-equiv="refresh" content="0;url=http://google.com">
 {% else %}
     <meta http-equiv="refresh" content="0;url=./phishing-website.html">

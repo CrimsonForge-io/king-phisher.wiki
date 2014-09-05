@@ -60,7 +60,7 @@ server.hostname            | The requested VHOST name
 
 \* Most client variables require a valid identifier. To check if these variables are available, check that ```client.message_id``` is defined with ```{% if client.message_id is defined %}```.
 
-Pages can also determine if the client is visiting the page for the first time by checking that a message_id is set and a visit_id is not set.
+Pages can also determine if the client is visiting the page for the first time by checking that ```client.visit_count``` is 1.
 
 The King Phisher server will also load all variables from the ```server.page_variables``` section of the configuration into the global name space. This allows custom templates to use variables that can be set in the server configuration file.
 
@@ -86,7 +86,7 @@ Example Output: ```DOMAIN\aliddle```
 
 Jinja Recipe:
 ```
-{% if client.visit_count >= 1 %}
+{% if client.visit_count > 1 %}
     <meta http-equiv="refresh" content="0;url=http://google.com">
 {% else %}
     <meta http-equiv="refresh" content="0;url=./phishing-website.html">

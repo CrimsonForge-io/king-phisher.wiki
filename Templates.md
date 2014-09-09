@@ -25,12 +25,6 @@ Functions               | Parameters   | Description
 ------------------------|--------------|------------
 random_integer          | lower, upper | Generate a pseudo-random number within the specified range
 
-### Random Integer Example
-Print random integer as a order number:
-
-Jinja Code: ```Order number: #{{ random_integer(100,999) }}-{{ random_integer(100,999) }}-{{ random_integer(100000,999999) }}```
-Output: ```Order number: #123-123456-123456```
-
 ## Message Variables
 The following variables are available for creating emails using the King Phisher client.
 
@@ -46,7 +40,6 @@ url.webserver              | Phishing server URL with the uid parameter
 url.webserver_raw          | Phishing server URL without any parameters
 tracking\_dot\_image\_tag  | The tracking image in a preformatted ```<img />``` tag
 uid                        | The unique tracking identifier (this is the same as client.message_id)
-
 
 ## Web Page Variables
 The following variables are available for writing web pages hosted on the King Phisher server.
@@ -77,6 +70,13 @@ King Phisher enables the Jinja autoescape extension. This will escape characters
 To disable the autoescape extension, place the desired code in a ```{% autoescape false %} {% endautoescape %}``` block.
 
 ## Advanced Template Recipes
+**Create a random order number**
+Print random integer as a order number:
+
+Jinja Code: ```Order number: #{{ random_integer(100,999) }}-{{ random_integer(100,999) }}-{{ random_integer(100000,999999) }}```
+
+Output: ```Order number: #123-123456-123456```
+
 **Change the domain in an email address**
 
 Jinja Recipe: ```{{ client.email | replace("gmail.com", "yahoo.com") }}```

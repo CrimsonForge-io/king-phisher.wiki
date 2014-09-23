@@ -15,15 +15,18 @@ strftime                | Format a datetime instance such as time.local
 tomorrow                | Adjust a datetime instance to reflect tomorrow's date
 yesterday               | Adjust a datetime instance to reflect yesterday's date
 
+Functions               | Parameters   | Description
+------------------------|--------------|------------
+random_integer          | lower, upper | Generate a pseudo-random number within the specified range
+
 ### Time Format Examples
 Print tomorrow's date:
 
 Jinja Code: ```{{ time.local|tomorrow|strftime('%A %B %d, %Y') }}```
+
 Output: ```Sunday May 25, 2014```
 
-Functions               | Parameters   | Description
-------------------------|--------------|------------
-random_integer          | lower, upper | Generate a pseudo-random number within the specified range
+[strftime.org](http://strftime.org/) is an excellent reference for directives of the strftime function.
 
 ## Message Variables
 The following variables are available for creating emails using the King Phisher client.
@@ -75,7 +78,7 @@ Print random integer as a order number:
 
 Jinja Code: ```Order number: #{{ random_integer(100,999) }}-{{ random_integer(100,999) }}-{{ random_integer(100000,999999) }}```
 
-Output: ```Order number: #123-123456-123456```
+Example Output: ```Order number: #123-123456-123456```
 
 **Change the domain in an email address**
 

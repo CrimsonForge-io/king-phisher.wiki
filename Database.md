@@ -1,0 +1,4 @@
+## SQLite
+Starting in version 0.1.6 SQLite is only supported in a limited capacity. SQLite is fully supported for all King Phisher functions, with the exceptions of automatic database upgrades. If SQLite is being used, then when a new database schema is released for King Phisher, **the old database will be incompatible**. Users will be left with the only option of deleting the old SQLite database file in order to use the newest versions. Because of this, it is highly recommended that users who desire to maintain campaign data over long periods of time use a more full featured DBMS such as PostgreSQL.
+
+The limitations of automatic database migration for SQLite is due to the lack of functionality surrounding the SQL ```ALTER TABLE``` command. More details regarding this limitation can be found on the [SQLite website](http://www.sqlite.org/omitted.html).

@@ -1,6 +1,6 @@
 King Phisher uses the [Jinja2](http://jinja.pocoo.org/) for both email and web page templates. Jinja provides a number of powerful features to create dynamic content. For a definitive reference, please see the Jinja [Template Designer Documentation](http://jinja.pocoo.org/docs/templates/).
 
-## Global Variables & Function
+## Global Variables & Functions
 These variables and filters are available in both email templates and web page templates.
 
 Variable Name           | Variable Value

@@ -1,5 +1,10 @@
 [[Home|Home]]
 
 ## Using King Phisher
+1. [[Getting Started|Getting-Started]]
 1. [[Running A Campaign|Running-A-Campaign]]
 1. [[Creating Server Content|Creating-Server-Content]]
+
+## Additional Resources
+- [[Database|Database]]
+- [[Template Files|Templates]]

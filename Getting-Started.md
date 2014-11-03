@@ -9,9 +9,19 @@ executables are available from the GitHub
 After King Phisher has been installed, the server must be started before the
 client can connect. The King Phisher client connects over SSH to the server for
 communication. The SSH service must be installed, configured and started
-independently of the provided King Phishe install script. When the client
+independently of the provided King Phisher install script. When the client
 is started it will prompt the user for credentials. These credentials are the
 same as the user would use to authenticate to the server using SSH.
+
+### SSH Keyed Authentication
+The King Phisher client will automatically use an SSH key that is available
+from the users environment. If the user has multiple SSH keys then one can be
+specified in the ```~/.king_phisher.json``` file under the
+```ssh_preferred_key``` setting like:
+```"ssh_preferred_key": "11:22:33:44:55:66:77:88:99:aa:bb:cc:dd:ee:ff:00",```
+
+The command ```ssh-add -l``` can be used to list the available keys for the
+current user.
 
 ### Database
 The server needs to be configured to with a database connection which is used

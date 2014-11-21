@@ -58,6 +58,9 @@ client.is_trained*         | Whether or not the user has been trained
 client.message_id*         | The message_id of the visitor
 client.visit_count*        | The number of visits for the message_id
 client.visit_id*           | The unique visit_id of the current visitor
+request.command            | The HTTP verb of the current request
+request.cookies            | A dictionary containing the contents of the requests cookies
+request.parameters         | A dictionary containing the requests combined GET & POST parameters
 server.address             | The servers IP address
 server.hostname            | The requested VHOST name
 

@@ -23,7 +23,7 @@ Messages need to have a link for the users to click which, will take them to the
 
 Messages can contain variables which will be substituted when the message is sent. For a list of available variables, see the [Mesage Variables](Templates#message-variables) section.
 
-The Jinja engine is used for formating messages.
+The Jinja2 engine is used for formating messages.
 
 ### Sending Messages
 The "Send Messages" tab can be used to send the emails to each of the targets. Rate limiting is available through the configuration dialog.

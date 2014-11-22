@@ -1,6 +1,6 @@
 The King Phisher server hosts HTML content from the directory configured as the web_root. It tracks users and associates them with campaigns by monitoring request parameters and using cookies.
 
-Dynamic content is supported through the powerful Jinja engine. For more information on writing dynamic HTML pages for use with King Phisher, see the [Templates](Templates) wiki page.
+Dynamic content is supported through the powerful Jinja2 template engine. For more information on writing dynamic HTML pages for use with King Phisher, see the [Templates](Templates) wiki page.
 
 ## Configuring Landing Pages
 Landing pages are HTML pages which are presented to users when they are enticed to click a link from a message. The content of these pages can be anything from informing the user of the phishing attempt and educating them to presenting the user with a fake login page in an attempt to harvest credentials.

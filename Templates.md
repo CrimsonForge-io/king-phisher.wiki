@@ -1,4 +1,4 @@
-King Phisher uses the [Jinja2](http://jinja.pocoo.org/) for both email and web page templates. Jinja provides a number of powerful features to create dynamic content. For a definitive reference, please see the Jinja [Template Designer Documentation](http://jinja.pocoo.org/docs/templates/).
+King Phisher uses the [Jinja2](http://jinja.pocoo.org/) templating language for generating dynamic content from both email and web page templates. Jinja2 provides a number of powerful features to create dynamic content. For a definitive reference, please see the Jinja2 [Template Designer Documentation](http://jinja.pocoo.org/docs/templates/).
 
 ## Global Variables & Functions
 These variables and filters are available in both email templates and web page templates.
@@ -71,7 +71,7 @@ Pages can also determine if the client is visiting the page for the first time b
 The King Phisher server will also load all variables from the ```server.page_variables``` section of the configuration into the global name space. This allows custom templates to use variables that can be set in the server configuration file.
 
 ### Autoescape Extension
-King Phisher enables the Jinja autoescape extension. This will escape characters that are placed in html templates in server pages.
+King Phisher enables the Jinja2 autoescape extension. This will escape characters that are placed in html templates in server pages.
 
 To disable the autoescape extension, place the desired code in a ```{% autoescape false %} {% endautoescape %}``` block.
 

@@ -1,5 +1,5 @@
 # Server SSL Support
-Starting in version 0.1.7 King Phisher support serving pages over SSL. This is very helpful for both security as credentials are collected as well as making the site look more legitimate. To enable SSL, both the server and client configurations need to be updated.
+Starting in version 0.1.7 King Phisher support serving pages over SSL. This is very helpful for both security as credentials are collected as well as making the site look more legitimate. To enable SSL, the server needs some configuration changes to be made.
 
 ## Server Configuration Changes
 To enable SSL the server configuration file needs to have the following settings configured:
@@ -17,8 +17,4 @@ server:
 ```
 
 ## Client Configuration Changes
-Each client using King Phisher will need to make changes to their configuration file. Open the client JSON configuration file in ```$HOME/.king_phisher.json``` and update the server_remote_port and server_use_ssl settings to reflect the values below:
-```
-    "server_remote_port": 443,
-    "server_use_ssl": true,
-```
+When the client logs in to the King Phisher server they will need to specify the HTTP port and enable SSL in the login dialog. The HTTP port will be the same value as was specified in the server's configuration file under the address section.

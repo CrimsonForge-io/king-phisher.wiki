@@ -9,3 +9,4 @@
 ## Additional Resources
 - [[Database|Database]]
 - [[Template Files|Templates]]
+- [[Updating King Phisher|Updating-King-Phisher]]

@@ -23,4 +23,4 @@ The procedure to checkout the dev branch for the first time is:
 [user@localhost king-phisher]$ sudo pip install -r requirements.txt
 ```
 
-After checking out the dev branch it can be updated using the same procedure described in the updating from git section.
+After checking out the dev branch it can be updated using the same procedure described in the updating from [[git section|Updating-King-Phisher#how-to-update-from-git]].

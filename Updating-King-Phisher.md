@@ -1,0 +1,26 @@
+# How To Update From Git
+King Phisher uses the git version control system which is also the preferred method for updating. This will update users in between stable releases.
+
+From the directory where King Phisher is installed:
+```shell
+[user@localhost king-phisher]$ git fetch origin
+[user@localhost king-phisher]$ git pull
+[user@localhost king-phisher]$ sudo pip install -r requirements.txt
+```
+
+If everything is up to date, the ```git pull``` command will exit with the message "Already up-to-date.".
+
+## Version Compatibility
+For best results, both the client and server should be updated at the same time to ensure API compatibility. If only one is updated, the client may display a dialog that the versions are incompatible if a major change has been introduced. Changes which break version compatibility exist but are not very common.
+
+## Beta Testing
+King Phisher releases it's latest stable versions to the master branch. For users that are interested in beta-testing the latest features, the dev branch can be checked out instead. Any issues found with the dev branch should be reported by opening an [issue](https://github.com/securestate/king-phisher/issues). Thank you for beta testing!
+
+The procedure to checkout the dev branch for the first time is:
+```shell
+[user@localhost king-phisher]$ git fetch origin
+[user@localhost king-phisher]$ git checkout -b dev origin/dev
+[user@localhost king-phisher]$ sudo pip install -r requirements.txt
+```
+
+After checking out the dev branch it can be updated using the same procedure described in the updating from git section.

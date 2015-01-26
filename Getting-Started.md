@@ -21,10 +21,11 @@ specified in the ```~/.king_phisher.json``` file under the
 ```"ssh_preferred_key": "11:22:33:44:55:66:77:88:99:aa:bb:cc:dd:ee:ff:00",```
 
 The command ```ssh-add -l``` can be used to list the available keys for the
-current user.
+current user. Configuring a preferred key is only necessary if the user has
+multiple SSH keys.
 
 ### Database
-The server needs to be configured to with a database connection which is used
+The server needs to be configured with a database connection which is used to
 store campaign information. Starting in version 0.1.6, postgresql is the
 recommended backend. See the [[Database Wiki Page|Database]] for more
 details.
@@ -43,7 +44,7 @@ same system as the King Phisher server, it is not necessary.
 
 ### Connecting To An SMTP Server Over SSH
 If the client has enabled the "Tunnel Over SSH" option in the configuration
-dialog then the SMTP server that is specified will be an IP address or host name
+dialog, then the SMTP server that is specified will be an IP address or host name
 that will be connected to from the SSH server. For example, if there is an SMTP
 open relay on smtp.king-phisher.lan which is only listening on the local
 interface, then the SSH server would be set to smtp.king-phisher.lan:22 and the

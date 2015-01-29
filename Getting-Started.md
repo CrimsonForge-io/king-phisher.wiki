@@ -2,7 +2,7 @@
 ## Installing King Phisher
 See the [INSTALL file](/securestate/king-phisher/blob/master/INSTALL.md) for
 instructions on setting up both the King Phisher client and server.  Windows
-executables are available from the GitHub
+executables are available for the King Phisher Client from the GitHub
 [releases page](https://github.com/securestate/king-phisher/releases).
 
 ## Post Install

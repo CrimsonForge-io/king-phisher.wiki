@@ -13,7 +13,13 @@ Filters                 | Description
 ------------------------|------------
 strftime                | Format a datetime instance such as time.local
 tomorrow                | Adjust a datetime instance to reflect tomorrow's date
+next_week               | Adjust a datetime instance to reflect next week's date
+next_month              | Adjust a datetime instance to reflect next months's date
+next_year               | Adjust a datetime instance to reflect next year's date
 yesterday               | Adjust a datetime instance to reflect yesterday's date
+last_week               | Adjust a datetime instance to reflect last week's date
+last_month              | Adjust a datetime instance to reflect last months's date
+last_year               | Adjust a datetime instance to reflect last year's date
 
 Functions               | Parameters   | Description
 ------------------------|--------------|------------

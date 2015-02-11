@@ -7,6 +7,7 @@
  - [[Server Pages With Jinja|Server-Pages-With-Jinja]]
 
 ## Additional Resources
+- [[Campaign Notifications|Campaign-Notifications]]
 - [[Database|Database]]
 - [[Template Files|Templates]]
 - [[Updating King Phisher|Updating-King-Phisher]]

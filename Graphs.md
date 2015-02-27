@@ -1,0 +1,2 @@
+# Graph Overview
+The King Phisher client utilizes [matplotlib](http://matplotlib.org/) when available to provide visual representation of campaign data in the form of various graphs. These graphs appear on the dashboard and can be created individually through the tools menu.

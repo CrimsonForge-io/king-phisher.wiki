@@ -1,5 +1,7 @@
 # Graph Overview
 The King Phisher client utilizes [matplotlib](http://matplotlib.org/) when available to provide visual representation of campaign data in the form of various graphs. These graphs appear on the dashboard and can be created individually through the tools menu.
 
-## Map Views
+## Maps With Basemap
 The King Phisher client supports showing the geographic location of client visits on map view. These maps are created with the [Matplotlib Basemap Toolkit](http://matplotlib.org/basemap/). Because of this, the basemap package is required in addition to matplotlib specifically for graphing data onto maps. Without basemap, the other graphs will still be available from matplotlib.
+
+Basemap requires [GEOS](http://trac.osgeo.org/geos/) to be installed. This package can be obtained by installing ```libgeos++-dev``` on Debian based systems (including Ubuntu and Kali) and ```geos-devel``` on Fedora. The Basemap project includes detailed documentation on how it can be [installed](http://matplotlib.org/basemap/users/installing.html#installation).

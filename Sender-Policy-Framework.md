@@ -19,3 +19,11 @@ The client can be configured to check the SPF records of the domain from which m
 | Do Not Check | Make no attempt to check SPF records                                                   |
 | Permissive   | Make sure that if records are found, the policy does not match in a failure            |
 | Strict       | Make sure that records are found and that the policy matches in either neutral or pass |
+
+## Manually Checking
+SPF records are published via DNS TXT records and can thus be manually validated using DNS querying tools such as dig. The following is an example of the King Phisher SPF record which is a simple "Deny All" (```-all```) rule.
+
+```
+[user@localhost king-phisher]$  dig txt +short king-phisher.com          
+"v=spf1 -all"
+```

@@ -13,6 +13,9 @@ If everything is up to date, the ```git pull``` command will exit with the messa
 ## Version Compatibility
 For best results, both the client and server should be updated at the same time to ensure RPC API compatibility. If only one is updated, the client may display a dialog that the versions are incompatible if a major change has been introduced. Changes which break version compatibility exist but are not very common.
 
+## Server Configuration
+After updating the server component, additional settings may be required in the configuration. The current configuration file can be validated using the command ```sudo ./KingPhisherServer --verify-config server_config.yml```. Required options that are missing from the configuration will be listed in the output. Examples of the required options can be found in the template [server configuration](https://github.com/securestate/king-phisher/blob/master/data/server/king_phisher/server_config.yml) file.
+
 ## Beta Testing
 King Phisher releases it's latest stable versions to the master branch. For users that are interested in beta-testing the latest features, the dev branch can be checked out instead. Any issues found with the dev branch should be reported by opening an [issue](https://github.com/securestate/king-phisher/issues).
 

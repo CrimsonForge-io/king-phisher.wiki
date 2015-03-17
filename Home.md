@@ -29,7 +29,8 @@ King Phisher was created out of a need for an application that would facilitate
 running multiple separate campaigns with different goals ranging from education,
 credential harvesting and so called "Drive By" attacks. King Phisher has been
 used to run campaigns ranging from hundreds of targets to tens of thousands
-of targets with ease.
+of targets with ease. It also supports sending messages with embedded images
+and determining when emails are opened with a tracking image.
 
 ### Integrated Web Server
 King Phisher uses the packaged web server that comes standard with Python making

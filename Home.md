@@ -12,14 +12,28 @@ King Phisher is only to be used for legal applications when the explicit
 permission of the targeted organization has been obtained.
 
 ## Documentation [![Documentation Status](https://readthedocs.org/projects/king-phisher/badge/?version=latest&style=flat-square)](http://king-phisher.readthedocs.org/en/latest)
-The intention of this wiki is to hold documentation useful for the users of King Phisher. Advanced users looking to modify the source code should look through the technical documentation available on [ReadTheDocs](https://king-phisher.readthedocs.org/en/latest/). Furthermore the documentation contained within this wiki is for the latest, often upcoming release of King Phisher. As such, some features may be documented and discussed within the wiki that are not yet available on the master branch. To beta test new features, please use git to check out the **dev** branch.
+The intention of this wiki is to hold documentation useful for the users of King
+Phisher. Advanced users looking to modify the source code or contribute to the
+project should look through the technical documentation available on
+[ReadTheDocs](https://king-phisher.readthedocs.org/en/latest/). Furthermore the
+documentation contained within this wiki is for the latest, often upcoming
+release of King Phisher. As such, some features may be documented and discussed
+within the wiki that are not yet available on the master branch. To beta test
+new features, please use git to check out the **dev** branch, steps on how to do
+this are available
+[here](https://github.com/securestate/king-phisher/wiki/Updating-King-Phisher#beta-testing).
 
 ## Why Use King Phisher
-### Easy Setup
-King Phisher uses a SQLite database making it easier and faster to setup with no
-dependencies on other services. Additionally King Phisher uses the packaged web
-server that comes standard with Python making configuring a separate instance
-unnecessary.
+### Fully Featured And Flexible
+King Phisher was created out of a need for an application that would facilitate
+running multiple separate campaigns with different goals ranging from education,
+credential harvesting and so called "Drive By" attacks. King Phisher has been
+used to run campaigns ranging from hundreds of targets to tens of thousands
+of targets with ease.
+
+### Integrated Web Server
+King Phisher uses the packaged web server that comes standard with Python making
+configuring a separate instance unnecessary.
 
 ### Open Source
 The Python programming language makes it possible to modify the King Phisher
@@ -31,4 +45,6 @@ they like.
 
 ### No Web Interface
 No web interface makes it more difficult for prying eyes to identify that the
-King Phisher server is being used for social engineering.
+King Phisher server is being used for social engineering. Additionally the
+lack of a web interface reduces the exposure of the King Phisher operator to
+web related vulnerabilities such as XSS.

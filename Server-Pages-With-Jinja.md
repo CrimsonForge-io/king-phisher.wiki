@@ -13,7 +13,11 @@ The following example will forward all of the request parameters to the target U
 ### Modifying CSRF Parameters
 Additional Jinja directives can be used to modify the request parameters if necessary. For example, if the target login page requires that the username and password be passed in variables that are not logged by King Phisher, they can be set in the parameters using the Jinja do extension. In the following example, the target page requires that the username be passed in the ```login_name``` variable, so the do extension is used to copy the value from ```username``` to ```login_name```. Using this, the King Phisher server will record the submitted username, and then copy the value to the ```login_name``` parameter so the target page will function.
 ```
-{% do request.parameters.update({'login_name': request.parameters['username']}) %}
+{% do
+  request.parameters.update({
+    'login_name': request.parameters['username']
+  })
+%}
 {{ make_csrf_page('https://test.king-phisher.local/vulnerable/login', request.parameters) }}
 ```
 

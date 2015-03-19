@@ -22,7 +22,7 @@ The "Edit" tab can be used to edit the template of the HTML email, use the "Prev
 
 Messages need to have a link for the users to click which, will take them to the web site hosted on the King Phisher server.  This link **MUST** be set to pass the ```uid``` variable to the webserver as the ``id`` parameter. The ```url.webserver``` variable has the uid parameter already configured. A simple link example is: ```<a href="{{ url.webserver }}">Click Here</a>```.
 
-Messages can contain variables which will be substituted when the message is sent. For a complete list of available variables, see the [Message Variables](Templates#message-variables) section.
+Messages can contain variables which will be substituted when the message is sent. For a complete list of available variables, see the [Message Variables](Templates#message-templates) section.
 
 The Jinja2 engine is used for formatting messages.
 

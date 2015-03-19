@@ -21,9 +21,9 @@ last_week               | Adjust a datetime instance to reflect last week's date
 last_month              | Adjust a datetime instance to reflect last months's date
 last_year               | Adjust a datetime instance to reflect last year's date
 
-Functions               | Parameters   | Description
-------------------------|--------------|------------
-random_integer          | lower, upper | Generate a pseudo-random number within the specified range
+Functions               | Parameters        | Description
+------------------------|-------------------|------------
+random_integer          | lower, upper      | Generate a pseudo-random number within the specified range
 
 ### Time Format Examples
 Print tomorrow's date:
@@ -34,7 +34,7 @@ Output: ```Sunday May 25, 2014```
 
 [strftime.org](http://strftime.org/) is an excellent reference for directives of the strftime function.
 
-## Message Variables
+## Message Templates
 The following variables are available for creating emails using the King Phisher client.
 
 Variable Name              | Variable Value
@@ -50,7 +50,13 @@ url.webserver_raw          | Phishing server URL without any parameters
 tracking\_dot\_image\_tag  | The tracking image in a preformatted ```<img />``` tag
 uid                        | The unique tracking identifier (this is the same as client.message_id)
 
-## Web Page Variables
+The following functions are available for creating emails using the King Phisher client.
+
+Functions               | Parameters        | Description
+------------------------|-------------------|------------
+inline_image            | path to the image | Embed an image into the message
+
+## Web Page Templates
 The following variables are available for writing web pages hosted on the King Phisher server.
 
 Variable Name              | Variable Value
@@ -76,7 +82,7 @@ Pages can also determine if the client is visiting the page for the first time b
 
 The King Phisher server will also load all variables from the ```server.page_variables``` section of the configuration into the global name space. This allows custom templates to use variables that can be set in the server configuration file.
 
-### Autoescape Extension
+## Autoescape Extension
 King Phisher enables the Jinja2 autoescape extension. This will escape characters that are placed in html templates in server pages.
 
 To disable the autoescape extension, place the desired code in a ```{% autoescape false %} {% endautoescape %}``` block.

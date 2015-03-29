@@ -49,3 +49,7 @@ No web interface makes it more difficult for prying eyes to identify that the
 King Phisher server is being used for social engineering. Additionally the
 lack of a web interface reduces the exposure of the King Phisher operator to
 web related vulnerabilities such as XSS.
+
+## More Information
+For more information, users are welcome to join the IRC channel
+[#king-phisher](http://webchat.freenode.net/?channels=%23king-phisher) on Freenode.

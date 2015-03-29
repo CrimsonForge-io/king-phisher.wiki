@@ -1,4 +1,4 @@
-Welcome to the King Phisher wiki!
+![alt text](https://github.com/securestate/king-phisher/raw/master/data/king-phisher-logo.png "King Phisher")
 
 # Overview
 King Phisher is a tool for testing and promoting user awareness by simulating

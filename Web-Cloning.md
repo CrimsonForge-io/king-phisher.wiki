@@ -13,3 +13,10 @@ resources be manually reviewed to ensure compatibility as server template pages.
 After the target page has been cloned and any necessary changes have been made
 to the local copy, the resources can be uploaded to the server's web root for
 use in a campaign.
+
+## Requiring WebKit2GTK+
+In order to clone web pages the ```gir1.2-webkit2-3.0``` OS package must be
+installed. New installations using the easy install script will have the package
+installed if the OS package manager is able to provide it. Debian 7 and Kali are
+both known to not have this package available while Ubuntu 14.04 does have this
+package available.

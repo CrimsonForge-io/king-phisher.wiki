@@ -41,7 +41,7 @@ The Python programming language makes it possible to modify the King Phisher
 source code to suite the specific needs of the user. Alternatively end users
 not interested in modifying the source code are welcome to
 [open an issue](https://github.com/securestate/king-phisher/issues) and request
-a feature. Users are able to run campaigns are large as they like, as often as
+a feature. Users are able to run campaigns as large as they like, as often as
 they like.
 
 ### No Web Interface

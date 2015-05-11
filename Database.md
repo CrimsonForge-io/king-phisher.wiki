@@ -1,4 +1,3 @@
-# Overview
 The King Phisher server requires a database connection for storing data related to campaigns that are running. Currently the only two backends that are currently supported are SQLite and PostgreSQL. After configuring the database, the connection string needs to be set in the server's configuration file under ```server/database```. When King Phisher starts for the first time it will create all necessary tables automatically.
 
 ## PostgreSQL
@@ -13,7 +12,7 @@ Then create the PostgreSQL user:
 
     postgres@localhost:$ createuser king_phisher -P
     Enter password for new role: yournewpassword
-    Enter it again: yournewpassword 
+    Enter it again: yournewpassword
     Shall the new role be a superuser? (y/n) n
     Shall the new role be allowed to create databases? (y/n) n
     Shall the new role be allowed to create more new roles? (y/n) n

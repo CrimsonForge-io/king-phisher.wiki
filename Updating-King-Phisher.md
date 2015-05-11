@@ -1,4 +1,4 @@
-# How To Update From Git
+## How To Update From Git
 King Phisher uses the git version control system which is also the preferred method for updating. The following example will update users in between stable releases.
 
 From the directory where King Phisher is installed:

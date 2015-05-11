@@ -1,4 +1,3 @@
-# Web Cloning
 The King Phisher client supports cloning web pages for use as server templates.
 The cloning operation is done using the cloning dialog avaible from the Tools
 menu.

@@ -1,9 +1,8 @@
-# Docker
 The King Phisher server is available as a docker image. This allows users to get started with the King Phisher server with minimal difficulties. Users that opt to install and run the server through docker will have still have data persistence using PostgreSQL. The King Phisher client will still need to be installed on another system in order to connect to the server.
 
 ## Prerequisites
 - Software Requirements
-  - [Docker](https://www.docker.com/) 
+  - [Docker](https://www.docker.com/)
     - Tested/recommended with docker >= 1.5.0
   - [Docker Compose](https://github.com/docker/compose)
     - Tested with docker-compose 1.1.0
@@ -11,7 +10,7 @@ The King Phisher server is available as a docker image. This allows users to get
 ## Starting the server
 Before getting started know that the server container uses TCP ports 80 and 4022 for HTTP and SSH respectively. These ports must not already be in use.
 
-Navigate to /data/server/docker and run the command: ```docker-compose up -d```. Make sure to copy the password displayed on the first run (displayed in Step 2) . This password is unique and is only displayed once. **You will be unable to access your king-phisher server without it**. 
+Navigate to /data/server/docker and run the command: ```docker-compose up -d```. Make sure to copy the password displayed on the first run (displayed in Step 2) . This password is unique and is only displayed once. **You will be unable to access your king-phisher server without it**.
 
 ![Docker Password](https://raw.githubusercontent.com/securestate/king-phisher/screenshots/docker-password.png)
 

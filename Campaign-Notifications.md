@@ -1,4 +1,3 @@
-# Campaign Notifications
 King Phisher currently supports campaign notification delivery via SMS text messages. Notifications are sent for users that have "subscribed" to a campaign. Subscriptions are on a many user to many campaign basis, ie. multiple users can subscribe to notifications for multiple campaigns.
 
 ## Subscribing to Campaign Notifications

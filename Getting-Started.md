@@ -1,4 +1,3 @@
-# Getting Started
 ## Installing King Phisher
 See the [INSTALL file](/securestate/king-phisher/blob/master/INSTALL.md) for
 instructions on setting up both the King Phisher client and server.  Windows

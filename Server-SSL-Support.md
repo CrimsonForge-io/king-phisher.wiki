@@ -1,4 +1,3 @@
-# Server SSL Support
 Starting in version 0.1.7 King Phisher support serving pages over SSL. This is very helpful for both security as credentials are collected as well as making the site look more legitimate. To enable SSL, the server needs some configuration changes to be made.
 
 ## Server Configuration Changes

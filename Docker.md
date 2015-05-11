@@ -2,7 +2,7 @@ The King Phisher server is available as a docker image. This allows users to get
 
 ## Prerequisites
 - Software Requirements
-  - [Docker](https://www.docker.com/)
+  - [Docker](https://docs.docker.com/installation/)
     - Tested/recommended with docker >= 1.5.0
   - [Docker Compose](https://github.com/docker/compose)
     - Tested with docker-compose 1.1.0

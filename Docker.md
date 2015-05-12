@@ -1,4 +1,4 @@
-The King Phisher server is available as a docker image. This allows users to get started with the King Phisher server with minimal difficulties. Users that opt to install and run the server through docker will have still have data persistence using PostgreSQL. The King Phisher client will still need to be installed on another system in order to connect to the server.
+The King Phisher server is available as a docker image. This allows users to easily get started with a running server. Users that opt to install and run the server through docker will still have data persistence using PostgreSQL. The King Phisher client will still need to be installed on another system in order to connect to the server.
 
 ## Prerequisites
 - Software Requirements

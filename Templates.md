@@ -11,6 +11,7 @@ version                 | Version of King Phisher
 
 Filters                 | Description
 ------------------------|------------
+**Date / Time Filters** | *Filters useful for manipulating date and time strings*
 strftime                | Format a datetime instance such as time.local
 tomorrow                | Adjust a datetime instance to reflect tomorrow's date
 next_week               | Adjust a datetime instance to reflect next week's date
@@ -20,6 +21,12 @@ yesterday               | Adjust a datetime instance to reflect yesterday's date
 last_week               | Adjust a datetime instance to reflect last week's date
 last_month              | Adjust a datetime instance to reflect last months's date
 last_year               | Adjust a datetime instance to reflect last year's date
+**Misc String Filters** | *Filters useful for miscellaneous string operations*
+cardinalize             | Conditionally change a number to be plural based on the argument
+ordinalize              | Adjust a number to a human readable ordinal such as 1 to 1st
+pluralize               | Adjust a singular word to be plural
+singularize             | Adjust a plural word to be singular
+possessive              | Adjust a word to imply possession
 
 Functions               | Parameters        | Description
 ------------------------|-------------------|------------

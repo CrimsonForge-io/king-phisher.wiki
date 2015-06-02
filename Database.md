@@ -6,22 +6,21 @@ PostgreSQL is the preferred database backend of King Phisher. The database needs
 ### PostgreSQL Setup
 First find the ```pg_hba.conf``` file and add the following line:
 
-    host    "king_phisher"  "king_phisher"  127.0.0.1/32            md5
+    host     king_phisher    king_phisher   127.0.0.1/32            md5
 
 Then create the PostgreSQL user:
 
     postgres@localhost:$ createuser king_phisher -P
     Enter password for new role: yournewpassword
     Enter it again: yournewpassword
-    Shall the new role be a superuser? (y/n) n
-    Shall the new role be allowed to create databases? (y/n) n
-    Shall the new role be allowed to create more new roles? (y/n) n
 
 And finally create the database with the new owner:
 
     postgres@localhost:$ createdb --owner=king_phisher king_phisher
 
 The database service may need to be restarted and the server configuration file will need to be updated with the database connection string. The syntax for the PostgreSQL connection string in the configuration is ```postgresql://username:password@localhost/database_name```.
+
+**NOTICE:** If the King Phisher server is configured to use a service file to automatically start on boot, then the PostgreSQL service will also need to be configured to start on boot. The King Phisher server will fail on start up if it can not connect to the PostgreSQL database.
 
 ## SQLite
 Starting in version 0.1.6 SQLite is only supported in a limited capacity. SQLite is fully supported for all King Phisher functions, with the exceptions of automatic database upgrades. If SQLite is being used, then when a new database schema is released for King Phisher, **the old database will be incompatible**. Users will be left with the only option of deleting the old SQLite database file in order to use the newest versions. Because of this, it is highly recommended that users who desire to maintain campaign data over long periods of time use a more full featured DBMS such as PostgreSQL.

@@ -37,13 +37,13 @@ By default the video will start playing automatically. The following is a workin
       <p style="text-align: center;">
         {{ embed_youtube_video('oHg5SJYRHA0') }}
       </p>
-      <p style="text-align: center;"><strong>Do not become a victim of phishing!</strong><p>
+      <p style="text-align: center;">Do not become a victim of phishing!<p>
 ```
 
 ### Training Videos
 A popular practice is to require users to watch an entire video before they can accept the provided training. King Phisher can facilitate this functionality with the included ```youtube.js``` file under the data directory.
 
-**WARNING:** There is no functionality to force a user to watch the entire video. King Phisher can not prevent users from fast-forwarding or changing the tab.
+**WARNING:** There is no functionality to force a user to watch the entire video. YouTube can not prevent users from fast-forwarding or changing the tab.
 
 To configure a server page to require that a video be watched before the training can be accepted:
 
@@ -57,7 +57,7 @@ The following example illustrates a simple page which embeds a video which must 
 <!DOCTYPE html>
 <html>
   <head>
-    <title>{{ client.company_name }} Phishing Awareness</title>
+    <title>Phishing Awareness</title>
     <script src="youtube.js"></script>
   </head>
   <body>
@@ -65,9 +65,7 @@ The following example illustrates a simple page which embeds a video which must 
       <p style="text-align: center;">
         {{ embed_youtube_video('oHg5SJYRHA0', enable_js=True) }}
       </p>
-      <p style="text-align: center;"><strong>Do not become a victim of phishing!</strong><p>
-    </div>
-    <div id="wrapper">
+      <p style="text-align: center;">Do not become a victim of phishing!<p>
       <form action="./trained.html">
         <p style="text-align: center;">
           <em>Please click "I Agree" to complete this education.</em>

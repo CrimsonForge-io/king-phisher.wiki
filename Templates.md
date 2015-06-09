@@ -89,6 +89,15 @@ Pages can also determine if the client is visiting the page for the first time b
 
 The King Phisher server will also load all variables from the ```server.page_variables``` section of the configuration into the global name space. This allows custom templates to use variables that can be set in the server configuration file.
 
+
+The following functions are available for creating web pages using the King Phisher server. Additional information and examples can be found on the creating [[Server Pages With Jinja|Server-Pages-With-Jinja]] page.
+
+Functions           | Parameters  | Description
+--------------------|-------------|------------
+embed_youtube_video | video_id    | Embed a youtube video using the iframe API
+make_csrf_page      | url, params | Create a page to perform a CSRF attack
+make_redirect_page  | url         | Create a page that redirects to another URL
+
 ## Autoescape Extension
 King Phisher enables the Jinja2 autoescape extension. This will escape characters that are placed in html templates in server pages.
 

@@ -26,3 +26,56 @@ The following example can be used to create a page which will redirect the visit
 ```
 {{ make_redirect_page('https://www.google.com/', title='Loading Page...') }}
 ```
+
+## Embedding A YouTube Video
+Videos from YouTube can be easily embedded in server content using the ```embed_youtube_video``` function. The  function also takes the following optional parameters:
+ * autoplay (True) - Automatically start playing the video
+ * enable_js (False) - Enable the Javascript API
+
+By default the video will start playing automatically. The following is a working excerpt from the provided [education template](https://github.com/securestate/king-phisher/tree/master/data/server/king_phisher/education).
+```html
+      <p style="text-align: center;">
+        {{ embed_youtube_video('oHg5SJYRHA0') }}
+      </p>
+      <p style="text-align: center;"><strong>Do not become a victim of phishing!</strong><p>
+```
+
+### Training Videos
+A popular practice is to require users to watch an entire video before they can accept the provided training. King Phisher can facilitate this functionality with the included ```youtube.js``` file under the data directory.
+
+**WARNING:** There is no functionality to force a user to watch the entire video. King Phisher can not prevent users from fast-forwarding or changing the tab.
+
+To configure a server page to require that a video be watched before the training can be accepted:
+
+1. The youtube.js file must be included using ```<script src="youtube.js"></script>```
+1. The ```embed_youtube_video``` function must have ```enable_js=True```
+1. The desired input HTML element must use the id "trained-input"
+
+The following example illustrates a simple page which embeds a video which must be watched before the "I Agree" button can be pressed by the user.
+
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>{{ client.company_name }} Phishing Awareness</title>
+    <script src="youtube.js"></script>
+  </head>
+  <body>
+    <div id="wrapper">
+      <p style="text-align: center;">
+        {{ embed_youtube_video('oHg5SJYRHA0', enable_js=True) }}
+      </p>
+      <p style="text-align: center;"><strong>Do not become a victim of phishing!</strong><p>
+    </div>
+    <div id="wrapper">
+      <form action="./trained.html">
+        <p style="text-align: center;">
+          <em>Please click "I Agree" to complete this education.</em>
+          <input type="hidden" name="trained" value="true">
+          <input id="trained-input" type="submit" value="I Agree" />
+        </p>
+      </form>
+    </div>
+  </body>
+</html>
+```

@@ -31,6 +31,8 @@ The following example can be used to create a page which will redirect the visit
 Videos from YouTube can be easily embedded in server content using the ```embed_youtube_video``` function. The  function also takes the following optional parameters:
  * autoplay (True) - Automatically start playing the video
  * enable_js (False) - Enable the Javascript API
+ * start (0) - The offset at which the video should being playing
+ * end (None) - The offset at which the video should stop playing
 
 By default the video will start playing automatically. The following is a working excerpt from the provided [education template](https://github.com/securestate/king-phisher/tree/master/data/server/king_phisher/education).
 ```html

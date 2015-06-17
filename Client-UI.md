@@ -13,12 +13,17 @@ out of rows using ```Ctrl+C``` works as well.
 The client can be configured to launch an external SFTP client which can be
 helpful for uploading content to the King Phisher server. By default, Filezilla
 is configured as the SFTP client and will be used if it is available. An
-arbitrary SFTP program can be configured by setting the value of
-```sftp_client``` in the client config file.
+arbitrary SFTP program can be configured in the Preferences dialog under the
+Client section.
+
+**NOTICE:** Windows users will need to change the setting to include the full
+path to Filezilla in quotes such as:
+
+```"C:\Program Files\FileZilla FTP Client\filezilla.exe" ...```
 
 ### SFTP Client Arguments
 Variables are available for use in the command used to launch the SFTP client.
-When used variables must be surrounded by brakets such as:
+When used variables must be surrounded by brackets such as:
 ```filezilla sftp://{username}@{server}/```.
 
 The following variables are available:

@@ -11,4 +11,4 @@ Notifications only contain the number of visits or credentials that have been re
 King Phisher currently sends notifications for two events in a campaign, new visits and new credential submission. Notifications for new visits are sent on the 1st, 10th, 25th and every 50th after that (50, 100, 150, etc.). Notifications for new credentials are sent on the 1st, 5th, 10th and every 25th after that (25, 50, 75, etc.).
 
 ## SMS Notification Failure
-SMS notifications are sent directly through the SMS providers SMS gateway. If notifications are not being sent correctly it is possible that the carrier has banned the IP address of the King Phisher server. Many carriers drop messages from networks due to spam.
+SMS notifications are sent directly through the SMS provider's SMS gateway. If notifications are not being sent correctly it is possible that the carrier has banned the IP address of the King Phisher server. Many carriers drop messages from networks due to spam.

@@ -5,6 +5,9 @@ The King Phisher client supports showing the geographic location of client visit
 
 Basemap requires [GEOS](http://trac.osgeo.org/geos/) to be installed. This package can be obtained by installing ```libgeos++-dev``` on Debian based systems (including Ubuntu and Kali) and ```geos-devel``` on Fedora. The Basemap project includes detailed documentation on how it can be [installed](http://matplotlib.org/basemap/users/installing.html#installation).
 
+### Installing Basemap With pip
+Basemap can be installed with pip however at this time additional options need to be specified.
+
 ## Available Graphs
 
 | Graph Name             | Graph Description                                                    |

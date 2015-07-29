@@ -4,7 +4,18 @@ The general work flow of a phishing campaign with King Phisher begins with creat
 a page hosted by King Phisher, they can optionally be provided with a form requesting credentials or acknowledgement of training.
 
 ## Starting A Campaign
-Start the King Phisher client and from the open campaign dialog, enter the new campaign name and select "New Campaign".
+King Phisher uses the concept of a campaign to organize it's data. All messages that are sent and visits
+that are recorded are associated with a campaign that has been created by a user. Multiple campaigns can
+be active at the same time.
+
+### Creating A New Campaign
+Start the King Phisher client and from the open campaign dialog, select "New Campaign". This will open the
+new campaign creation assistant. Users can enter all applicable on each of the pages. At this time, the only
+field required is the name of the campaign. If desired, a Company can be declared on the Company page which
+is useful if the King Phisher user is running campaigns for multiple companies and wants to keep the data
+separate and organized. Also an optional campaign expiration can be configured which will cause the King
+Phisher server to stop collecting data once the specified time has passed. This can be used to ensure
+campaigns each run for the same period of time.
 
 ### Configuring The Server
 The King Phisher server hosts static HTML content and tracks users by monitoring parameters in requests. Before messages are sent in a campaign, a landing page should be created in the web root of the server. See the [Configuring Landing Pages](/securestate/king-phisher/wiki/Creating-Server-Content#configuring-landing-pages) section for more details.

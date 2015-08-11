@@ -79,3 +79,28 @@ The following example illustrates a simple page which embeds a video which must 
   </body>
 </html>
 ```
+
+## Requiring Basic Authentication
+King Phisher server templates can be configured to require that the user
+authenticate to the page using basic authentication. In this case, the first
+time the user visits the page they will be prompted to enter their credentials
+by the browser and it will be considered the first visit. The contents of a page
+configured this way will **not be displayed** until the user has entered both a
+username and a password; neither can be ommitted or left blank. Once the user
+has entered their credentials they will be logged in the King Phisher database.
+
+In order for a server page to request basic authentication, it must use Jinja to
+set the variable `require_basic_auth` to True. Additionaly, an optional realm
+can be specified by defining `basic_auth_realm` in the template.
+
+The following example requires basic authentication.
+
+```html
+{% set require_basic_auth = True %}
+{% set basic_auth_realm = 'Please Authenticate' %}
+<html>
+  <body>
+    Thanks for authenticating!
+  </body>
+</html>
+```

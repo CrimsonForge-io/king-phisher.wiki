@@ -25,6 +25,7 @@ The procedure to checkout the dev branch for the first time is:
 ```shell
 [user@localhost king-phisher]$ git fetch origin
 [user@localhost king-phisher]$ git checkout -b dev origin/dev
+# if installing for the first time run the tools/install.sh script
 [user@localhost king-phisher]$ sudo pip install -r requirements.txt
 ```
 

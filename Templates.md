@@ -76,7 +76,7 @@ client.first_name*         | The first name of the user that the message was sen
 client.last_name*          | The last name of the user that the message was sent to
 client.is_trained*         | Whether or not the user has been trained
 client.message_id*         | The message_id of the visitor
-client.visit_count*        | The number of visits for the message_id
+client.visit_count*        | The number of landing page visits for the current browser session
 client.visit_id*           | The unique visit_id of the current visitor
 request.command            | The HTTP verb of the current request
 request.cookies            | A dictionary containing the contents of the requests cookies

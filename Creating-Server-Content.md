@@ -7,7 +7,7 @@ Landing pages are HTML pages which are presented to users when they are enticed 
 
 King Phisher includes a template education landing page which is available in the [data directory](https://github.com/securestate/king-phisher/tree/master/data/server/king_phisher).
 
-When creating a new landing page, the King Phisher javascript resource ```/kp.js``` should be included in the html head tags. This resource is used to facilitate injecting dynamic javascript (such as BeEF hooks) into pages that are served to victims. This resource can be included with a simple script tag such as ```<script src="/kp.js" type="text/javascript"></script>```.
+When creating a new landing page, the King Phisher javascript resource ```/kp.js``` should be included in the html head tags. This resource is used to facilitate injecting dynamic javascript (such as BeEF hooks) into pages that are served to victims. This resource can be included with a simple script tag such as ```<script src="/kp.js" type="text/javascript"></script>```. In the case of landing pages created using King Phisher's integrated [page cloning](Web-Cloning) functionality, the ```/kp.js``` script will automatically be spliced into the resulting HTML.
 
 ### Pages For Harvesting Credentials
 King Phisher can be used to harvest credentials as part of a social engineering attack when a user visits the page. The login page needs to be written in such a way that a "username" and a "password" parameter are sent to any resource on the King Phisher server via either a GET or POST request. The server will then record the values of these parameters in the campaign database.

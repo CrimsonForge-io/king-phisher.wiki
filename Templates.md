@@ -1,7 +1,7 @@
 King Phisher uses the [Jinja2](http://jinja.pocoo.org/) templating language for generating dynamic content from both email and web page templates. Jinja2 provides a number of powerful features to create dynamic content. For a definitive reference, please see the Jinja2 [Template Designer Documentation](http://jinja.pocoo.org/docs/templates/).
 
 ## File Encoding
-It is important to note that both **email and web page templates must be encoded with UTF-8** to be compatible with King Phisher. Sometimes when manually cloning content non-UTF-8 can be copied over from the source into the template file. This will often cause King Phisher to throw an error and the content will not render correctly. Many text editors can be used to fix this content by opening it, changing the encoding to UTF-8 and re-saving the file. Among others, Linux users can use the gedit application while Windows users can use notepad++.
+It is important to note that **both email and web page templates must be encoded with UTF-8** to be compatible with King Phisher. Sometimes when manually cloning content non-UTF-8 can be copied over from the source into the template file. This will often cause King Phisher to throw an error and the content will not render correctly. Many text editors can be used to fix this content by opening it, changing the encoding to UTF-8 and re-saving the file. Among others, Linux users can use the gedit application while Windows users can use notepad++.
 
 ## Global Variables & Functions
 These variables and filters are available in both email templates and web page templates.

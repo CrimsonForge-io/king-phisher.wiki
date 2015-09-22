@@ -3,13 +3,13 @@ order to use the provided RPC interface.
 
 ## User Authentication
 The King Phisher server utilizes PAM to authenticate it's users. Users that wish
-to log into the server must have a valid system account. The client uses the
-credentials that are provided to it to open an SSH connection to the server for
-port-forwarding RPC requests. Each RPC request is also authenticated using the
-same credential pair. The server can restrict users which are permitted to login
-to members of a specific group using the `authentication.group` configuration
-setting. By default any valid system user is permitted to authenticate, granted
-they can connect via SSH.
+to log into the server must have a valid system account with a non-empty
+password. The client uses the credentials that are provided to it to open an SSH
+connection to the server for port-forwarding RPC requests. Each RPC request is
+also authenticated using the same credential pair. The server can restrict users
+which are permitted to login to members of a specific group using the
+`authentication.group` configuration setting. By default any valid system user
+is permitted to authenticate, granted they can connect via SSH.
 
 ## SSH Keyed Authentication
 The King Phisher client will automatically use an SSH key that is available

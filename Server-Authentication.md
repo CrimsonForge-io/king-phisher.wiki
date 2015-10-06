@@ -31,7 +31,9 @@ as Google Authenticator. In order to use this feature, users must use the
 must then be entered into the TOTP application the user would like to use. Once
 a TOTP secret is set on the account, the King Phisher client will require it to
 be specified when logging in. A OTP field will be made available after the user
-provides a valid username and password combination.
+provides a valid username and password combination. Before enabling TOTP based
+authentication, it is important to **properly set the timezone and system
+clock** on the server. If the system clock is in accurate TOTP will not work.
 
 ### TOTP Enrollment
 At this time users must contact the King Phisher server administrator to enroll

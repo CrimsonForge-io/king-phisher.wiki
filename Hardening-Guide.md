@@ -14,6 +14,7 @@ The client does not require root privileges to run.
     unless it is being used
  * Enroll users in TOTP for [[two-factor authentication|Server Authentication]]
  * Configure SSH to require key-based authentication
- * Restrict SSH users to [only enable port forwarding]
+ * Prevent SSH users from running commands by setting their shell to
+   `/sbin/nologin`
 
 [only enable port forwarding]: http://askubuntu.com/a/50000

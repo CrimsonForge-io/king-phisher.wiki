@@ -29,7 +29,7 @@ All required fields have an asterisk by their name.  The "Web Server URL" option
 King Phisher accepts a list of targets defined from a CSV file.  The format of this file expects each target to be specified on a separate line in the format ```first name , last name , email address```.  This allows the message template to be updated with the users first and last name as variables. Lines which contain invalid email addresses will be skipped.
 
 #### Editing The Message HTML
-The "Edit" tab can be used to edit the template of the HTML email, use the "Preview" tab to view it rendered.  King Phisher comes with a few [email templates](https://github.com/securestate/king-phisher/tree/master/data/client/king_phisher/email_templates) which can be used to get started.
+The "Edit" tab can be used to edit the template of the HTML email, use the "Preview" tab to view it rendered.  There is a separate [king-phisher-templates](https://github.com/securestate/king-phisher-templates) repository which can be used to get started.
 
 Messages need to have a link for the users to click which, will take them to the web site hosted on the King Phisher server.  This link **MUST** be set to pass the ```uid``` variable to the webserver as the ``id`` parameter. The ```url.webserver``` variable has the uid parameter already configured. A simple link example is: ```<a href="{{ url.webserver }}">Click Here</a>```.
 

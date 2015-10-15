@@ -17,7 +17,10 @@ permission of the targeted organization has been obtained.
  * Send email with embedded images for a more legitimate appearance
  * Optional Two-Factor authentication
  * Highly flexible to accommodate different phishing goals
+  * Powerful template system using the Jinja2 engine
+  * Ability to capture and record credentials
  * SMS alerts regarding campaign status
+ * Integrated web page cloning capabilities
 
 ## Documentation [![Documentation Status](https://readthedocs.org/projects/king-phisher/badge/?version=latest&style=flat-square)](http://king-phisher.readthedocs.org/en/latest)
 The intention of this wiki is to hold documentation useful for the users of King

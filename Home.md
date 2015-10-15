@@ -11,6 +11,14 @@ for harvesting credentials.
 King Phisher is only to be used for legal applications when the explicit
 permission of the targeted organization has been obtained.
 
+## Feature Overview
+ * Run multiple phishing campaigns simultaneously
+ * View detailed graphs regarding the campaign results
+ * Send email with embedded images for a more legitimate appearance
+ * Optional Two-Factor authentication
+ * Highly flexible to accommodate different phishing goals
+ * SMS alerts regarding campaign status
+
 ## Documentation [![Documentation Status](https://readthedocs.org/projects/king-phisher/badge/?version=latest&style=flat-square)](http://king-phisher.readthedocs.org/en/latest)
 The intention of this wiki is to hold documentation useful for the users of King
 Phisher. Advanced users looking to modify the source code or contribute to the

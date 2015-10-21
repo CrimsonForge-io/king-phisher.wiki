@@ -16,6 +16,7 @@ Filters                 | Description
 ------------------------|------------
 **Date / Time**         | *Filters useful for manipulating date and time strings*
 strftime                | Format a datetime instance such as time.local
+timedelta               | Adjust a datetime instance using Python's [datetime.timedelta](https://docs.python.org/2/library/datetime.html#datetime.timedelta)
 tomorrow                | Adjust a datetime instance to reflect tomorrow's date
 next_week               | Adjust a datetime instance to reflect next week's date
 next_month              | Adjust a datetime instance to reflect next months's date
@@ -50,11 +51,16 @@ The following variables are available for creating emails using the King Phisher
 
 Variable Name              | Variable Value
 ---------------------------|---------------
+calendar\_invite.all\_day* | Whether or not the event is scheduled to take all day
+calendar\_invite.location* | The location for the event
+calendar\_invite.start*    | A datetime instance representing the event's start time
+calendar\_invite.summary*  | The summary for the calendar invite event
 client.company\_name       | The target's company name
 client.email\_address      | The target's email address
 client.first\_name         | The target's first name
 client.last\_name          | The target's last name
 client.message\_id         | The unique tracking identifier (this is the same as uid)
+message\_type              | The type of the message being sent, either 'email' or 'calendar_invite'
 sender.email               | The email address in the "Source Email (MIME)" field
 sender.friendly\_alias     | The value of the "Friendly Alias" field
 sender.reply\_to           | The value of the "Reply To" field
@@ -63,6 +69,8 @@ url.webserver              | Phishing server URL with the uid parameter
 url.webserver\_raw         | Phishing server URL without any parameters
 tracking\_dot\_image\_tag  | The tracking image in a preformatted ```<img />``` tag
 uid                        | The unique tracking identifier (this is the same as client.message_id)
+
+\* `calendar_invite.*` variables are only defined when the message type is set to Calendar Invite. This can be checked with the Jinja directive `{% if calendar_invite is defined %}`.
 
 The following functions are available for creating emails using the King Phisher client.
 
@@ -107,7 +115,7 @@ make_csrf_page      | url, params, *method='Post'*      | Create a page to perfo
 make_redirect_page  | url, *title='Automatic Redirect'* | Create a page that redirects to another URL
 
 ## Autoescape Extension
-King Phisher enables the Jinja2 autoescape extension. This will escape characters that are placed in html templates in server pages.
+King Phisher enables the Jinja autoescape extension. This will escape characters that are placed in html templates in server pages.
 
 To disable the autoescape extension, place the desired code in a ```{% autoescape false %} {% endautoescape %}``` block.
 

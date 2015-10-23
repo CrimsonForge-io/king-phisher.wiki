@@ -24,6 +24,7 @@ permission of the targeted organization has been obtained.
  * Integrated Sender Policy Framework (SPF) checks
  * Easy installation without setting up an additional web server
  * Geo location of phishing visitors
+ * Docker image for the server
 
 ## Documentation [![Documentation Status](https://readthedocs.org/projects/king-phisher/badge/?version=latest&style=flat-square)](http://king-phisher.readthedocs.org/en/latest)
 The intention of this wiki is to hold documentation useful for the users of King

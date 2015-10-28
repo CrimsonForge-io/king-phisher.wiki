@@ -14,7 +14,7 @@ is permitted to authenticate, granted they can connect via SSH.
 ## SSH Keyed Authentication
 The King Phisher client will automatically use an SSH key that is available
 from the users environment. If the user has multiple SSH keys then one can be
-specified in the ```~/.king_phisher.json``` file under the
+specified in the ```~/.config/king_phisher/config.json``` file under the
 ```ssh_preferred_key``` setting like:
 ```"ssh_preferred_key": "11:22:33:44:55:66:77:88:99:aa:bb:cc:dd:ee:ff:00",```
 

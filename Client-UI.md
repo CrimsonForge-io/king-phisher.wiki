@@ -7,7 +7,10 @@ listed in the [technical documentation](http://king-phisher.readthedocs.org/en/l
 Tables of text are used throughout the client for displaying a variety of useful
 information. Users can copy information out of the table by selecting the
 desired row and using right click to open the context menu. Copying information
-out of rows using ```Ctrl+C``` works as well.
+out of rows using ```Ctrl+C``` works as well. Additionally some tables, such as
+those used in the Campaign tab, support multi-row selection. In this case copying
+information from these tables will result in multiple lines being copied to the
+clipboard.
 
 ## Setting An SFTP Client
 The client can be configured to launch an external SFTP client which can be

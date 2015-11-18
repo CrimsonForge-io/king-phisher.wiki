@@ -1,0 +1,22 @@
+## Frequently Asked Questions
+### I'm getting a 404 / error page on the server
+If a 404 / "Page Not Found" is being shown when a landing page is being viewed
+or tested this is most likely due to the server's `require_id` setting. The
+`require_id` setting is **enabled by default** and prevents users from
+requesting landing pages without a valid id associated with a non-expired
+campaign.
+
+This issue can be verified by checking the server log for the message "WARNING
+denying request due to lack of a valid id". Users have three options for testing
+landing pages when the `require_id` setting is enabled.
+
+ 1. **Recommended:** Users can send themselves a test email and click the link
+   * Afterwards the visit can be deleted from the campaign from the client
+ 1. Users can check that the page is being served using the "Verify URL" button
+   in the client
+ 1. Users can disable the `require_id` setting on the server and restart it
+
+### How do I generate verbose logging output
+Both the client and the server will log output to the client when started from
+the command line with the "-L DEBUG" flag. When starting the server, it is also
+recommended to specify the "-f" flag to keep the process in the foreground.

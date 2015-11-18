@@ -1,5 +1,6 @@
 [[Home|Home]]
 
+[[Frequently Asked Questions|Frequently-Asked-Questions]]
 ## Using King Phisher
 1. [[Getting Started|Getting-Started]]
 1. [[Running A Campaign|Running-A-Campaign]]

@@ -16,7 +16,7 @@ The King Phisher client will automatically use an SSH key that is available
 from the users environment. If the user has multiple SSH keys then one can be
 specified in the ```~/.config/king_phisher/config.json``` file under the
 ```ssh_preferred_key``` setting like:
-```"ssh_preferred_key": "11:22:33:44:55:66:77:88:99:aa:bb:cc:dd:ee:ff:00",```
+```"ssh_preferred_key": "SHA256:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",```
 
 The command ```ssh-add -l``` can be used to list the available keys for the
 current user. Configuring a preferred key is only necessary if the user has

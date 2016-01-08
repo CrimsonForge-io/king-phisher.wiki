@@ -8,14 +8,12 @@ Basemap requires [GEOS](http://trac.osgeo.org/geos/) to be installed. This packa
 ### Installing Basemap With pip
 Basemap can be installed with pip however at this time additional options need to be specified. The
 `basemap` python package is externally hosted from the standard pip packages. The King Phisher install
-script does not assume that the user is comfortable with installing external packages automatically. As
-such, pip is used in an attempt to install the `basemap` package aware that it will most likely fail. If
-users would like to install `basemap` with pip instead of doing it manually they need to specify the
-additional `--allow-external basemap` and `--allow-unverified basemap` options.
+script will attempt to directly download and install the tarball from it's hosted location on Source
+Forge.
 
-The final complete command is:
+The command to install it separately is:
 
-```user@localhost:~$ pip install --allow-external basemap --allow-unverified basemap basemap```
+`pip install http://downloads.sourceforge.net/project/matplotlib/matplotlib-toolkits/basemap-1.0.7/basemap-1.0.7.tar.gz`
 
 ## Available Graphs
 

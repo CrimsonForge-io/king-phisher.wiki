@@ -22,7 +22,7 @@ The `ssh_preferred_key` option accepts the following formats:
 | Format Type           | Example Value
 |:---------------------:|:-------------
 | < OpenSSH 6.8 MD5     | 00:11:22:33:44:55:66:77:88:99:aa:bb:cc:dd:ee:ff
-| >= OpenSSH 6.8 SHA256 | SHA256:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+| >= OpenSSH 6.8 SHA256 | sha256:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 | Specific File*        | file:$HOME/.ssh/id_rsa
 | Raw Key*              | key:-----BEGIN RSA PRIVATE KEY-----\nblahblahblah\n-----END RSA PRIVATE KEY-----\n
 

@@ -85,9 +85,9 @@ Variable Name              | Variable Value
 ----------------------------------|---------------
 client.address                    | The clients IP address
 client.company.name*              | The name of the company associated with the campaign
-client.company.url_email*         | The name of the company associated with the campaign
-client.company.url_main*          | The name of the company associated with the campaign
-client.company.url_remote_access* | The name of the company associated with the campaign
+client.company.url_email*         | A URL to the company's webmail
+client.company.url_main*          | A URL to the company's main website
+client.company.url_remote_access* | A URL to the company's remote access solution
 client.email_address*             | The email address that was targeted
 client.first_name*                | The first name of the user that the message was sent to
 client.last_name*                 | The last name of the user that the message was sent to

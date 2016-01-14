@@ -82,22 +82,25 @@ inline_image            | image_path, *style=None* | Embed an image into the mes
 The following variables are available for writing web pages hosted on the King Phisher server.
 
 Variable Name              | Variable Value
----------------------------|---------------
-client.address             | The clients IP address
-client.company_name*       | The company name configured in the sent message
-client.email_address*      | The email address that was targeted
-client.first_name*         | The first name of the user that the message was sent to
-client.last_name*          | The last name of the user that the message was sent to
-client.is_trained*         | Whether or not the user has been trained
-client.message_id*         | The message_id of the visitor
-client.visit_count*        | The number of landing page visits for the current browser session
-client.visit_id*           | The unique visit_id of the current visitor
-request.command            | The HTTP verb of the current request
-request.cookies            | A dictionary containing the contents of the requests cookies
-request.parameters         | A dictionary containing the requests combined GET & POST parameters
-request.user_agent         | The User-Agent header provided in the request
-server.address             | The servers IP address
-server.hostname            | The requested VHOST name
+----------------------------------|---------------
+client.address                    | The clients IP address
+client.company.name*              | The name of the company associated with the campaign
+client.company.url_email*         | The name of the company associated with the campaign
+client.company.url_main*          | The name of the company associated with the campaign
+client.company.url_remote_access* | The name of the company associated with the campaign
+client.email_address*             | The email address that was targeted
+client.first_name*                | The first name of the user that the message was sent to
+client.last_name*                 | The last name of the user that the message was sent to
+client.is_trained*                | Whether or not the user has been trained
+client.message_id*                | The message_id of the visitor
+client.visit_count*               | The number of landing page visits for the current browser session
+client.visit_id*                  | The unique visit_id of the current visitor
+request.command                   | The HTTP verb of the current request
+request.cookies                   | A dictionary containing the contents of the requests cookies
+request.parameters                | A dictionary containing the requests combined GET & POST parameters
+request.user_agent                | The User-Agent header provided in the request
+server.address                    | The servers IP address
+server.hostname                   | The requested VHOST name
 
 \* Most client variables require a valid identifier. To check if these variables are available, check that ```client.message_id``` is defined with ```{% if client.message_id is defined %}```.
 

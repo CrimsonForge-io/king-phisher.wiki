@@ -39,6 +39,12 @@ open relay on smtp.king-phisher.lan which is only listening on the local
 interface, then the SSH server would be set to smtp.king-phisher.lan:22 and the
 SMTP server would be localhost:25.
 
+## Template Files
+Template files for both messages and server pages can be found in the separate
+King Phisher [Templates repository]. Any contributions regarding templates should
+also be submitted via a pull request to the templates repository.
+
 [INSTALL file]: https://github.com/securestate/king-phisher/blob/master/INSTALL.md
 [releases page]: https://github.com/securestate/king-phisher/releases
 [ssh keyed authentication]: https://github.com/securestate/king-phisher/wiki/Server-Authentication#ssh-keyed-authentication
+[Templates repository]: https://github.com/securestate/king-phisher-templates

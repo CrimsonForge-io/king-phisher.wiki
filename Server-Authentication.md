@@ -26,12 +26,17 @@ The `ssh_preferred_key` option accepts the following formats:
 | Specific File*        | file:$HOME/.ssh/id_rsa
 | Raw Key*              | key:-----BEGIN RSA PRIVATE KEY-----\nblahblahblah\n-----END RSA PRIVATE KEY-----\n
 
-\* *Encrypted keys are not supported for these formats*
+\* **Password protected keys are not supported for these formats**
 
 The command ```ssh-add -l``` can be used to list the available keys for the
 current user. Configuring a preferred key is only necessary if the user has
 multiple SSH keys. If fewer than 2 SSH keys are in use then the
 `ssh_preferred_key` setting should be left with its default `null` value.
+
+Password protected keys must be added to the local ssh-agent instance
+and specified by it's fingerprint. They can not be specified using either
+the "file" or "raw" syntaxes (those noted with the asterisk in the above
+table).
 
 ## TOTP Support
 Starting in version 1.0.0 King Phisher supports authenticating users with

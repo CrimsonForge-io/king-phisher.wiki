@@ -21,21 +21,27 @@ details.
 
 ## SMTP Server
 In order for the King Phisher client to send emails it needs to be configured
-with an SMTP server. This SMTP server should be an open relay that the client
-can connect to. It is recommended that a private open relay be installed and
+with an SMTP server. This SMTP server is often either an open relay that the
+client can connect to or another SMTP server that is can forward messages which
+typically requires the user to authenticate. If an SMTP server requires
+authentication, then the Username field within the SMTP tab under preferences
+needs to be specified. When the sending operation starts, the user will be
+prompted to enter their password.
+
+It is recommended that a private open relay be installed and
 used for this purpose. The King Phisher client can be configured to connect to
 a private SMTP server by using SSH port forwarding.
 
 The SMTP server that the King Phisher client connects to can be a different
 system than the King Phisher server. The two systems and connections are managed
 independently from each other and while the SMTP server can be installed on the
-same system as the King Phisher server, it is not necessary.
+same system as the King Phisher server, it is not necessary to do so.
 
 ### Connecting To An SMTP Server Over SSH
 If the client has enabled the "Tunnel Over SSH" option in the configuration
 dialog, then the SMTP server that is specified will be an IP address or host name
-that will be connected to from the SSH server. For example, if there is an SMTP
-open relay on smtp.king-phisher.lan which is only listening on the local
+that will be connected to **from the SSH server**. For example, if there is an
+SMTP open relay on smtp.king-phisher.lan which is only listening on the local
 interface, then the SSH server would be set to smtp.king-phisher.lan:22 and the
 SMTP server would be localhost:25.
 

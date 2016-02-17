@@ -42,9 +42,9 @@ Please visit {{ url.webserver }}
 </html>
 ```
 
-As with any other email template standard message variables can be used.
+As with any other email template, standard message variables can be used.
 Additional information on the Clockwork Email to SMS interface is provided
-within their [documentation][3].
+by their [documentation][3].
 
 [1]: https://www.clockworksms.com/
 [2]: https://countrycode.org/

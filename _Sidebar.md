@@ -7,6 +7,7 @@
 1. [[Creating Server Content|Creating-Server-Content]]
  - [[Content Over SSL|Server-SSL-Support]]
  - [[Server Pages With Jinja|Server-Pages-With-Jinja]]
+1. [[Updating King Phisher|Updating-King-Phisher]]
 
 ## Additional Resources
 - [[Campaign Notifications|Campaign-Notifications]]
@@ -16,4 +17,4 @@
 - [[Docker|Docker]]
 - [[Sender Policy Framework|Sender-Policy-Framework]]
 - [[Template Files|Templates]]
-- [[Updating King Phisher|Updating-King-Phisher]]
+- [[SMS Phishing|SMS-Phishing]]

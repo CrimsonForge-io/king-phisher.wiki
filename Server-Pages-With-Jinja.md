@@ -1,4 +1,5 @@
-The King Phisher server provides Jinja functions to create full HTML pages for common purposes. The full documentation for these functions can be found in the [king_phisher.server.pages](http://king-phisher.readthedocs.org/en/latest/king_phisher/server/pages.html) documentation. These functions can be used to quickly build a full HTML page by calling a single Jinja function.
+The King Phisher server provides Jinja functions to create full HTML pages for common purposes. The full documentation for these functions can be found in the [king_phisher.server.pages][1] documentation. These
+functions can be used to quickly build a full HTML page by calling a single Jinja function.
 
 ## CSRF Page
 The CSRF page generator will create an HTML page which will forward the parameters to the target URL. This is useful for simulating a login once a user has submitted their credentials. The page at the target URL must be vulnerable to CSRF type attacks. Once the user has been redirected to the target URL, they will no longer be interacting with the King Phisher server.
@@ -34,7 +35,7 @@ Videos from YouTube can be easily embedded in server content using the ```embed_
  * start (0) - The offset at which the video should being playing
  * end (None) - The offset at which the video should stop playing
 
-By default the video will start playing automatically. The following is a working excerpt from the provided [education template](https://github.com/securestate/king-phisher/tree/master/data/server/king_phisher/education).
+By default the video will start playing automatically. The following is a working excerpt from the provided [education template][2].
 ```html
       <p style="text-align: center;">
         {{ embed_youtube_video('oHg5SJYRHA0') }}
@@ -104,3 +105,6 @@ The following example requires basic authentication.
   </body>
 </html>
 ```
+
+[1]: http://king-phisher.readthedocs.org/en/latest/king_phisher/server/pages.html
+[2]: https://github.com/securestate/king-phisher-templates/tree/master/Website_Templates/Training/Phishing_Awareness

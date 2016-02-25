@@ -17,11 +17,15 @@ The command to install it separately is:
 
 ## Available Graphs
 
-| Graph Name             | Graph Description                                                    |
-|------------------------|----------------------------------------------------------------------|
-| Campaign Overview      | Stats on messages sent, visits and messages received                 |
-| Message Results        | Percentages of messages which resulted in visits and credentials     |
-| Password Complexity    | Percentages of submitted passwords that meet complexity requirements |
-| Visit Locations        | The geographic locations that visits originated from                 |
-| Visitor OS Information | Information on the visitors OS based on their User Agent             |
-| Visits Timeline        | The times that visits were received                                  |
+| Graph Name               | Graph Description                                                    |
+|--------------------------|----------------------------------------------------------------------|
+| Campaign Overview        | Stats on messages sent, visits and messages received                 |
+| Department Comparison    | Percentages of opened messages organized by departments              |
+| Message Results          | Percentages of messages which resulted in visits and credentials     |
+| Password Complexity      | Percentages of submitted passwords that meet complexity requirements |
+| Visit Locations \*       | The geographic locations that visits originated from on a world map  |
+| Visit Locations (USA) \* | The geographic locations that visits originated from on a USA map    |
+| Visitor OS Information   | Information on the visitors OS based on their User Agent             |
+| Visits Timeline          | Visits plotted over time                                             |
+
+\* *Graphs which require the basemaps package to be available*

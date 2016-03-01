@@ -1,6 +1,9 @@
 [[Home|Home]]
 
 [[Frequently Asked Questions|Frequently-Asked-Questions]]
+
+[How To Videos][how-to-videos]
+
 ## Using King Phisher
 1. [[Getting Started|Getting-Started]]
 1. [[Running A Campaign|Running-A-Campaign]]
@@ -18,3 +21,5 @@
 - [[Sender Policy Framework|Sender-Policy-Framework]]
 - [[Template Files|Templates]]
 - [[SMS Phishing|SMS-Phishing]]
+
+[how-to-videos]: https://securestate.wistia.com/projects/laevqz2p29

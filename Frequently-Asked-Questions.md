@@ -19,11 +19,11 @@ landing pages when the `require_id` setting is enabled.
 ### What are the default credentials
 There are no default credentials for King Phisher. The credentials that the
 client UI prompts for are the credentials to an account on the King Phisher
-server. This account must have the necessary privileges to SSH and forward
-TCP ports. For more information see, the page on
+server. This account must have the necessary privileges to  use SSH and
+forward TCP ports. For more information see, the page on
 [[Server Authentication|Server-Authentication]].
 
 ### How do I generate verbose logging output
-Both the client and the server will log output to the client when started from
+Both the client and the server will log output to the console when started from
 the command line with the "-L DEBUG" flag. When starting the server, it is also
 recommended to specify the "-f" flag to keep the process in the foreground.

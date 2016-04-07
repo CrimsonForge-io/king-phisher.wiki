@@ -9,7 +9,7 @@ This issue can be verified by checking the server log for the message "WARNING
 denying request due to lack of a valid id". Users have three options for testing
 landing pages when the `require_id` setting is enabled.
 
- 1. **Recommended:** Users can send themselves a test email and click the link
+ 1. **Recommended:** Users can send themselves a test email and click the link with `<a href="{{ url.webserver }}">click me</a>`
    * Afterwards the visit can be deleted from the campaign from the client
  1. Users can check that the page is being served using the "Verify URL" button
    in the client

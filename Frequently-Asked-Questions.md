@@ -9,7 +9,9 @@ This issue can be verified by checking the server log for the message "WARNING
 denying request due to lack of a valid id". Users have three options for testing
 landing pages when the `require_id` setting is enabled.
 
- 1. **Recommended:** Users can send themselves a test email and click the link with `<a href="{{ url.webserver }}">click me</a>`
+ 1. **Recommended:** Users can send themselves a test email utilizing the jinja 
+    HTML reference of `<a href="{{ url.webserver }}">click me</a>`to provide yourself
+    and targets an ID to access the page.
    * Afterwards the visit can be deleted from the campaign from the client
  1. Users can check that the page is being served using the "Verify URL" button
    in the client

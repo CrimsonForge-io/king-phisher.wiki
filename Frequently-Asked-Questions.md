@@ -1,5 +1,4 @@
-## Frequently Asked Questions
-### I'm getting a 404 / error page on the server
+## I'm getting a 404 / error page on the server
 If a 404 / "Page Not Found" is being shown when a landing page is being viewed
 or tested this is most likely due to the server's `require_id` setting. The
 `require_id` setting is **enabled by default** and prevents users from
@@ -16,14 +15,14 @@ landing pages when the `require_id` setting is enabled.
    in the client
  1. Users can disable the `require_id` setting on the server and restart it
 
-### What are the default credentials
+## What are the default credentials
 There are no default credentials for King Phisher. The credentials that the
 client UI prompts for are the credentials to an account on the King Phisher
 server. This account must have the necessary privileges to  use SSH and
 forward TCP ports. For more information see, the page on
 [[Server Authentication|Server-Authentication]].
 
-### How do I generate verbose logging output
+## How do I generate verbose logging output
 Both the client and the server will log output to the console when started from
 the command line with the "-L DEBUG" flag. When starting the server, it is also
 recommended to specify the "-f" flag to keep the process in the foreground.

@@ -34,6 +34,41 @@ way that a "username" and a "password" parameter are sent to any resource on the
 King Phisher server via either a GET or POST request. The server will then
 record the values of these parameters in the campaign database.
 
+Example HTML form for credential harvesting:
+```html
+<form method="post" autocomplete="off">
+  <h2>Please Sign-in</h2>
+  <input name="username" placeholder="User" autofocus /><br />
+  <input name="password" type="password" placeholder="Password" /><br />
+  <br />
+  <button type="submit">Sign in</button>
+</form>
+```
+
+#### Pages For Not Logging Passwords
+Sometimes it's desirable to only know what users submitted their credentials and
+not actually log and store them on the King Phisher server. HTML forms for
+logging credentials can easily be converted to drop the password from the
+HTTP request so it is never sent to the King Phisher. In this configuration the
+server is only sent the username and not the password. A blank password will
+show up in the logs and database of the server.
+
+To do this simply drop the `name` field from the password input and add an
+additional hidden input field with a blank value. Both a username and password
+must be sent to the server, and using this technique a blank password will
+always be sent to the server.
+
+Example HTML form for logging only usernames who submit credentials:
+```html
+<form method="post" autocomplete="off">
+  <h2>Please Sign-in</h2>
+  <input name="username" placeholder="User" autofocus /><br />
+  <input type="password" placeholder="Password" /><br />
+  <input type="hidden" name="password" value="" /><br />
+  <button type="submit">Sign in</button>
+</form>
+```
+
 ### Pages For Exploitation
 Server pages can also host any javascript including [BeEF hooks][beef-project]
 which can facilitate launching browser based exploits. While javascript can be

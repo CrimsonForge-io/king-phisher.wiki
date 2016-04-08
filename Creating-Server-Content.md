@@ -53,10 +53,12 @@ HTTP request so it is never sent to the King Phisher. In this configuration the
 server is only sent the username and not the password. A blank password will
 show up in the logs and database of the server.
 
-To do this simply drop the `name` field from the password input and add an
-additional hidden input field with a blank value. Both a username and password
-must be sent to the server, and using this technique a blank password will
-always be sent to the server.
+To do this simply remove the `name` field from the password input and add an
+additional hidden input field named password with a blank value. A password
+field will still be shown to the user however it will not send it's value to the
+server due to it not being named. Both a username and password must be sent to
+the server, and using this technique a blank password will always be sent to the
+server from the hidden input field.
 
 Example HTML form for logging only usernames who submit credentials:
 ```html

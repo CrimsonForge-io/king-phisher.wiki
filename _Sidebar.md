@@ -2,7 +2,9 @@
 
 [[Frequently Asked Questions|Frequently-Asked-Questions]]
 
-[How To Videos][how-to-videos]
+## Videos
+- [How To Videos][how-to-videos]
+- [[User Awareness Training Videos|Server-Pages-With-Jinja#available-training-videos]]
 
 ## Using King Phisher
 1. [[Getting Started|Getting-Started]]

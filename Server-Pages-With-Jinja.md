@@ -81,6 +81,14 @@ The following example illustrates a simple page which embeds a video which must 
 </html>
 ```
 
+#### Available Training Videos
+SecureState has provided two prerecorded training videos for use in simple
+awareness exercises. These videos can be embedded into training pages as
+outlined above.
+
+* [With Credentials](https://www.youtube.com/watch?v=vT_DTmEZzpY)
+* [Without Credentials](https://www.youtube.com/watch?v=BvbpFyQVbs4)
+
 ## Requiring Basic Authentication
 King Phisher server templates can be configured to require that the user
 authenticate to the page using basic authentication. In this case, the first

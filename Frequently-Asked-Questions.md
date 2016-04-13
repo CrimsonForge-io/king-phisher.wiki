@@ -28,3 +28,19 @@ forward TCP ports. For more information see, the page on
 Both the client and the server will log output to the console when started from
 the command line with the "-L DEBUG" flag. When starting the server, it is also
 recommended to specify the "-f" flag to keep the process in the foreground.
+
+## How do I send messages through GMail
+In order to send messages from GMail, it is necessary to use the GMail SMTP
+servers. While sending messages through GMail's SMTP servers, it's common to
+receive a `Failed to send message` error. This can be due to malicious content
+being detected in the message. Additionally the `Source Email` settings must
+correspond to the `SMTP Username` in order for the message to be accepted.
+
+The following settings need to be configured to as shown.
+
+| Setting Name     | Setting Value        |
+|:-----------------|:---------------------|
+| SMTP Server      | `smtp.gmail.com:465` |
+| SMTP Username    | `USERNAME@gmail.com` |
+| Connect With SSL | On                   |
+| Tunnel Over SSH  | Off                  |

@@ -29,3 +29,11 @@ The command to install it separately is:
 | Visits Timeline          | Visits plotted over time                                             |
 
 \* *Graphs which require the basemaps package to be available*
+
+### Graph Details
+Some graphs (such as the Campaign Overview) have entries for "unique" measurements in addition to
+generic measurements. In this case the term "unique" is used to differentiate actions which can be
+repeated to increment the counter. For example, if Alice and Bob are both sent an email and Alice
+clicks once while Bob clicks twice, all three visits will be counted. Three visits total will be
+tallied as the landing page was visited three times, however only two unique visits will be counted
+due to one visit being a repeat from Bob.

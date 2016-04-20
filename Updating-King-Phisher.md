@@ -17,7 +17,17 @@ For best results, both the client and server should be updated at the same time 
 After updating the server component, additional settings may be required in the configuration. The current configuration file can be validated using the command ```sudo ./KingPhisherServer --verify-config server_config.yml```. Required options that are missing from the configuration will be listed in the output. Examples of the required options can be found in the template [server configuration](https://github.com/securestate/king-phisher/blob/master/data/server/king_phisher/server_config.yml) file. Edit the existing configuration file to add the missing settings.
 
 ## Beta Testing
-King Phisher releases it's latest stable versions to the master branch. For users that are interested in beta-testing the latest features, the dev branch can be checked out instead. Any issues found with the dev branch should be reported by opening an [issue](https://github.com/securestate/king-phisher/issues).
+King Phisher releases it's latest stable versions to the master branch however
+this is done relatively infrequently to ensure stability. Public changes and
+updates are generally staged in the dev branch for a period of testing. Users
+that are interested in beta-testing the latest features, the dev branch 
+should be checked out instead. Any issues found with the dev branch should be
+reported by opening an [issue][issues].
+
+Due to the nature of the dev branch being used as a staging area for public
+testing, it is likely to have minor issues. Please be patient as they are
+addressed. Thoroughly testing King Phisher is an important part of releasing
+stable versions.
 
 *Thank you for beta testing!*
 
@@ -29,4 +39,11 @@ The procedure to checkout the dev branch for the first time is:
 [user@localhost king-phisher]$ sudo pip install -r requirements.txt
 ```
 
-After the dev branch has been checked out, it can be updated using the same procedure described in the updating from [[git section|Updating-King-Phisher#how-to-update-from-git]].
+After the dev branch has been checked out, it can be updated using the same
+procedure described in the updating from
+[[git section|Updating-King-Phisher#how-to-update-from-git]].
+
+The changes in the beta branch are generally merged into the master branch every
+2 to 6 weeks.
+
+[issues]: https://github.com/securestate/king-phisher/issues

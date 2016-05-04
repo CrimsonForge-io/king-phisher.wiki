@@ -18,6 +18,7 @@
 ## Additional Resources
 - [[Campaign Notifications|Campaign-Notifications]]
 - [[Client Graphs|Graphs]]
+- [[Client Plugins|Client-Plugins]]
 - [[Client UI|Client-UI]]
 - [[Database|Database]]
 - [[Docker|Docker]]

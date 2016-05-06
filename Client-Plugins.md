@@ -17,5 +17,5 @@ can be seen within the "Plugin Information" section of the manager window.
 ### Writing Plugins
 To get started with writing a plugin, please see the [developer documentation].
 
-[developer documentation]: https://king-phisher.readthedocs.io/en/latest/
+[developer documentation]: http://king-phisher.readthedocs.io/en/latest/plugins.html
 [king-phisher-plugins]: https://github.com/securestate/king-phisher-plugins

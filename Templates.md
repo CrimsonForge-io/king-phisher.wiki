@@ -84,10 +84,18 @@ The following variables are available for writing web pages hosted on the King P
 Variable Name              | Variable Value
 ----------------------------------|---------------
 client.address                    | The clients IP address
+client.campaign.created*          | The client's campaign's created time stamp
+client.campaign.credential_count* | How many credentials have been received as part of this client's campaign
+client.campaign.expiration*       | The client's campaign's expiration time stamp
+client.campaign.has_expired*      | Whether or not the client's campaign has expired
+client.campaign.message_count*    | How many messages have been sent as part of this client's campaign
+client.campaign.name*             | The name of the campaign that this client is associated with
+client.campaign.visit_count*      | How many visits have been received as part of this client's campaign
 client.company.name*              | The name of the company associated with the campaign
 client.company.url_email*         | A URL to the company's webmail
 client.company.url_main*          | A URL to the company's main website
 client.company.url_remote_access* | A URL to the company's remote access solution
+client.credential_count*          | The number of credentials this client has submitted
 client.email_address*             | The email address that was targeted
 client.first_name*                | The first name of the user that the message was sent to
 client.last_name*                 | The last name of the user that the message was sent to

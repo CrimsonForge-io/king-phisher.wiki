@@ -1,20 +1,16 @@
 # Upgrading to Python 3
-
 As the new versions of our supported operating systems are coming out shortly,
 Python 2 will also be phased out. Upgrading to Python 3 is a fairly simple
 process which can be done by running a few simple commands. But first, make sure
-your King Phisher is up to date and Python 3 is installed. 
+King Phisher is up to date and Python 3 is installed. Python 3.4 is the minimum
+supported version for Python 3.x.
 
-Installing Python 3
-
-For Ubuntu/Debian/Kali
+Install Python3 and it's development headers.
 ```bash
-sudo apt-get install python3
-```
-
-For Fedora, it should already be installed by default, but just in case
-```bash
-sudo dnf install python3
+# for Debian / Kali / Ubuntu
+sudo apt-get install python3 python3-dev
+# for Fedora
+sudo dnf install python3 python3-devel
 ```
 
 Updating King Phisher
@@ -22,7 +18,9 @@ Updating King Phisher
 git pull origin master
 ```
 
-Next, make sure you have all of the requirements updated by running
+Next, make sure you have all of the requirements updated by running. This
+assumes that all required system libraries were previously installed by the
+included `tools/install.sh` script.
 ```bash
 python3 -m pip install requirements.txt
 ```

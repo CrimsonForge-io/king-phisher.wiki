@@ -12,6 +12,7 @@ King Phisher is only to be used for legal applications when the explicit
 permission of the targeted organization has been obtained.
 
 ## Feature Overview
+ * Fully open source means there's no limits on use
  * Run multiple phishing campaigns simultaneously
  * View detailed graphs regarding the campaign results
  * Send email with embedded images for a more legitimate appearance
@@ -53,6 +54,8 @@ King Phisher uses the packaged web server that comes standard with Python making
 configuring a separate instance unnecessary.
 
 ### Open Source
+Being a truly open source phishing solution means there are no limits on
+how frequently campaigns are run or how large they are.
 The Python programming language makes it possible to modify the King Phisher
 source code to suite the specific needs of the user. Alternatively end users
 not interested in modifying the source code are welcome to

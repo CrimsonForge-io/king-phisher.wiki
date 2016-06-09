@@ -37,12 +37,21 @@ running the command:
 
 To specify additional certificates for hostnames, add an entry into the
 `ssl_hosts` server section. This list takes entries with at least a `host` and
-`ssl_cert` to define the hostname and SSL certificate file respectively.
+`ssl_cert` to define the hostname and SSL certificate file respectively. Please
+note that a default certificate must still be specified in the `ssl_cert` field.
+If the client requests a hostname that does not have a specific certificate or
+the client does not specify a hostname at all, the default certificate will be
+prestend.
 
 An example configuration:
 ```yaml
+  # define the default certificate
+  ssl_cert: /path/to/default.crt
+  ssl_key: /path/to/default.key
+  # define additional certificates for specific hostnames
   ssl_hosts:
     - host: king-phisher.com
-      ssl_cert: /path/to/king-phisher.com.pem
+      ssl_cert: /path/to/king-phisher.com.crt
+      ssl_key: /path/to/king-phisher.com.key
     # additional entries can be added
 ```

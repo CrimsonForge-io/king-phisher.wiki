@@ -28,11 +28,11 @@ permission of the targeted organization has been obtained.
  * Docker image for the server
  * Send email with calendar invitations
 
-## Documentation [![Documentation Status](https://readthedocs.org/projects/king-phisher/badge/?version=latest&style=flat-square)](http://king-phisher.readthedocs.org/en/latest)
+## Documentation [![Documentation Status](https://readthedocs.org/projects/king-phisher/badge/?version=latest&style=flat-square)](http://king-phisher.readthedocs.io/en/latest)
 The intention of this wiki is to hold documentation useful for the users of King
 Phisher. Advanced users looking to modify the source code or contribute to the
 project should look through the technical documentation available on
-[ReadTheDocs](https://king-phisher.readthedocs.org/en/latest/). Furthermore the
+[ReadTheDocs](https://king-phisher.readthedocs.io/en/latest/). Furthermore the
 documentation contained within this wiki is for the latest, often upcoming
 release of King Phisher. As such, some features may be documented and discussed
 within the wiki that are not yet available on the master branch. To beta test

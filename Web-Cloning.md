@@ -8,6 +8,9 @@ menu.
 The cloning dialog allows the user to specify a web page that is to be cloned
 to the local system. After cloning it is highly recommended that the cloned
 resources be manually reviewed to ensure compatibility as server template pages.
+Specifically, in order to log submitted credentials the form fields may need
+to be renamed to `username` and `password`. King Phisher does not modify any
+forms automatically as part of the cloning process.
 
 After the target page has been cloned and any necessary changes have been made
 to the local copy, the resources can be uploaded to the server's web root for

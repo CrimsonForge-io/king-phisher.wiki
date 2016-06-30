@@ -5,14 +5,18 @@ from the [king-phisher-plugins] repository.
 ### Installing Plugins
 To install a plugin, place the file into the
 `$HOME/.config/king-phisher/plugins` folder. After the plugin has been copied,
-open the `Tools > Plugin Manager` window to enable it. Some plugins may have
-compatibility constraints such as:
+open the `Tools > Plugin Manager` window to enable it.
+
+![The Plugin Manager Window](https://raw.githubusercontent.com/securestate/king-phisher/screenshots/plugin-manager.png)
+
+Some plugins may have compatibility constraints such as:
  * Minimum version of King Phisher
  * Additional Python packages
 
 Plugins which do not have their compatibility requirements met will not be
-able to be loaded. The specific requirements which are present and missing
-can be seen within the "Plugin Information" section of the manager window.
+able to be used. The specific requirements which are present and missing
+can be seen by clicking the "Compatible:" link within the "Plugin Information"
+section of the manager window.
 
 ### Writing Plugins
 To get started with writing a plugin, please see the [developer documentation].

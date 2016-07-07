@@ -18,6 +18,11 @@ Alice,Liddle,12345678900@YOURAPIKEY.clockworksms.com
 Calie,Liddle,14327650098@YOURAPIKEY.clockworksms.com
 ```
 
+### Clockwork API Plugin
+A [clockwork api plugin][4] is available which, when enabled, will automatically
+update phone numbers into email addresses suitable for use with the Clockwork
+API.
+
 ## Creating The Email
 Once the target list has been created an email can be crafted containing the
 desired text to send to the intended recipients via SMS. The Clockwork SMS email
@@ -49,3 +54,4 @@ by their [documentation][3].
 [1]: https://www.clockworksms.com/
 [2]: https://countrycode.org/
 [3]: https://www.clockworksms.com/doc/easy-stuff/email-interface/send-sms/
+[4]: https://github.com/securestate/king-phisher-plugins/blob/master/client/clockwork_sms.py

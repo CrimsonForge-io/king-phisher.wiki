@@ -79,6 +79,29 @@ through the client's GUI configuration dialog. By setting the BeEF hook through
 the King Phisher configuration, clients will load the hook on all pages which
 load the King Phisher javascript resource.
 
+### Pages For Training
+Sometimes it is desirable to present the user visiting a landing page with
+training material to inform them regarding the mistake that they made. During
+these types of campaigns, King Phisher users can prompt phishing targets to
+acknowledge that they have read and understand the training materials. This
+acknowledgement is then presented in the King Phisher client under the "Trained"
+column in the `View Campaign > Messages` tab.
+
+In order for this field to be set, the visitor needs to have a HTML form which
+makes a request to any resource on the King Phisher server with the query
+parameter "trained" set to "true".
+
+Example HTML form for acknowledging training:
+```html
+<form method="post">
+  <p style="text-align: center;">
+    <em>Please click "I Agree" to acknowledge this training.</em>
+    <input type="hidden" name="trained" value="true">
+    <input id="trained-input" type="submit" value="I Agree" />
+  </p>
+</form>
+```
+
 ## Configuring The Web Root
 The King Phisher server setting `require_id` can be configured to true to only
 serve pages when a resource is requested with a uid that can be associated with

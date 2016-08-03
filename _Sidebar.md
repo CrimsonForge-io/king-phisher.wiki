@@ -24,6 +24,7 @@
 - [[Docker|Docker]]
 - [[Sender Policy Framework|Sender-Policy-Framework]]
 - [[Template Files|Templates]]
+- [[Server Plugins|Server-Plugins]]
 - [[SMS Phishing|SMS-Phishing]]
 
 [how-to-videos]: https://securestate.wistia.com/projects/laevqz2p29

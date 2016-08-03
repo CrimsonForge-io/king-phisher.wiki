@@ -27,6 +27,7 @@ permission of the targeted organization has been obtained.
  * Geo location of phishing visitors
  * Docker image for the server
  * Send email with calendar invitations
+ * Plugin support for extending both the [[Client|Client-Plugins]] and [[Server|Server-Plugins]]
 
 ## Documentation [![Documentation Status](https://readthedocs.org/projects/king-phisher/badge/?version=latest&style=flat-square)](http://king-phisher.readthedocs.io/en/latest)
 The intention of this wiki is to hold documentation useful for the users of King
@@ -70,5 +71,5 @@ lack of a web interface reduces the exposure of the King Phisher operator to
 web related vulnerabilities such as XSS.
 
 ## More Information
-For more information, users are welcome to join the IRC channel
+For more information question or just to chat with us, join the IRC channel
 [#king-phisher](http://webchat.freenode.net/?channels=%23king-phisher) on Freenode.

@@ -41,6 +41,13 @@ new features, please use git to check out the **dev** branch, steps on how to do
 this are available
 [here](https://github.com/securestate/king-phisher/wiki/Updating-King-Phisher#beta-testing).
 
+## Additional King Phisher Repositories
+Some auxiliary King Phisher components are hosted separately in the following
+repositories.
+
+ * [Plugins Repository](https://github.com/securestate/king-phisher-plugins)
+ * [Templates Repository](https://github.com/securestate/king-phisher-templates)
+
 ## Why Use King Phisher
 ### Fully Featured And Flexible
 King Phisher was created out of a need for an application that would facilitate

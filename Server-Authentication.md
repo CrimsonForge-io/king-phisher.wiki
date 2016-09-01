@@ -9,13 +9,17 @@ connection to the server for port-forwarding RPC requests. Each RPC request is
 also authenticated using the same credential pair. The server can restrict users
 which are permitted to login to members of a specific group using the
 `authentication.group` configuration setting. By default any valid system user
-is permitted to authenticate, granted they can connect via SSH.
+is permitted to authenticate, granted they can connect via SSH and forward a 
+TCP port to the localhost.
 
 The King Phisher client will automatically select and use an SSH key that is
 available from the users environment via ssh-agent. If the user has multiple SSH
 keys then one can be specified in the `~/.config/king_phisher/config.json` file
 under the `ssh_preferred_key` setting. **Only DSA and RSA OpenSSH-style keys are
-supported**, such as those created with the `ssh-keygen` utility.
+supported**, such as those created with the `ssh-keygen` utility. Using an SSH
+key does not remove the requirement for a password. In order to authenticate to
+the server process, a password must be specified regardless of whether or not a
+key is used to connect via SSH.
 
 The `ssh_preferred_key` option accepts the following formats:
 

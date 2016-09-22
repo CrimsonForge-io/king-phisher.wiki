@@ -46,3 +46,26 @@ The following settings need to be configured to as shown.
 | SMTP Username    | `USERNAME@gmail.com` |
 | Connect With SSL | On                   |
 | Tunnel Over SSH  | Off                  |
+
+## King Phisher Server is failing to start
+If the King Phisher Server fails to start with the a stack trace that has `FATAL: password authentication failed for user "king_phisher"` it is because the PostgreSQL username and password in the configuration file is incorrect. Update the server configuration file to the correct password for the database user and restart the king phisher server.
+
+To change the a password on a PostgreSQL user please refer to the [PostgreSQL Documentation](https://www.postgresql.org/docs/9.5/static/index.html).
+
+Then edit the server_config.yml file's database: line to look something similar to.
+
+`database: postgresql://username:yourreallylongstrongpasswordhere@localhost/king_phisher`
+
+Sample journalctl -u king-phisher failure to start from incorrect database username and password.
+```
+python3[xxxx]: File "/usr/local/lib/python3.5/dist-packages/sqlalchemy/engine/default.py", line 385, in connect
+python3[xxxx]: return self.dbapi.connect(cargs, *cparams)
+python3[xxxx]: File "/usr/local/lib/python3.5/dist-packages/psycopg2/init.py", line 164, in connect
+python3[xxxx]: conn = _connect(dsn, connection_factory=connection_factory, async=async)
+python3[xxxx]: sqlalchemy.exc.OperationalError: (psycopg2.OperationalError) FATAL: password authentication failed for user "king_phisher"
+python3[xxxx]: FATAL: password authentication failed for user "king_phisher"
+systemd[1]: king-phisher.service: Daemon never wrote its PID file. Failing.
+systemd[1]: Failed to start King Phisher Server.
+systemd[1]: king-phisher.service: Unit entered failed state.
+systemd[1]: king-phisher.service: Failed with result 'resources'.
+```

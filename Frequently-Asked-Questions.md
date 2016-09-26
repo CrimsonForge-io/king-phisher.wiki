@@ -48,9 +48,9 @@ The following settings need to be configured to as shown.
 | Tunnel Over SSH  | Off                  |
 
 ## King Phisher Server is failing to start
-If the King Phisher Server fails to start with the a stack trace that has `FATAL: password authentication failed for user "king_phisher"` it is because the PostgreSQL username and password in the configuration file is incorrect. Update the server configuration file to the correct password for the database user and restart the king phisher server.
+If the King Phisher server fails to start with the a stack trace that has `FATAL: password authentication failed for user "king_phisher"` it is because the PostgreSQL username and password in the configuration file is incorrect. Update the server configuration file to the correct password for the database user and restart the king-phisher service.
 
-To change the a password on a PostgreSQL user please refer to the [PostgreSQL Documentation](https://www.postgresql.org/docs/9.5/static/index.html).
+To change the password for a PostgreSQL user please refer to the [PostgreSQL Documentation](https://www.postgresql.org/docs/9.5/static/index.html).
 
 Then edit the server_config.yml file's database: line to look something similar to.
 

@@ -47,6 +47,9 @@ The following settings need to be configured to as shown.
 | Connect With SSL | On                   |
 | Tunnel Over SSH  | Off                  |
 
+If you have 2-factor authentication on your gmail account. You will need to set up an `app password`.
+Google support for [application passwords](https://support.google.com/accounts/answer/185833?hl=en)
+
 ## King Phisher Server is failing to start
 If the King Phisher server fails to start with the a stack trace that has `FATAL: password authentication failed for user "king_phisher"` it is because the PostgreSQL username and password in the configuration file is incorrect. Update the server configuration file to the correct password for the database user and restart the king-phisher service.
 

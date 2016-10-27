@@ -27,6 +27,9 @@ last_month              | Adjust a datetime instance to reflect last months's da
 last_year               | Adjust a datetime instance to reflect last year's date
 **Misc String**         | *Filters useful for miscellaneous string operations*
 cardinalize             | Conditionally change a number to be plural based on the argument
+decode                  | Decode a string from one of the [supported encodings](#supported-encodings)
+encode                  | Encode a string into one of the [supported encodings](#supported-encodings)
+hash                    | Calculate the hash of a string using the specified algorithm
 ordinalize              | Adjust a number to a human readable ordinal such as 1 to 1st
 pluralize               | Adjust a singular word to be plural
 singularize             | Adjust a plural word to be singular
@@ -45,6 +48,16 @@ Jinja Code: ```{{ time.local|tomorrow|strftime('%A %B %d, %Y') }}```
 Output: ```Sunday May 25, 2014```
 
 [strftime.org](http://strftime.org/) is an excellent reference for directives of the strftime function.
+
+### Supported Encodings
+The following are the supported encoding formats for the `encode` and `decode`
+template filters.
+
+* base16
+* base32
+* base64
+* hex
+* rot-13
 
 ## Message Templates
 The following variables are available for creating emails using the King Phisher client.
@@ -132,7 +145,6 @@ To disable the autoescape extension, place the desired code in a ```{% autoescap
 
 ## Advanced Template Recipes
 **Create a random order number**
-Print random integer as a order number:
 
 Jinja Code: ```Order number: #{{ random_integer(100,999) }}-{{ random_integer(100,999) }}-{{ random_integer(100000,999999) }}```
 
@@ -160,3 +172,7 @@ Jinja Recipe:
     <meta http-equiv="refresh" content="0;url=./phishing-website.html">
 {% endif %}
 ```
+
+**Link to a user's Gravatar**
+
+Jinja Recipe: ```https://gravatar.com/avatar/{{ sender.email | lower | hash('md5') | encode('hex') | lower }}?s=320```

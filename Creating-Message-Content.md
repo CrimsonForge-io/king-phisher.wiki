@@ -1,3 +1,8 @@
+## Dynamic Subjects
+The subject line used for messages is also treated as a template just like the
+message body is. This can be used to render dynamic subject lines for each
+message recipient.
+
 ## Embedding Images Into Messages
 Images can be embedded into message content two different ways depending on
 where the image is hosted. When both options are available, embedding local

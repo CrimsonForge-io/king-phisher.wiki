@@ -2,7 +2,7 @@
 
 [[Frequently Asked Questions|Frequently-Asked-Questions]]
 
-[[Want King Phisher Hosted For You?|hosted-king-phisher]]
+[Want King Phisher Hosted For You?][hosted-king-phisher]
 
 ## Videos
 - [How To Videos][how-to-videos]

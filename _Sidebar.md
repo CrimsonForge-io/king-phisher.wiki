@@ -1,6 +1,8 @@
-[[Home|Home]]
+[[Wiki Home|Home]]
 
 [[Frequently Asked Questions|Frequently-Asked-Questions]]
+
+[[Want King Phisher Hosted For You?|hosted-king-phisher]]
 
 ## Videos
 - [How To Videos][how-to-videos]
@@ -27,4 +29,5 @@
 - [[Server Plugins|Server-Plugins]]
 - [[SMS Phishing|SMS-Phishing]]
 
+[hosted-king-phisher]: https://www.securestate.com/services/phishing-self-service
 [how-to-videos]: https://securestate.wistia.com/projects/laevqz2p29

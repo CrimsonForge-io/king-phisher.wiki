@@ -31,25 +31,6 @@ Both the client and the server will log output to the console when started from
 the command line with the "-L DEBUG" flag. When starting the server, it is also
 recommended to specify the "-f" flag to keep the process in the foreground.
 
-## How do I send messages through GMail
-In order to send messages from GMail, it is necessary to use the GMail SMTP
-servers. While sending messages through GMail's SMTP servers, it's common to
-receive a `Failed to send message` error. This can be due to malicious content
-being detected in the message. Additionally the `Source Email` settings must
-correspond to the `SMTP Username` in order for the message to be accepted.
-
-The following settings need to be configured to as shown.
-
-| Setting Name     | Setting Value        |
-|:-----------------|:---------------------|
-| SMTP Server      | `smtp.gmail.com:465` |
-| SMTP Username    | `USERNAME@gmail.com` |
-| Connect With SSL | On                   |
-| Tunnel Over SSH  | Off                  |
-
-If you have 2-factor authentication on your gmail account. You will need to set up an `app password`.
-Google support for [application passwords](https://support.google.com/accounts/answer/185833?hl=en)
-
 ## King Phisher Server is failing to start
 If the King Phisher server fails to start with the a stack trace that has `FATAL: password authentication failed for user "king_phisher"` it is because the PostgreSQL username and password in the configuration file is incorrect. Update the server configuration file to the correct password for the database user and restart the king-phisher service.
 

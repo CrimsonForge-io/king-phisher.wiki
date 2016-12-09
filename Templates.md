@@ -73,7 +73,12 @@ client.email\_address      | The target's email address
 client.first\_name         | The target's first name
 client.last\_name          | The target's last name
 client.message\_id         | The unique tracking identifier (this is the same as uid)
-message\_type              | The type of the message being sent, either 'email' or 'calendar_invite'
+message.attachment         | The path to the attachment file if configured
+message.importance         | The importance level of the message
+message.sensitivity        | The sensitivity level of the message
+message.subject            | The subject of the message
+message.template           | The path to the message template file
+message.type               | The type of the message being sent, either 'email' or 'calendar_invite'
 sender.email               | The email address in the "Source Email (MIME)" field
 sender.friendly\_alias     | The value of the "Friendly Alias" field
 sender.reply\_to           | The value of the "Reply To" field

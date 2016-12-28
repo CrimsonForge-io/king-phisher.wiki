@@ -68,6 +68,8 @@ calendar\_invite.all\_day* | Whether or not the event is scheduled to take all d
 calendar\_invite.location* | The location for the event
 calendar\_invite.start*    | A datetime instance representing the event's start time
 calendar\_invite.summary*  | The summary for the calendar invite event
+campaign.id                | The current campaign's unique identifier
+campaign.name              | The current campaign's name
 client.company\_name       | The target's company name
 client.email\_address      | The target's email address
 client.first\_name         | The target's first name

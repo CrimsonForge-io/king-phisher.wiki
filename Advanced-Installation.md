@@ -53,7 +53,7 @@ directory as such: ```sudo tools/install.sh```. This will download all the
 required packages and set up a default server configuration. The automated
 installation process may take up to 20 minutes to complete depending on
 the speed at which packages are downloaded. The ```tools/install.sh``` script has
-[additional options](###Install-Script-Options)
+[additional options](#install-script-options)
 
 ```bash
 cd king-phisher

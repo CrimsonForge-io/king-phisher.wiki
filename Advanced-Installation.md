@@ -1,6 +1,6 @@
 #TLDR
 ## Linux Quick Install
-For quick install on [Supported Linux Operating Systems][operating-systems]
+For quick install on [Supported Linux Operating Systems](#install-script-supported-flavors)
 ```bash
 wget -q https://github.com/securestate/king-phisher/raw/master/tools/install.sh && \
 sudo bash ./install.sh
@@ -113,8 +113,7 @@ Recommended Linux Flavors:
 
 [beta-testing]: https://github.com/securestate/king-phisher/wiki/Updating-King-Phisher#beta-testing
 [downloads-status]: https://img.shields.io/github/downloads/securestate/king-phisher/total.svg?style=flat-square
-[minimum-req]: https://github.com/securestate/king-phisher/blob/installmd_update/INSTALL.md#recommended-minimum-requirements
-[operating-systems]: https://github.com/securestate/king-phisher/blob/installmd_update/INSTALL.md#install-script-supported-flavors
+[minimum-req]: https://github.com/securestate/king-phisher/wiki/Advanced-Installation#recommended-minimum-requirements
 [readme]: https://github.com/securestate/king-phisher/blob/master/README.md
 [releases]: https://github.com/securestate/king-phisher/releases
 [videos]: https://securestate.wistia.com/projects/laevqz2p29

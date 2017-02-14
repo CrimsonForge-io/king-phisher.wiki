@@ -31,6 +31,28 @@ its own HTTP server and does not require an additional one such as Apache, or
 Nginx. Running an additional server such as Apache or Nginx will likely result
 in a conflict in when trying to bind to a default port.
 
+### Recommended Minimum Requirements
+It is recommended that King Phisher be run on a system which exceeds the host
+operating systems minimum requirements. At this time a minimum of 2048 MB of RAM
+and at least a CPU with 2 cores running at 1.5 GHz is sufficient. Furthermore
+the hard disk should have additional space on top of the host OS recommendations
+for the installation of required packages. For the client it is recommended that
+the display support a minimum resolution of 1024x800.
+
+Recommended Linux Flavors:
+ * King Phisher Server - [Ubuntu Server LTS](http://www.ubuntu.com/download/server)
+ * King Phisher Client - [Ubuntu GNOME](https://ubuntugnome.org/download/)
+
+### Install Script Supported Flavors
+| Linux Flavor | Client Support | Server Support |
+|:-------------|:--------------:|:--------------:|
+| BackBox      | yes            | yes            |
+| CentOS       | no             | yes            |
+| Debian       | yes            | yes            |
+| Fedora       | yes            | yes            |
+| Kali         | yes            | yes            |
+| Ubuntu       | yes            | yes            |
+
 ## Linux Install Steps
 
 The following steps walk through advanced steps of installing King Phisher on Linux into a
@@ -67,21 +89,21 @@ SQLite to support future database upgrades. For more information on selecting
 and configuring a database backend, please see the
 [wiki][wiki].
 
-### Install Script Supported Flavors
-| Linux Flavor | Client Support | Server Support |
-|:-------------|:--------------:|:--------------:|
-| BackBox      | yes            | yes            |
-| CentOS       | no             | yes            |
-| Debian       | yes            | yes            |
-| Fedora       | yes            | yes            |
-| Kali         | yes            | yes            |
-| Ubuntu       | yes            | yes            |
-
 ### Install Script Options
 The installation script supports a number of command line options. The latest of
 which can be viewed by running `tools/install.sh --help`. These options can be
 used to (for example) install King Phisher client or server components from
 another automation tool such as Ansible.
+
+Install only King Phisher Client
+```bash
+tools/install.sh --skip-server
+```
+
+Install only King Phisher Server
+```bash
+tools/install.sh --skip-client
+```
 
 #### Install Script Environment Variables
 Certain environment variables can also be set to change the default behaviour of
@@ -97,18 +119,6 @@ variables.
 Variables which are not set by default are flags which are toggled when defined.
 For example to skip installing client components the following command could be
 used: ```KING_PHISHER_SKIP_CLIENT=x tools/install.sh```
-
-### Recommended Minimum Requirements
-It is recommended that King Phisher be run on a system which exceeds the host
-operating systems minimum requirements. At this time a minimum of 2048 MB of RAM
-and at least a CPU with 2 cores running at 1.5 GHz is sufficient. Furthermore
-the hard disk should have additional space on top of the host OS recommendations
-for the installation of required packages. For the client it is recommended that
-the display support a minimum resolution of 1024x800.
-
-Recommended Linux Flavors:
- * King Phisher Server - [Ubuntu Server LTS](http://www.ubuntu.com/download/server)
- * King Phisher Client - [Ubuntu GNOME](https://ubuntugnome.org/download/)
 
 
 [beta-testing]: https://github.com/securestate/king-phisher/wiki/Updating-King-Phisher#beta-testing

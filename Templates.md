@@ -77,6 +77,10 @@ client.last\_name          | The target's last name
 client.message\_id         | The unique tracking identifier (this is the same as uid)
 message.attachment         | The path to the attachment file if configured
 message.importance         | The importance level of the message
+message.recipient.bcc      | The target's email address if `message.recipient.field` is `bcc`
+message.recipient.cc       | The optional email address in the CC field
+message.recipient.field    | The field that the target email address is in, either `to`, `cc` or `bcc`
+message.recipient.to       | The email address in the To field
 message.sensitivity        | The sensitivity level of the message
 message.subject            | The subject of the message
 message.template           | The path to the message template file

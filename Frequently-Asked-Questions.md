@@ -31,12 +31,26 @@ Both the client and the server will log output to the console when started from
 the command line with the "-L DEBUG" flag. When starting the server, it is also
 recommended to specify the "-f" flag to keep the process in the foreground.
 
+Starting the King Phisher server with debugging output:
+`sudo ./KingPhisherServer -f -L DEBUG server_config.yml`
+
 ## King Phisher Server is failing to start
-If the King Phisher server fails to start with the a stack trace that has `FATAL: password authentication failed for user "king_phisher"` it is because the PostgreSQL username and password in the configuration file is incorrect. Update the server configuration file to the correct password for the database user and restart the king-phisher service.
+To trouble shoot King Phisher server errors, start the King Phisher server with
+[verbose logging](#how-do-i-generate-verbose-logging-output) and look for error
+messages that correspond to a section below.
 
-To change the password for a PostgreSQL user please refer to the [PostgreSQL Documentation](https://www.postgresql.org/docs/9.5/static/index.html).
+### Database authentication failure
+If the King Phisher server fails to start with the a stack trace that has
+`FATAL: password authentication failed for user "king_phisher"` it is because
+the PostgreSQL username and password in the configuration file is incorrect.
+Update the server configuration file to the correct password for the database
+user and restart the king-phisher service.
 
-Then edit the server_config.yml file's database: line to look something similar to.
+To change the password for a PostgreSQL user please refer to the [PostgreSQL
+Documentation](https://www.postgresql.org/docs/9.5/static/index.html).
+
+Then edit the server_config.yml file's database: line to look something similar
+to.
 
 `database: postgresql://username:yourreallylongstrongpasswordhere@localhost/king_phisher`
 
@@ -52,4 +66,21 @@ systemd[1]: king-phisher.service: Daemon never wrote its PID file. Failing.
 systemd[1]: Failed to start King Phisher Server.
 systemd[1]: king-phisher.service: Unit entered failed state.
 systemd[1]: king-phisher.service: Failed with result 'resources'.
+```
+
+### Socket bind failure
+If the King Phisher server fails to start with an error message regarding
+sockets then it is likely an issue with another application already running on
+the port that King Phisher is configured to use (this is 80 by default). Use the
+[netstat](https://linux.die.net/man/8/netstat) command to identify the service
+that is already using the port, then stop and disable it. Once nothing is using
+the port, the King Phisher server should successfully bind to the configured
+port.
+
+Instances where this issue occur are often due to apache running on the system.
+
+Example socket error messages:
+```
+CRITICAL failed to bind server to address (socket error #98)
+CRITICAL socket error #98 (Address already in use)
 ```

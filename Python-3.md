@@ -24,11 +24,6 @@ Python3.
    server configuration file and restart the service with `systemctl restart
    king-phisher`.
 
-Once King Phisher has been upgraded to Python3, users will need to start both
-the `KingPhisher` and `KingPhisherServer` scripts explicitely with Python3 such
-as: `python3 KingPhisher -L DEBUG` or `python3 KingPhisherServer -L DEBUG`. This
-will remain the case until Python 2.7 support is dropped.
-
 ### Verifying the Upgrade
 By running either the client or server with a log level of `DEBUG` one of the
 first lines logged to the console will include the full version of King Phisher
@@ -37,7 +32,7 @@ verify that King Phisher has successfully been installed with Python 3.
 
 Example version log line:
 ```
-python3 ./KingPhisher -L DEBUG
+./KingPhisher -L DEBUG
 DEBUG    king phisher version: 1.5.1-beta (rev: XXXXXXXX) python version: 3.5.1
 ...
 ```

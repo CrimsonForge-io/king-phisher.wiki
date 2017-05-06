@@ -3,7 +3,7 @@ King Phisher can be used to to run basic SMS phishing campaign in a similar
 manner to standard email campaigns. In order to convieniently send SMS messages
 without prior knowledge of the carrier an external server must be used. For this
 purpose the [Clockwork][1] service can be used. At the time of this writing
-Clockwork charges 0.07 USD per SMS message sent.
+Clockwork charges 0.06 USD per SMS message sent.
 
 Text messages sent through the Clockwork API will be sent from a 5 digit number.
 

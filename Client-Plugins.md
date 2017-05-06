@@ -3,9 +3,9 @@ additional functionality into the King Phisher client. Plugins are available
 from the [king-phisher-plugins] repository.
 
 ### Installing Plugins
-To install a plugin, place the file into the
-`$HOME/.config/king-phisher/plugins` folder. After the plugin has been copied,
-open the `Tools > Plugin Manager` window to enable it.
+To install a plugin, copy the file into the `$HOME/.config/king-phisher/plugins`
+folder. The folder needs to be created if it does not already exist. After the
+plugin has been copied, open the `Tools > Plugin Manager` window to enable it.
 
 ![The Plugin Manager Window](https://raw.githubusercontent.com/securestate/king-phisher/screenshots/plugin-manager.png)
 

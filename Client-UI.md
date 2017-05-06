@@ -1,7 +1,7 @@
 ## Keyboard Shortcuts
 The King Phisher client offers a number of key board shortcuts for quick and
 convenient access to useful operations. The latest keyboard shortcuts are
-listed in the [technical documentation](http://king-phisher.readthedocs.org/en/latest/client_gui/key_shortcuts.html)
+listed in the [technical documentation][key-shortcuts].
 
 ## Text Tables
 Tables of text are used throughout the client for displaying a variety of useful
@@ -36,3 +36,5 @@ The following variables are available:
 | server   | The King Phisher server to connect to.   |
 | username | The user that is logged into the server. |
 | web_root | The web root directory on the server.    |
+
+[key-shortcuts]: https://king-phisher.readthedocs.io/en/latest/client/key_shortcuts.html

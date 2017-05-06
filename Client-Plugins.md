@@ -21,5 +21,5 @@ section of the manager window.
 ### Writing Plugins
 To get started with writing a plugin, please see the [developer documentation].
 
-[developer documentation]: http://king-phisher.readthedocs.io/en/latest/plugins.html
+[developer documentation]: https://king-phisher.readthedocs.io/en/latest/plugins/index.html
 [king-phisher-plugins]: https://github.com/securestate/king-phisher-plugins

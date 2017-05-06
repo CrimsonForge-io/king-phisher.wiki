@@ -4,10 +4,11 @@ from the [king-phisher-plugins] repository.
 
 ### Installing Plugins
 To install a plugin, place the file into the `data/server/king_phisher/plugins`.
-Once installed, a plugin needs to be enabled and have all of it's required
-options set within the server's configuration file. Plugins must be added to the
-`plugins:` section of the config file with their respective options defined in
-a subsection below their name.
+The folder needs to be created if it does not already exist. Once installed, a
+plugin needs to be enabled and have all of it's required options set within the
+server's configuration file. Plugins must be added to the `plugins:` section of
+the config file with their respective options defined in a subsection below
+their name.
 
 ```yaml
   plugins:

@@ -26,13 +26,16 @@ the default credentials would be the same as those of Kali (root / toor). For
 more information see, the page on
 [[Server Authentication|Server-Authentication]]. 
 
-## How do I generate verbose logging output
-Both the client and the server will log output to the console when started from
-the command line with the "-L DEBUG" flag. When starting the server, it is also
-recommended to specify the "-f" flag to keep the process in the foreground.
+## King Phisher Client Fails To Connect
+The King Phisher client will fail to connect to the server with a common error
+message stating "Failed To Connect To The King Phisher RPC Service" when it
+can not initialize an RPC connection. This is most often due to the King Phisher
+service not running on the server. **King Phisher runs it's own server** and it
+needs to be running in order for the client to connect.
 
-Starting the King Phisher server with debugging output:
-`sudo ./KingPhisherServer -f -L DEBUG server_config.yml`
+To fix this error, please ensure that the server is properly installed and
+running on the target server. The King Phisher client can not use another HTTP
+server such as Apache or NGINX.
 
 ## King Phisher Server is failing to start
 To trouble shoot King Phisher server errors, start the King Phisher server with
@@ -84,3 +87,11 @@ Example socket error messages:
 CRITICAL failed to bind server to address (socket error #98)
 CRITICAL socket error #98 (Address already in use)
 ```
+
+## How do I generate verbose logging output
+Both the client and the server will log output to the console when started from
+the command line with the "-L DEBUG" flag. When starting the server, it is also
+recommended to specify the "-f" flag to keep the process in the foreground.
+
+Starting the King Phisher server with debugging output:
+`sudo ./KingPhisherServer -f -L DEBUG server_config.yml`

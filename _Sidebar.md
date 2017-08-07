@@ -2,6 +2,8 @@
 
 [[Frequently Asked Questions|Frequently-Asked-Questions]]
 
+[[Jinja Variables|Templates#global-variables--functions]]
+
 [Want King Phisher Hosted For You?][hosted-king-phisher]
 
 ## Videos

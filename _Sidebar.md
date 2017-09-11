@@ -14,8 +14,8 @@
 1. [[Getting Started|Getting-Started]]
 1. [[Running A Campaign|Running-A-Campaign]]
 1. [[Creating Server Content|Creating-Server-Content]]
- - [[Content Over SSL|Server-SSL-Support]]
- - [[Server Pages With Jinja|Server-Pages-With-Jinja]]
+   - [[Content Over SSL|Server-SSL-Support]]
+   - [[Server Pages With Jinja|Server-Pages-With-Jinja]]
 1. [[Creating Message Content|Creating-Message-Content]]
 1. [[Updating King Phisher|Updating-King-Phisher]]
 

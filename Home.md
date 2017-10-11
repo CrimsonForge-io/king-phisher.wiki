@@ -78,5 +78,5 @@ lack of a web interface reduces the exposure of the King Phisher operator to
 web related vulnerabilities such as XSS.
 
 ## More Information
-For more information question or just to chat with us, join the IRC channel
-[#king-phisher](http://webchat.freenode.net/?channels=%23king-phisher) on Freenode.
+For more information question or just to chat with us, join the King Phisher group
+on [Slack](https://king-phisher-slackin.herokuapp.com/).

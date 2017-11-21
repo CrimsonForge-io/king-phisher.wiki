@@ -12,7 +12,7 @@ the first attempt have failed.
 A common setup for this type of attack involves two user-crafted pages on the King Phisher server. The first page is a
 standard login page with the proper form fields for posting the `username` and `password` to the King Phisher server.
 The first page then submits the credentials to the second page on the King Phisher server (as is necessary for the
-credentials to be record) which uses the `make_csrf_page` Jinja function. This second page then performs any necessary
+credentials to be recorded) which uses the `make_csrf_page` Jinja function. This second page then performs any necessary
 parameter renaming, and then creates a CSRF form to the target page.
 
 Following a successful attack the victim will start on the King Phisher login page, enter their credentials then be

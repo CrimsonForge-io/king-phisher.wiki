@@ -45,6 +45,17 @@ Example HTML form for credential harvesting:
 </form>
 ```
 
+#### Parameter Aliases
+The King Phisher server is regarding the naming of the credential parameters.
+The following table outlines the various possible aliases. In addition to the
+other possible names that parameters can use, they can be in any configuration
+of lowercase uppercase or title-case.
+
+| Parameter Name | Other Possible Names             |
+|:---------------|:---------------------------------|
+| `password`     | `password`, `pass`, `p`          |
+| `username`     | `username`, `user`, `u`, `login` |
+
 #### Pages For Not Logging Passwords
 Sometimes it's desirable to only know what users submitted their credentials and
 not actually log and store them on the King Phisher server. HTML forms for

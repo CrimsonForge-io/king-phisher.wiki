@@ -1,10 +1,24 @@
-The King Phisher server provides Jinja functions to create full HTML pages for common purposes. The full documentation for these functions can be found in the [king_phisher.server.pages][1] documentation. These
-functions can be used to quickly build a full HTML page by calling a single Jinja function.
+The King Phisher server provides Jinja functions to create full HTML pages for common purposes. The full documentation
+for these functions can be found in the [king_phisher.server.pages][1] documentation. These functions can be used to
+quickly build a full HTML page by calling a single Jinja function.
 
 ## CSRF Page
-The CSRF page generator will create an HTML page which will forward the parameters to the target URL. This is useful for simulating a login once a user has submitted their credentials. The page at the target URL must be vulnerable to CSRF type attacks. Once the user has been redirected to the target URL, they will no longer be interacting with the King Phisher server.
+The CSRF page generator will create an HTML page which will forward the parameters to the target URL. This is useful for
+simulating a login to a vulnerable application once a user has submitted their credentials to King Phisher. The page at
+the target URL must be vulnerable to CSRF type attacks. Once the user has been redirected to the target URL, they will
+no longer be interacting with the King Phisher server. This means additional login attempts will not be recorded should
+the first attempt have failed.
 
-A common setup for this type of attack involves a second, user-crafted page with the necessary form fields. The crafted page should post to the CSRF page which will allow King Phisher to record the ```username``` and ```password``` fields before forwarding all of the parameters to the CSRF-vulnerable page.
+A common setup for this type of attack involves two user-crafted pages on the King Phisher server. The first page is a
+standard login page with the proper form fields for posting the `username` and `password` to the King Phisher server.
+The first page then submits the credentials to the second page on the King Phisher server (as is necessary for the
+credentials to be record) which uses the `make_csrf_page` Jinja function. This second page then performs any necessary
+parameter renaming, and then creates a CSRF form to the target page.
+
+Following a successful attack the victim will start on the King Phisher login page, enter their credentials then be
+redirected to the legitimate application after "logging in". Once at the legitimate page they will either be logged in
+if their credentials were correct or presented with the applicable error message as returned by the legitimate login
+page.
 
 The following example will forward all of the request parameters to the target URL.
 ```
@@ -12,10 +26,17 @@ The following example will forward all of the request parameters to the target U
 ```
 
 ### Modifying CSRF Parameters
-Additional Jinja directives can be used to modify the request parameters if necessary. For example, if the target login page requires that the username and password be passed in variables that are not logged by King Phisher, they can be set in the parameters using the Jinja do extension. In the following example, the target page requires that the username be passed in the ```login_name``` variable, so the do extension is used to copy the value from ```username``` to ```login_name```. Using this, the King Phisher server will record the submitted username, and then copy the value to the ```login_name``` parameter so the target page will function.
+Additional Jinja directives can be used to modify the request parameters if necessary. For example, if the target login
+page requires that the username and password be passed in variables that are not logged by King Phisher (for example
+`login_email` and `secretword`), they can be set in the parameters using the Jinja [do extension][3]. In the following
+example, the target page requires that the username be passed in the `login_email` variable, so the do extension is used
+to copy the value from `username` to `login_email`. Using this, the King Phisher server will record the submitted
+username, and then copy the value to the `login_email` parameter so the target page will function.
+
 ```
 {% do
   request.parameters.update({
+    # copy "username" from this request to "login_name" for the next request
     'login_name': request.parameters['username']
   })
 %}
@@ -116,3 +137,4 @@ The following example requires basic authentication.
 
 [1]: http://king-phisher.readthedocs.org/en/latest/king_phisher/server/pages.html
 [2]: https://github.com/securestate/king-phisher-templates/tree/master/Website_Templates/Training/Phishing_Awareness
+[3]: http://jinja.pocoo.org/docs/2.10/extensions/#expression-statement

@@ -46,10 +46,10 @@ Example HTML form for credential harvesting:
 ```
 
 #### Parameter Aliases
-The King Phisher server is regarding the naming of the credential parameters.
-The following table outlines the various possible aliases. In addition to the
-other possible names that parameters can use, they can be in any configuration
-of lowercase uppercase or title-case.
+The King Phisher server is lenient regarding the naming of the credential
+parameters. The following table outlines the various possible aliases. In
+addition to the other possible names that parameters can use, they can be in any
+configuration of lowercase uppercase or title-case.
 
 | Parameter Name | Other Possible Names             |
 |:---------------|:---------------------------------|

@@ -20,6 +20,8 @@ redirected to the legitimate application after "logging in". Once at the legitim
 if their credentials were correct or presented with the applicable error message as returned by the legitimate login
 page.
 
+![CSRF Login Diagram](https://github.com/securestate/king-phisher/blob/screenshots/csrf-login-diagram.png)
+
 The following example will forward all of the request parameters to the target URL.
 ```
 {{ make_csrf_page('https://test.king-phisher.local/vulnerable/login', request.parameters) }}

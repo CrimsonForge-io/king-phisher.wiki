@@ -5,7 +5,7 @@ From the directory where King Phisher is installed:
 ```shell
 [user@localhost king-phisher]$ git fetch origin
 [user@localhost king-phisher]$ git pull
-[user@localhost king-phisher]$ sudo pip install -r requirements.txt
+[user@localhost king-phisher]$ sudo python3 -m pip install -r requirements.txt
 ```
 
 If everything is up to date, the ```git pull``` command will exit with the message "Already up-to-date." and no further action is required.
@@ -36,7 +36,7 @@ The procedure to checkout the dev branch for the first time is:
 [user@localhost king-phisher]$ git fetch origin
 [user@localhost king-phisher]$ git checkout -b dev origin/dev
 # if installing for the first time run the tools/install.sh script
-[user@localhost king-phisher]$ sudo pip install -r requirements.txt
+[user@localhost king-phisher]$ sudo python3 -m pip install -r requirements.txt
 ```
 
 After the dev branch has been checked out, it can be updated using the same

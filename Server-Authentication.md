@@ -9,7 +9,7 @@ connection to the server for port-forwarding RPC requests. Each RPC request is
 also authenticated using the same credential pair. The server can restrict users
 which are permitted to login to members of a specific group using the
 `authentication.group` configuration setting. By default any valid system user
-is permitted to authenticate, granted they can connect via SSH and forward a 
+is permitted to authenticate, granted they can connect via SSH and forward a
 TCP port to the localhost.
 
 The King Phisher client will automatically select and use an SSH key that is
@@ -24,7 +24,7 @@ key is used to connect via SSH.
 The `ssh_preferred_key` option accepts the following formats:
 
 | Format Type           | Example Value
-|:---------------------:|:-------------
+|:---------------------:|:------------------------------------------------------
 | < OpenSSH 6.8 MD5     | 00:11:22:33:44:55:66:77:88:99:aa:bb:cc:dd:ee:ff
 | >= OpenSSH 6.8 SHA256 | sha256:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 | Specific File*        | file:$HOME/.ssh/id_rsa
@@ -43,22 +43,29 @@ the "file" or "raw" syntaxes (those noted with the asterisk in the above
 table).
 
 ## TOTP Support
-Starting in version 1.0.0 King Phisher supports authenticating users with
+Starting in version 1.0.0, King Phisher supports authenticating users with
 Time-base One Time Passwords that are compatible with popular applications such
-as Google Authenticator. In order to use this feature, users must use the
-`tools/otp_enroll.py` script on the server to set a new TOTP secret. This secret
-must then be entered into the TOTP application the user would like to use. Once
-a TOTP secret is set on the account, the King Phisher client will require it to
-be specified when logging in. A OTP field will be made available after the user
-provides a valid username and password combination. Before enabling TOTP based
-authentication, it is important to **properly set the timezone and system
+as Google Authenticator. In order to use this feature, users must be enrolled on
+the server which involves generating and setting a new TOTP secret. This secret
+must then be entered into the TOTP application the user would like to use.
+
+Once a TOTP secret is set on the account, the King Phisher client will require
+it to be specified when logging in. A OTP field will be made available after the
+user provides a valid username and password combination. Before enabling TOTP
+based authentication, it is important to **properly set the timezone and system
 clock** on the server. If the system clock is in accurate TOTP will not work.
 
 ### TOTP Enrollment
-At this time users must contact the King Phisher server administrator to enroll
-in TOTP authentication. They can not yet self enroll using the client
-application. The following command can be used to enroll a user in TOTP by
-generating a random OTP secret and assigning it to their account.
+To enroll themselves users must either use the TOTP
+[Self-Enrollment Plugin](totp-plugin) or contact the King Phisher server
+administrator to enroll them in TOTP authentication. If a user has lost their
+TOTP secret they will need to request a server administrator to remove it using
+the `tools/otp_enroll.py` script.
+
+#### Server Side TOTP Enrollment
+The following command can be used by a King Phisher server administrator to
+enroll a user in TOTP by generating a random OTP secret and assigning it to
+their account.
 
 `tools/otp_enroll.py -c SERVER_CONFIG_FILE USERNAME set`
 
@@ -66,3 +73,8 @@ The OTP enrollment script will also provide a provisioning URI which can
 optionally be converted to a QR code suitable to be scanned into most
 applications. Converting the URI to a QR code is not supported by King Phisher
 but can be accomplished using available tools.
+
+If a user has lost their TOTP secret, the same script can be used to remove
+their secret.
+
+[totp-plugin]: https://github.com/securestate/king-phisher-plugins/tree/master/client/totp_enrollment

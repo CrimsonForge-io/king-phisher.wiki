@@ -32,4 +32,4 @@
 - [[SMS Phishing|SMS-Phishing]]
 
 [hosted-king-phisher]: https://www.securestate.com/services/phishing-self-service
-[how-to-videos]: https://securestate.wistia.com/projects/laevqz2p29
+[how-to-videos]: https://github.com/securestate/king-phisher/wiki/Videos#how-to-videos

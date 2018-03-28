@@ -44,14 +44,14 @@ Recommended Linux Flavors:
  * King Phisher Client - [Ubuntu GNOME](https://ubuntugnome.org/download/)
 
 ### Install Script Supported Flavors
-| Linux Flavor | Client Support | Server Support |
-|:---------------------|:--------------:|:--------------:|
-| BackBox (4.5-4.9)    | yes            | yes            |
-| CentOS  (7.0-7.9)    | **no**         | yes            |
-| Debian  (8-9)        | yes            | yes            |
-| Fedora  (24-29)      | yes            | yes            |
-| Kali    (rolling)    | yes            | yes            |
-| Ubuntu  (14-17)      | yes            | yes            |
+| Linux Flavor | Version | Client Support | Server Support |
+|:-------------|:--------|:--------------:|:--------------:|
+| BackBox      | 4.5-4.9 | yes            | yes            |
+| CentOS       | 7.0-7.9 | **no**         | yes            |
+| Debian       | 8-9     | yes            | yes            |
+| Fedora       | 24-29   | yes            | yes            |
+| Kali         | rolling | yes            | yes            |
+| Ubuntu       | 14-17   | yes            | yes            |
 
 ## Linux Install Steps
 

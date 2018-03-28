@@ -25,7 +25,6 @@ permission of the targeted organization has been obtained.
  * Integrated Sender Policy Framework (SPF) checks
  * Easy installation without setting up an additional web server
  * Geo location of phishing visitors
- * Docker image for the server
  * Send email with calendar invitations
  * Plugin support for extending both the [[Client|Client-Plugins]] and [[Server|Server-Plugins]]
 

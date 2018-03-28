@@ -25,7 +25,6 @@
 - [[Client Plugins|Client-Plugins]]
 - [[Client UI|Client-UI]]
 - [[Database|Database]]
-- [[Docker|Docker]]
 - [[Sender Policy Framework|Sender-Policy-Framework]]
 - [[Template Files|Templates]]
 - [[Server Plugins|Server-Plugins]]

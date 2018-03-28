@@ -45,13 +45,13 @@ Recommended Linux Flavors:
 
 ### Install Script Supported Flavors
 | Linux Flavor | Client Support | Server Support |
-|:-------------|:--------------:|:--------------:|
-| BackBox      | yes            | yes            |
-| CentOS       | **no**         | yes            |
-| Debian       | yes            | yes            |
-| Fedora       | yes            | yes            |
-| Kali         | yes            | yes            |
-| Ubuntu       | yes            | yes            |
+|:---------------------|:--------------:|:--------------:|
+| BackBox (4.5-4.9)    | yes            | yes            |
+| CentOS  (7.0-7.9)    | **no**         | yes            |
+| Debian  (8-9)        | yes            | yes            |
+| Fedora  (24-29)      | yes            | yes            |
+| Kali    (rolling)    | yes            | yes            |
+| Ubuntu  (14-17)      | yes            | yes            |
 
 ## Linux Install Steps
 

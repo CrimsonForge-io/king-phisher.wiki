@@ -46,12 +46,13 @@ Recommended Linux Flavors:
 ### Install Script Supported Flavors
 | Linux Flavor | Min Version | Client Support | Server Support |
 |:-------------|:------------:|:--------------:|:--------------:|
-| BackBox      | 4.5          | yes            | yes            |
+| BackBox      | 5            | yes            | yes            |
 | CentOS       | 7.0          | **no**         | yes            |
 | Debian       | 8            | yes            | yes            |
 | Fedora       | 24           | yes            | yes            |
 | Kali         | rolling      | yes            | yes            |
-| Ubuntu       | 14           | yes            | yes            |
+| Red Hat      | 7.0          | **no**         | yes            |
+| Ubuntu       | 16.04        | yes            | yes            |
 
 ## Linux Install Steps
 

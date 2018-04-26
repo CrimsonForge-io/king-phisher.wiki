@@ -46,4 +46,13 @@ procedure described in the updating from
 The changes in the beta branch are generally merged into the master branch every
 2 to 6 weeks.
 
+### Switching Back From Beta Testing
+The procedure to switch back to the master branch is:
+```shell
+[user@localhost king-phisher]$ git checkout master
+# at this point the master branch is in use but needs to be updated
+[user@localhost king-phisher]$ git pull
+[user@localhost king-phisher]$ sudo python3 -m pip install -r requirements.txt
+```
+
 [issues]: https://github.com/securestate/king-phisher/issues

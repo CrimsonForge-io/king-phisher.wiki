@@ -29,6 +29,18 @@ To summarize, a complete backup of the "king_phisher" database can be created by
 
     # su postgres -l -c "pg_dump -Fc king_phisher | gzip > king-phisher-database.pgsql.gz"
 
+### Resetting a PostgreSQL User's Password
+To reset the password for a PostgreSQL user, use an `ALTER USER` query from the SQL console. See the [ALTER USER](https://www.postgresql.org/docs/current/static/sql-alteruser.html) SQL command documentation for more information.
+
+```
+postgres@localhost:$ psql
+psql (9.6.8)
+Type "help" for help.
+
+postgres=# ALTER USER king_phisher WITH PASSWORD 'NEWPASSWORD';
+ALTER ROLE
+```
+
 ## SQLite
 Starting in version 0.1.6 SQLite is only supported in a limited capacity. SQLite is fully supported for all King Phisher functions, with the exceptions of automatic database upgrades. If SQLite is being used, then when a new database schema is released for King Phisher, **the old database will be incompatible**. Users will be left with the only option of deleting the old SQLite database file in order to use the newest versions. Because of this, it is highly recommended that users who desire to maintain campaign data over long periods of time use a more full featured DBMS such as PostgreSQL.
 

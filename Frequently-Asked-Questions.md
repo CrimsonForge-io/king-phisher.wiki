@@ -104,7 +104,11 @@ CRITICAL socket error #98 (Address already in use)
 ## How do I generate verbose logging output
 Both the client and the server will log output to the console when started from
 the command line with the "-L DEBUG" flag. When starting the server, it is also
-recommended to specify the "-f" flag to keep the process in the foreground.
+recommended to specify the "-f" flag to keep the process in the foreground. It
+is also important that no other instance of the King Phisher server are running,
+if they are the new instance will fail to start. Stop other instances with
+`sudo systemctl stop king-phisher` before starting a new instance from the
+command line.
 
 Starting the King Phisher server with debugging output:
 `sudo ./KingPhisherServer -f -L DEBUG server_config.yml`

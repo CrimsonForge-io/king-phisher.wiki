@@ -37,3 +37,17 @@ repeated to increment the counter. For example, if Alice and Bob are both sent a
 clicks once while Bob clicks twice, all three visits will be counted. Three visits total will be
 tallied as the landing page was visited three times, however only two unique visits will be counted
 due to one visit being a repeat from Bob.
+
+### The Password Complexity Graph
+The password complexity graph will identify passwords which meet basic
+complexity requirements. These requirements are defined as requiring the
+password be at least 8 characters long and to contain characters from at least 3
+of the following four categories.
+
+* Upper case characters
+* Lower case characters
+* Numbers
+* Special characters
+
+Passwords meeting both of these contraints (length and character types used) are
+considered to be "complex" for the purpose of this graph.

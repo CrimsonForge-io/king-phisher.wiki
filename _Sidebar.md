@@ -30,5 +30,5 @@
 - [[Server Plugins|Server-Plugins]]
 - [[SMS Phishing|SMS-Phishing]]
 
-[hosted-king-phisher]: https://www.securestate.com/services/phishing-self-service
+[hosted-king-phisher]: https://rsmus.com/what-we-do/services/risk-advisory/security-and-privacy/penetration-testing-and-vulnerability-assessment/phishing-self-service.html
 [how-to-videos]: https://github.com/securestate/king-phisher/wiki/Videos#how-to-videos

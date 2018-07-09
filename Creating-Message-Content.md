@@ -43,6 +43,7 @@ the meeting. These settings are made available to message templates through the
 
 Messages sent in this mode will prompt the user to accept them, adding the
 specified event to their calendar. Care should be used in selecting a source
-email address when the "Request RSVP" option is enabled.
+email address when the "Request RSVP" option is enabled since the user will be
+prompted to respond to the request.
 
 [calendar-invite-variable]: https://github.com/securestate/king-phisher/wiki/Templates#message-templates

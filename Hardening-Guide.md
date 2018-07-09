@@ -12,7 +12,7 @@ The client does not require root privileges to run.
     members of this group in order to authenticate to the server
   * `rest_api.enabled: False` (Set by default) Leave the REST API disabled
     unless it is being used
- * Enroll users in TOTP for [[two-factor authentication|Server Authentication]]
+ * Enroll users in TOTP for [[two-factor authentication|Server Authentication#totp-support]]
  * Configure SSH to require key-based authentication
  * Prevent SSH users from running commands by setting their shell to
    `/sbin/nologin`

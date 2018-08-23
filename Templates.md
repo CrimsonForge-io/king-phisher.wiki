@@ -35,10 +35,12 @@ pluralize               | Adjust a singular word to be plural
 singularize             | Adjust a plural word to be singular
 possessive              | Adjust a word to imply possession
 
-Functions               | Parameters        | Description
-------------------------|-------------------|------------
-random_integer          | lower, upper      | Generate a pseudo-random number within the specified range
-parse_user_agent        | user_agent        | Parse a user agent and return a named tuple describing the host
+Function                                    | Description
+--------------------------------------------|------------
+`fetch(url, allow_file=False`               | Fetch text data from the specified URL
+`parse_user_agent(user_agent)`              | Parse a user agent and return a named tuple describing the host
+`password_is_complex(password, min_len=12)` | Check if the specified password meets complexity requirements
+`random_integer(lower, upper)`              | Generate a pseudo-random number within the specified range
 
 ### Time Format Examples
 Print tomorrow's date:

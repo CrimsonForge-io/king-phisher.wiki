@@ -14,7 +14,28 @@ If everything is up to date, the ```git pull``` command will exit with the messa
 For best results, both the client and server should be updated at the same time to ensure RPC API compatibility. If only one is updated, the client may display a dialog that the versions are incompatible if a major change has been introduced. Changes which break version compatibility exist but are not very common.
 
 ## Server Configuration
-After updating the server component, additional settings may be required in the configuration. The current configuration file can be validated using the command ```sudo ./KingPhisherServer --verify-config server_config.yml```. Required options that are missing from the configuration will be listed in the output. Examples of the required options can be found in the template [server configuration](https://github.com/securestate/king-phisher/blob/master/data/server/king_phisher/server_config.yml) file. Edit the existing configuration file to add the missing settings.
+After updating the server component, additional settings may be required in the
+configuration. The current configuration file can be validated using the command
+`sudo ./KingPhisherServer --verify-config server_config.yml`. Required options
+that are missing from the configuration will be listed in the output. Examples
+of the required options can be found in the template [server configuration][1]
+file. Edit the existing configuration file to add the missing settings.
+
+### The GeoIP Database
+The server uses the MaxMind GeoIP database for location lookups. This database
+is not automatically updated and needs to be done manually to ensure that the
+server has the latest and most accurate information. It is recommended to use a
+GeoIP database that is no older than 4 to 8 weeks before running a new campaign.
+
+To update the GeoIP database:
+```shell
+# stop the King Phisher server (if it is running)
+[user@localhost king-phisher]$ sudo systemctl stop king-phisher.service
+# run the server with the `--update-geoip-db` option
+[user@localhost king-phisher]$ sudo ./KingPhisherServer --update-geoip-db server_config.yml
+# restart the server with
+[user@localhost king-phisher]$ sudo systemctl start king-phisher.service
+```
 
 ## Beta Testing
 King Phisher releases it's latest stable versions to the master branch however
@@ -22,7 +43,7 @@ this is done relatively infrequently to ensure stability. Public changes and
 updates are generally staged in the dev branch for a period of testing. Users
 that are interested in beta-testing the latest features, the dev branch 
 should be checked out instead. Any issues found with the dev branch should be
-reported by opening an [issue][issues].
+reported by opening an [issue][2].
 
 Due to the nature of the dev branch being used as a staging area for public
 testing, it is likely to have minor issues. Please be patient as they are
@@ -55,4 +76,5 @@ The procedure to switch back to the master branch is:
 [user@localhost king-phisher]$ sudo python3 -m pip install -r requirements.txt
 ```
 
-[issues]: https://github.com/securestate/king-phisher/issues
+[1]: https://github.com/securestate/king-phisher/blob/master/data/server/king_phisher/server_config.yml
+[2]: https://github.com/securestate/king-phisher/issues

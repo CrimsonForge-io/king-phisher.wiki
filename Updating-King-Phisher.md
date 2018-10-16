@@ -1,19 +1,9 @@
 ## How To Update From Git
 King Phisher uses the git version control system which is also the preferred method for updating. The following example will update users in between stable releases.
 
-***Note*** If everything is up to date, the ```git pull``` command will exit with the message "Already up-to-date." and no further action is required.
+***Note:*** If everything is up to date, the `git pull` command will exit with the message "Already up-to-date." and no further action is required.
 
-### Version 1.11 and below
-
-From the directory where King Phisher is installed:
-```shell
-[user@localhost king-phisher]$ git fetch origin
-[user@localhost king-phisher]$ git pull
-[user@localhost king-phisher]$ sudo python3 -m pip install -r requirements.txt
-```
-
-### Upgrading from version 1.11 to 1.12
-In version 1.12 King Phisher has implemented `pipenv` to create a virtual python environment for King Phisher to run in. These changes require King Phisher to be reinstalled to install new dependency and update the King Phisher Server `systemd` service file.
+### Version 1.12 and up
 
 From the directory where King Phisher is installed:
 ```shell
@@ -22,13 +12,15 @@ From the directory where King Phisher is installed:
 [user@localhost king-phisher]$ sudo tools/install.sh
 ```
 
-### Version 1.12 and up
-After upgrading from 1.11 to 1.12 and you are already running in a `pipenv` for King Phisher.
+Note that the `tools/install.sh` script is necessary to install any new dependencies (both OS and Python packages).
 
+### Version 1.11 and below
+
+From the directory where King Phisher is installed:
 ```shell
 [user@localhost king-phisher]$ git fetch origin
 [user@localhost king-phisher]$ git pull
-[user@localhost king-phisher]$ sudo ./KingPhisher --env-update
+[user@localhost king-phisher]$ sudo python3 -m pip install -r requirements.txt
 ```
 
 ## Version Compatibility

@@ -9,7 +9,7 @@ From the directory where King Phisher is installed:
 ```shell
 [user@localhost king-phisher]$ git fetch origin
 [user@localhost king-phisher]$ git pull
-[user@localhost king-phisher]$ sudo tools/install.sh
+[user@localhost king-phisher]$ sudo tools/install.sh --update
 ```
 
 Note that the `tools/install.sh` script is necessary to install any new dependencies (both OS and Python packages).

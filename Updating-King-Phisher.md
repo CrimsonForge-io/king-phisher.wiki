@@ -14,6 +14,42 @@ From the directory where King Phisher is installed:
 
 Note that the `tools/install.sh` script is necessary to install any new dependencies (both OS and Python packages).
 
+#### Ansible
+The following is an excerpt from an [Ansible][3] playbook which can be used to update a King Phisher installation.
+
+```yaml
+- name: Update king-phisher
+  hosts: king_phisher_servers
+  become: yes
+  become_user: root
+  vars:
+    date_timestamp: "{{ lookup('pipe', 'date +%Y_%m_%d') }}"
+    db_backup_filename: "kp-db-{{ date_timestamp }}.gz"
+  tasks:
+  # skip this if you don't have plugins installed
+  - name: Update the king-phisher-plugins source files
+    git: dest=/opt/king-phisher-plugins force=yes repo=https://github.com/securestate/king-phisher-plugins.git
+
+  - name: Update the king-phisher source files
+    git: dest=/opt/king-phisher force=yes repo=https://github.com/securestate/king-phisher.git version=dev
+    register: git_clone
+
+  - name: Synchronize king-phisher requirements
+    command: /opt/king-phisher/tools/install.sh --update
+    when: git_clone.changed
+
+  - name: Restart the king-phisher service
+    service: name=king-phisher state=restarted
+    when: git_clone.changed
+
+  - name: Backup the king-phisher database
+    become: yes
+    become_user: postgres
+    shell: pg_dump -Fc king_phisher | gzip > /tmp/{{ db_backup_filename }}
+    args:
+      creates: /tmp/{{ db_backup_filename }}
+```
+
 ### Version 1.11 and below
 
 From the directory where King Phisher is installed:

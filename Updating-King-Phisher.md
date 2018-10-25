@@ -3,7 +3,7 @@ King Phisher uses the git version control system which is also the preferred met
 
 ***Note:*** If everything is up to date, the `git pull` command will exit with the message "Already up-to-date." and no further action is required.
 
-### Version 1.12 and up
+### Version 1.12 and above
 
 From the directory where King Phisher is installed:
 ```shell
@@ -105,9 +105,7 @@ The procedure to checkout the dev branch for the first time is:
 ```shell
 [user@localhost king-phisher]$ git fetch origin
 [user@localhost king-phisher]$ git checkout -b dev origin/dev
-# if installing for the first time or going from version <= 1.11 to dev run the tools/install.sh script
-# else run KingPhisher --env-update to update the pipenv
-[user@localhost king-phisher]$ sudo ./KingPhisher --env-update
+# go to steps from "How To Update From Git"
 ```
 
 After the dev branch has been checked out, it can be updated using the same
@@ -123,8 +121,9 @@ The procedure to switch back to the master branch is:
 [user@localhost king-phisher]$ git checkout master
 # at this point the master branch is in use but needs to be updated
 [user@localhost king-phisher]$ git pull
-[user@localhost king-phisher]$ sudo ./KingPhisher --env-update
+# go to steps from "How To Update From Git"
 ```
 
 [1]: https://github.com/securestate/king-phisher/blob/master/data/server/king_phisher/server_config.yml
 [2]: https://github.com/securestate/king-phisher/issues
+[3]: https://www.ansible.com/

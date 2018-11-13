@@ -51,10 +51,11 @@ parameters. The following table outlines the various possible aliases. In
 addition to the other possible names that parameters can use, they can be in any
 configuration of lowercase uppercase or title-case.
 
-| Parameter Name | Other Possible Names             |
-|:---------------|:---------------------------------|
-| `password`     | `password`, `pass`, `p`          |
-| `username`     | `username`, `user`, `u`, `login` |
+| Parameter Name | Other Possible Names                            |
+|:---------------|:------------------------------------------------|
+| `password`     | `password`, `pass`, `p`                         |
+| `username`     | `username`, `user`, `u`, `login`                |
+| `mfa-token`    | `mfa`, `mfa-token`, `otp`, `otp-token`, `token` |
 
 #### Pages For Not Logging Passwords
 Sometimes it's desirable to only know what users submitted their credentials and

@@ -12,15 +12,21 @@ plugin has been copied, open the `Tools > Plugin Manager` window to enable it.
 ![The Plugin Manager Window](https://raw.githubusercontent.com/securestate/king-phisher/screenshots/plugin-manager.png)
 
 Some plugins may have compatibility constraints such as:
- * Minimum version of King Phisher
- * Minimum version of Python
- * System platform (for example, Linux or Windows)
- * Additional Python packages
+   * Minimum version of King Phisher
+   * Minimum version of Python
+   * System platform (for example, Linux or Windows)
+   * Additional Python packages
 
 Plugins which do not have their compatibility requirements met will not be
 able to be used. The specific requirements which are present and missing
 can be seen by clicking the "Compatible:" link within the "Plugin Information"
 section of the manager window.
+
+#### Dependency Installation
+Some plugins require additional Python packages to be installed in order to
+function. These packages must be installed in the King Phisher environment by
+running `pipenv install $package` from within the King Phisher installation
+directory.
 
 ### Writing Plugins
 To get started with writing a plugin, please see the [developer documentation].

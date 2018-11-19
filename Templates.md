@@ -109,39 +109,46 @@ The following variables are available for writing web pages hosted on the King P
 
 Variable Name              | Variable Value
 ----------------------------------|---------------
-client.address                    | The clients IP address
-client.campaign.created*          | The client's campaign's created time stamp
-client.campaign.credential_count* | How many credentials have been received as part of this client's campaign
-client.campaign.expiration*       | The client's campaign's expiration time stamp
-client.campaign.has_expired*      | Whether or not the client's campaign has expired
-client.campaign.id*               | The unique identifier of this client's campaign
-client.campaign.message_count*    | How many messages have been sent as part of this client's campaign
-client.campaign.name*             | The name of the campaign that this client is associated with
-client.campaign.visit_count*      | How many visits have been received as part of this client's campaign
-client.company.name*              | The name of the company associated with the campaign
-client.company.url_email*         | A URL to the company's webmail
-client.company.url_main*          | A URL to the company's main website
-client.company.url_remote_access* | A URL to the company's remote access solution
-client.credential_count*          | The number of credentials this client has submitted
-client.email_address*             | The email address that was targeted
-client.first_name*                | The first name of the user that the message was sent to
-client.last_name*                 | The last name of the user that the message was sent to
-client.is_trained*                | Whether or not the user has been trained
-client.message_id*                | The message_id of the visitor
-client.visit_count*               | The number of landing page visits for the current browser session
-client.visit_id*                  | The unique visit_id of the current visitor
-request.command                   | The HTTP verb of the current request
-request.cookies                   | A dictionary containing the contents of the requests cookies
-request.parameters                | A dictionary containing the requests combined GET & POST parameters
-request.user_agent                | The User-Agent header provided in the request
-server.address                    | The servers IP address
-server.hostname                   | The requested VHOST name
+client.address                        | The clients IP address
+client.campaign.created*              | The client's campaign's created time stamp
+client.campaign.credential_count*     | How many credentials have been received as part of this client's campaign
+client.campaign.expiration*           | The client's campaign's expiration time stamp
+client.campaign.has_expired*          | Whether or not the client's campaign has expired
+client.campaign.id*                   | The unique identifier of this client's campaign
+client.campaign.message_count*        | How many messages have been sent as part of this client's campaign
+client.campaign.name*                 | The name of the campaign that this client is associated with
+client.campaign.visit_count*          | How many visits have been received as part of this client's campaign
+client.company.name*                  | The name of the company associated with the campaign
+client.company.url_email*             | A URL to the company's webmail
+client.company.url_main*              | A URL to the company's main website
+client.company.url_remote_access*     | A URL to the company's remote access solution
+client.credential_count*              | The number of credentials this client has submitted
+client.email_address*                 | The email address that was targeted
+client.first_name*                    | The first name of the user that the message was sent to
+client.last_name*                     | The last name of the user that the message was sent to
+client.is_trained*                    | Whether or not the user has been trained
+client.message_id*                    | The message_id of the visitor
+client.visit_count*                   | The number of landing page visits for the current browser session
+client.visit_id*                      | The unique visit_id of the current visitor
+request.credentials.username**        | The username associated with the credential set this request submitted
+request.credentials.password**        | The password associated with the credential set this request submitted
+request.credentials.mfa_token**       | The mfa_token associated with the credential set this request submitted
+request.credentials.regex_validated** | An indicator of the validation status of the credential set
+request.command                       | The HTTP verb of the current request
+request.cookies                       | A dictionary containing the contents of the requests cookies
+request.parameters                    | A dictionary containing the requests combined GET & POST parameters
+request.user_agent                    | The User-Agent header provided in the request
+server.address                        | The servers IP address
+server.hostname                       | The requested VHOST name
 
-\* Most client variables require a valid identifier. To check if these variables are available, check that ```client.message_id``` is defined with ```{% if client.message_id is defined %}```.
+\* Most client variables require a valid identifier. To check if these variables are available, check that `client.message_id` is defined with `{% if client.message_id is defined %}`.
 
-Pages can also determine if the client is visiting the page for the first time by checking that ```client.visit_count``` is 1.
+\** `request.credentials` is only defined when a `username` parameter is passed
+in the request as would be the case for pages which [[harvest credentials|Creating-Server-Content#pages-for-harvesting-credentials]].
 
-The King Phisher server will also load all variables from the ```server.page_variables``` section of the configuration into the global name space. This allows custom templates to use variables that can be set in the server configuration file.
+Pages can also determine if the client is visiting the page for the first time by checking that `client.visit_count` is 1.
+
+The King Phisher server will also load all variables from the `server.page_variables` section of the configuration into the global name space. This allows custom templates to use variables that can be set in the server configuration file.
 
 
 The following functions are available for creating web pages using the King Phisher server. Additional information and examples can be found on the creating [[Server Pages With Jinja|Server-Pages-With-Jinja]] page.
@@ -155,26 +162,26 @@ Function                                              | Description
 ## Autoescape Extension
 King Phisher enables the Jinja autoescape extension. This will escape characters that are placed in html templates in server pages.
 
-To disable the autoescape extension, place the desired code in a ```{% autoescape false %} {% endautoescape %}``` block.
+To disable the autoescape extension, place the desired code in a `{% autoescape false %} {% endautoescape %}` block.
 
 ## Advanced Template Recipes
 **Create a random order number**
 
-Jinja Code: ```Order number: #{{ random_integer(100,999) }}-{{ random_integer(100,999) }}-{{ random_integer(100000,999999) }}```
+Jinja Code: `Order number: #{{ random_integer(100,999) }}-{{ random_integer(100,999) }}-{{ random_integer(100000,999999) }}`
 
-Example Output: ```Order number: #123-123456-123456```
+Example Output: `Order number: #123-123456-123456`
 
 **Change the domain in an email address**
 
-Jinja Recipe: ```{{ client.email | replace("gmail.com", "yahoo.com") }}```
+Jinja Recipe: `{{ client.email | replace("gmail.com", "yahoo.com") }}`
 
-Example changes ```Alice.Liddle@gmail.com``` to ```Alice.Liddle@yahoo.com```
+Example changes `Alice.Liddle@gmail.com` to `Alice.Liddle@yahoo.com`
 
 **Create a formatted username**
 
-Jinja Recipe: ```DOMAIN\{{ client.first_name | truncate(1, True, '') | lower }}{{ client.last_name | lower }}```
+Jinja Recipe: `DOMAIN\{{ client.first_name | truncate(1, True, '') | lower }}{{ client.last_name | lower }}`
 
-Example Output: ```DOMAIN\aliddle```
+Example Output: `DOMAIN\aliddle`
 
 **Redirect a returning user to a different URL**
 
@@ -189,4 +196,4 @@ Jinja Recipe:
 
 **Link to a user's Gravatar**
 
-Jinja Recipe: ```https://gravatar.com/avatar/{{ sender.email | lower | hash('md5') | encode('hex') | lower }}?s=320```
+Jinja Recipe: `https://gravatar.com/avatar/{{ sender.email | lower | hash('md5') | encode('hex') | lower }}?s=320`

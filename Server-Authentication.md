@@ -42,7 +42,7 @@ and specified by it's fingerprint. They can not be specified using either
 the "file" or "raw" syntaxes (those noted with the asterisk in the above
 table).
 
-## TOTP Support
+### TOTP Support
 Starting in version 1.0.0, King Phisher supports authenticating users with
 Time-base One Time Passwords that are compatible with popular applications such
 as Google Authenticator. In order to use this feature, users must be enrolled on
@@ -55,14 +55,14 @@ user provides a valid username and password combination. Before enabling TOTP
 based authentication, it is important to **properly set the timezone and system
 clock** on the server. If the system clock is in accurate TOTP will not work.
 
-### TOTP Enrollment
+#### TOTP Enrollment
 To enroll themselves users must either use the TOTP
 [Self-Enrollment Plugin](totp-plugin) or contact the King Phisher server
 administrator to enroll them in TOTP authentication. If a user has lost their
 TOTP secret they will need to request a server administrator to remove it using
 the `tools/otp_enroll.py` script.
 
-#### Server Side TOTP Enrollment
+##### Server Side TOTP Enrollment
 The following command can be used by a King Phisher server administrator to
 enroll a user in TOTP by generating a random OTP secret and assigning it to
 their account.
@@ -77,4 +77,12 @@ but can be accomplished using available tools.
 If a user has lost their TOTP secret, the same script can be used to remove
 their secret.
 
+## Database Authentication
+The King Phisher server requires credentials to connect to the database  when
+[PostgreSQL][1] is in use. When using the installation script, a user and 
+password are automatically created for this role. The password is then patched 
+into the server configuration file. Once set, it is generally not necessary for
+users to deal with the database credentials.
+
 [totp-plugin]: https://github.com/securestate/king-phisher-plugins/tree/master/client/totp_enrollment
+[1]: https://github.com/securestate/king-phisher/wiki/Database#postgresql

@@ -83,6 +83,32 @@ Example HTML form for logging only usernames who submit credentials:
 </form>
 ```
 
+#### Validating Submitted Credentials
+Each field of a credential set (username, password, mfa-token) can be validated
+using a regular expression configured on a per-campaign basis. The results of
+which are available both in the Credentials tab of the GUI as well as through
+the `request.credentials.regex_validated` template variable. The template
+variable will have one of the following three values depending on the validation
+results:
+
+* `None` – No validation took place on the credential set. This would be because
+    either there was nothing configured or the configuration was invalid (for
+    example a regular expression was malformed).
+
+* `True` – Validation took place and all fields that were properly configured
+    for validation were present and passed validation.
+
+* `False` – Validation took place and one or more fields were either missing for
+    failed to pass the configured validation checks.
+
+These values can then be used in conditional statements to check the results of
+validation, for example:
+
+* `regex_validated is eq(true)` – True if validation took place and passed.
+* `regex_validated is not eq(false)` – True if validation did not fail (either
+    validation passed or no validation took place).
+* `regex_validated is none` – True if no validation took place. 
+
 ### Pages For Exploitation
 Server pages can also host any javascript including [BeEF hooks][beef-project]
 which can facilitate launching browser based exploits. While javascript can be

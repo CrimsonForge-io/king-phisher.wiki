@@ -156,7 +156,7 @@ The following functions are available for creating web pages using the King Phis
 Function                                              | Description
 ------------------------------------------------------|------------
 `embed_youtube_video(video_id)`                       | Embed a youtube video using the iframe API
-`make_csrf_page(url, params, method='Post')           | Create a page to perform a CSRF attack
+`make_csrf_page(url, params, method='Post')`          | Create a page to perform a CSRF attack
 `make_redirect_page(url, title='Automatic Redirect')` | Create a page that redirects to another URL
 
 ## Autoescape Extension

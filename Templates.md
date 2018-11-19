@@ -107,8 +107,8 @@ Function                                 | Description
 ## Web Page Templates
 The following variables are available for writing web pages hosted on the King Phisher server.
 
-Variable Name              | Variable Value
-----------------------------------|---------------
+Variable Name                         | Variable Value
+--------------------------------------|---------------
 client.address                        | The clients IP address
 client.campaign.created*              | The client's campaign's created time stamp
 client.campaign.credential_count*     | How many credentials have been received as part of this client's campaign
@@ -133,7 +133,7 @@ client.visit_id*                      | The unique visit_id of the current visit
 request.credentials.username**        | The username associated with the credential set this request submitted
 request.credentials.password**        | The password associated with the credential set this request submitted
 request.credentials.mfa_token**       | The mfa_token associated with the credential set this request submitted
-request.credentials.regex_validated** | An indicator of the validation status of the credential set
+request.credentials.regex_validated** | An indicator of the [validation status][1] of the credential set
 request.command                       | The HTTP verb of the current request
 request.cookies                       | A dictionary containing the contents of the requests cookies
 request.parameters                    | A dictionary containing the requests combined GET & POST parameters
@@ -197,3 +197,5 @@ Jinja Recipe:
 **Link to a user's Gravatar**
 
 Jinja Recipe: `https://gravatar.com/avatar/{{ sender.email | lower | hash('md5') | encode('hex') | lower }}?s=320`
+
+[1]: https://github.com/securestate/king-phisher/wiki/Creating-Server-Content#pages-for-harvesting-credentials

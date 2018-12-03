@@ -136,6 +136,7 @@ request.credentials.mfa_token**       | The mfa_token associated with the creden
 request.credentials.regex_validated** | An indicator of the [validation status][1] of the credential set
 request.command                       | The HTTP verb of the current request
 request.cookies                       | A dictionary containing the contents of the requests cookies
+request.headers                       | A dictionary containing the request headers
 request.parameters                    | A dictionary containing the requests combined GET & POST parameters
 request.user_agent                    | The User-Agent header provided in the request
 server.address                        | The servers IP address

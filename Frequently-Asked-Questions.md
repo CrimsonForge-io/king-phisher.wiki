@@ -1,7 +1,7 @@
 ## I'm getting a 404 / error page on the server
 If a 404 / "Page Not Found" message is being shown when a landing page is being
-viewed or tested this is most likely due to either the server's `require_id` or
-`vhost_directories` setting.
+viewed or tested this is most likely either due to the server's `require_id` or
+`vhost_directories` setting, or an error within the template file.
 
 The `require_id` setting is **enabled by default** and prevents users from
 requesting landing pages without a valid id associated with a non-expired
@@ -9,7 +9,7 @@ campaign.
 
 The `vhost_directories` setting is **disabled by default** and changes the web
 root directory to be a subdirectory under the configured `web_root` where the
-subdirectory's name is a server hostname. See the wiki secton on
+subdirectory's name is a server hostname. See the wiki section on
 [Configuring The Web Root](configuring-web-root) for more information.
 
 These issues can be verified by checking the server log for the message "WARNING

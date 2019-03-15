@@ -101,8 +101,11 @@ CRITICAL failed to bind server to address (socket error #98)
 CRITICAL socket error #98 (Address already in use)
 ```
 
-## I get `ImportError: No module named` Error when starting King-Phisher
-If you are getting this issue a python package did not install correctly with pipenv. To reinstall python packaes for King Phisher use `./KingPhisher --env-install` or `./KingPhisherServer server_config.yml --env-install`
+## `ImportError: No module named` Error when starting King-Phisher
+If you are getting this issue a python package did not install correctly with pipenv. To reinstall python packages through `pipenv` for King Phisher use one of the following commands from the `king-phisher` directory:
+* `sudo ./KingPhisher --env-install`
+* `sudo ./KingPhisherServer server_config.yml --env-install`
+* `export PIPENV_VENV_IN_PROJECT=True && pipenv --site-packages install`
 
 ## How do I generate verbose logging output
 Both the client and the server will log output to the console when started from

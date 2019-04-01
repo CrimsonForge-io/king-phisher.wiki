@@ -1,5 +1,5 @@
 The King Phisher server provides Jinja functions to create full HTML pages for common purposes. The full documentation
-for these functions can be found in the [king_phisher.server.pages][1] documentation. These functions can be used to
+for these functions can be found in the [king_phisher.server.template_extras][1] documentation. These functions can be used to
 quickly build a full HTML page by calling a single Jinja function.
 
 ## CSRF Page
@@ -137,6 +137,6 @@ The following example requires basic authentication.
 </html>
 ```
 
-[1]: http://king-phisher.readthedocs.org/en/latest/king_phisher/server/pages.html
+[1]: https://king-phisher.readthedocs.io/en/latest/king_phisher/server/template_extras.html
 [2]: https://github.com/securestate/king-phisher-templates/tree/master/Website_Templates/Training/Phishing_Awareness
 [3]: http://jinja.pocoo.org/docs/2.10/extensions/#expression-statement

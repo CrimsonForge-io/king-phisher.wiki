@@ -6,6 +6,21 @@ Dynamic content is supported through the powerful Jinja2 template engine. For
 more information on writing dynamic HTML pages for use with King Phisher, see
 the [Templates](Templates) wiki page.
 
+## Configuring The Web Root
+The King Phisher server setting `require_id` can be configured to true to only
+serve pages when a resource is requested with a uid that can be associated with
+a campaign. This helps to prevent undesired attention to the landing pages. With
+the `require_id` setting enabled, users will not be able to directly visit a
+landing or view site content without first getting a valid uid (for example by
+clicking a link from a sent email).
+
+Additionally the server setting `vhost_directories` can be enabled to divide the
+web root into sub-directories based on the requested VHOST. This is useful when
+multiple DNS entries are pointing to the same server. For example if a request
+is received with a VHOST of "example.com" and the `web_root` setting is
+configured to "/var/www" then "/var/www/example.com" will be used as the web
+root for the request.
+
 ## Configuring Landing Pages
 Landing pages are HTML pages which are presented to users when they are enticed
 to click a link from a message. The content of these pages can be anything from
@@ -107,7 +122,7 @@ validation, for example:
 * `regex_validated is eq(true)` – True if validation took place and passed.
 * `regex_validated is not eq(false)` – True if validation did not fail (either
     validation passed or no validation took place).
-* `regex_validated is none` – True if no validation took place. 
+* `regex_validated is none` – True if no validation took place.
 
 ### Pages For Exploitation
 Server pages can also host any javascript including [BeEF hooks][beef-project]
@@ -122,7 +137,7 @@ Sometimes it is desirable to present the user visiting a landing page with
 training material to inform them regarding the mistake that they made. During
 these types of campaigns, King Phisher users can prompt phishing targets to
 acknowledge that they have read and understand the training materials. This
-acknowledgement is then presented in the King Phisher client under the "Trained"
+acknowledgment is then presented in the King Phisher client under the "Trained"
 column in the `View Campaign > Messages` tab.
 
 In order for this field to be set, the visitor needs to have a HTML form which
@@ -140,20 +155,58 @@ Example HTML form for acknowledging training:
 </form>
 ```
 
-## Configuring The Web Root
-The King Phisher server setting `require_id` can be configured to true to only
-serve pages when a resource is requested with a uid that can be associated with
-a campaign. This helps to prevent undesired attention to the landing pages. With
-the `require_id` setting enabled, users will not be able to directly visit a
-landing or view site content without first getting a valid uid (for example by
-clicking a link from a sent email).
+## Defining Template Metadata
+*New in version 1.13.0.*
 
-Additionally the server setting `vhost_directories` can be enabled to divide the
-web root into sub-directories based on the requested VHOST. This is useful when
-multiple DNS entries are pointing to the same server. For example if a request
-is received with a VHOST of "example.com" and the `web_root` setting is
-configured to "/var/www" then "/var/www/example.com" will be used as the web
-root for the request.
+Template authors can define metadata for their site to help users understand
+what the template does and how to use it. Metadata for a site template is
+defined in a `.metadata.yml` file which is then placed in the root directory of
+the template.
+
+For example, with VHOSTS disabled and a web root directory of `/var/www`, the
+directory tree may look like:
+
+* `/var/www/.metadata.yml`
+* `/var/www/training.html`
+* `/var/www/email/.metadata.yml`
+* `/var/www/email/login.html`
+* `/var/www/email/logo.png`
+* `/var/www/email/welcome.html`
+
+In the example directory tree, two templates are available, one single page
+template (`trainging.html`) in the web root, and a more complicated multi-page
+template in `email/`. Each of these need a `.metadata.yml` file to be defined to
+provide the necessary information to the client so their content may be
+selected.
+
+### Template Metadata Schema
+The metadata file contains various keys with their associated values in the YAML
+format.
+
+| Key           | Type     | Value                                                                   |
+| ------------- | -------- | ----------------------------------------------------------------------- |
+| `authors`     | [String] | A list containing each of the author names.                             |
+| `classifiers` | [String] | A list of string [classifiers][1] for describing functionality.         |
+| `description` | String   | A text description for the template, containing any notes for the user. |
+| `homepage`    | String   | A URL for the homepage where the template originated.                   |
+| `pages`       | [String] | A list of relative paths suitable for use as landing pages.             |
+| `title`       | String   | The template's title.                                                   |
+| `version`     | String   | The version of the template data.                                       |
+
+#### Page Paths
+Pages defined in the metadata will be used by the client to suggest URLs for
+landing pages. These pages should be defined as paths, relative to the location
+of the metadata file. This is to permit an entire template directory (such as
+`email/` in the above example) to be relocated without the metadata needing to
+be updated.
+
+The pages for the example email site template would look like:
+```yaml
+pages:
+  - login.html
+  - welcome.html
+```
 
 [beef-project]: https://github.com/beefproject/beef
 [templates-repo]: https://github.com/securestate/king-phisher-templates/tree/master/Website_Templates
+[1]: https://king-phisher.readthedocs.io/en/latest/development/classifiers.html

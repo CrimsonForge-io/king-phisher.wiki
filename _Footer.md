@@ -4,4 +4,4 @@
 [Technical Docs](http://king-phisher.readthedocs.io/en/latest/) *|*
 [IRC](http://webchat.freenode.net/?channels=%23king-phisher) *|*
 [Slack](https://king-phisher-slackin.herokuapp.com/) *|*
-Copyright &copy; 2013-2018 SecureState LLC
+Copyright &copy; 2013-2019 SecureState LLC

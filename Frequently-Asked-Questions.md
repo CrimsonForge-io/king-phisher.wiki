@@ -33,11 +33,11 @@ take affect.**
 ## What are the default credentials
 There are no default credentials for King Phisher. The credentials that the
 client UI prompts for are the credentials to an account on the King Phisher
-server. This account must have the necessary privileges to  use SSH and
-forward TCP ports. For example, if the King Phisher server is running on Kali,
-the default credentials would be the same as those of Kali (root / toor). For
-more information see, the page on
-[[Server Authentication|Server-Authentication]].
+server. Use an account that you would use to SSH into the server. This account
+must have the necessary privileges to  use SSH and forward TCP ports. For
+example, if the King Phisher server is running on Kali, the default credentials
+would be the same as those of Kali (root / toor). For more information see, the
+page on [[Server Authentication|Server-Authentication]].
 
 ## King Phisher Client Fails To Connect
 The King Phisher client will fail to connect to the server with a common error

@@ -21,6 +21,18 @@ is received with a VHOST of "example.com" and the `web_root` setting is
 configured to "/var/www" then "/var/www/example.com" will be used as the web
 root for the request.
 
+### File Permissions
+The King Phisher server user (either `root` or the user specified in the server
+configuration's `server.setuid_username` field) must be able to read the files
+in the webroot. Typically, on Linux new files are readable by the everyone group
+and by extension the King Phisher server user, however to explicitly provide
+permission to the King Phisher server user, it's recommended to create a group.
+The King Phisher server user and regular users should be members of this group.
+In a multi user environment, the `setgid` bit can be used in conjunction with
+setting the owner of the webroot to the King Phisher group. This will ensure
+that new directories in the webroot are owned by the King Phisher group and that
+the members of the group retain access to make changes.
+
 ## Configuring Landing Pages
 Landing pages are HTML pages which are presented to users when they are enticed
 to click a link from a message. The content of these pages can be anything from

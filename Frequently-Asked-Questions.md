@@ -120,4 +120,7 @@ command line.
 Starting the King Phisher server with debugging output:
 `sudo ./KingPhisherServer -f -L DEBUG server_config.yml`
 
+Starting the King Phisher client with debugging output:
+`./KingPhisher -L DEBUG`
+
 [configuring-web-root]: https://github.com/securestate/king-phisher/wiki/Creating-Server-Content#configuring-the-web-root

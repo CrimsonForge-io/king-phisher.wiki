@@ -139,8 +139,9 @@ request.cookies                       | A dictionary containing the contents of 
 request.headers                       | A dictionary containing the request headers
 request.parameters                    | A dictionary containing the requests combined GET & POST parameters
 request.user_agent                    | The User-Agent header provided in the request
-server.address                        | The servers IP address
+server.address                        | The server's IP address that the request was sent to
 server.hostname                       | The requested VHOST name
+server.port                           | The server's port number that the request was sent to
 
 \* Most client variables require a valid identifier. To check if these variables are available, check that `client.message_id` is defined with `{% if client.message_id is defined %}`.
 

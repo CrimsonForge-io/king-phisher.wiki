@@ -100,9 +100,9 @@ uid                        | The unique tracking identifier (this is the same as
 
 The following functions are available for creating emails using the King Phisher client.
 
-Function                                 | Description
------------------------------------------|------------
-`inline_image(image_path, *style=None*)` | Embed an image into the message.
+Function                                             | Description
+-----------------------------------------------------|------------
+`inline_image(image_path, *style=None*, *alt=None*)` | Embed an image into the message.
 
 ## Web Page Templates
 The following variables are available for writing web pages hosted on the King Phisher server.

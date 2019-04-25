@@ -1,7 +1,7 @@
 ## How To Update From Git
 King Phisher uses the git version control system which is also the preferred method for updating. The following example will update users in between stable releases.
 
-***Note:*** If everything is up to date, the `git pull` command will exit with the message "Already up-to-date." and no further action is required.
+**Note:** If everything is up to date, the `git pull` command will exit with the message "Already up-to-date." and no further action is required.
 
 ### Version 1.12 and above
 

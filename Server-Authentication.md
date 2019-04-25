@@ -2,7 +2,7 @@ This resource describes how King Phisher users authenticate to the server in
 order to use the provided RPC interface.
 
 ## User Authentication
-The King Phisher server utilizes PAM to authenticate it's users. Users that wish
+The King Phisher server utilizes PAM to authenticate its users. Users that wish
 to log into the server must have a valid system account with a non-empty
 password. The client uses the credentials that are provided to it to open an SSH
 connection to the server for port-forwarding RPC requests. Each RPC request is
@@ -12,13 +12,13 @@ which are permitted to login to members of a specific group using the
 is permitted to authenticate, granted they can connect via SSH and forward a
 TCP port to the localhost.
 
-In order to use an automatically selected SSH Key, the SSH agent or key management program such as Seahorse needs to be running. In addition if there is multiple SSH keys being used on the system, the key must be explicitly defined in the configuration file.
-***NOTE*** Kali Linux does not have ssh-agent or a key management program running by default and will need to be started and key added prior to starting King Phisher.
-
 The King Phisher client will automatically select and use an SSH key that is
-available from the users environment via ssh-agent. If the user has multiple SSH
-keys then one can be specified in the `~/.config/king_phisher/config.json` file
-under the `ssh_preferred_key` setting. **Only DSA and RSA OpenSSH-style keys are
+available from the users environment via ssh-agent. In order to do this, the
+ssh-agent must be running and be configured with at least one key. **NOTE:**
+Kali Linux does not have the ssh-agent running by default and it will need to be
+started prior to starting King Phisher. If the user has multiple SSH keys then
+one can be specified in the `~/.config/king_phisher/config.json` file under the
+`ssh_preferred_key` setting. **Only DSA and RSA OpenSSH-style keys are
 supported**, such as those created with the `ssh-keygen` utility. Using an SSH
 key does not remove the requirement for a password. In order to authenticate to
 the server process, a password must be specified regardless of whether or not a

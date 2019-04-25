@@ -16,13 +16,15 @@ The King Phisher client will automatically select and use an SSH key that is
 available from the users environment via ssh-agent. In order to do this, the
 ssh-agent must be running and be configured with at least one key. **NOTE:**
 Kali Linux does not have the ssh-agent running by default and it will need to be
-started prior to starting King Phisher. If the user has multiple SSH keys then
-one can be specified in the `~/.config/king_phisher/config.json` file under the
-`ssh_preferred_key` setting. **Only DSA and RSA OpenSSH-style keys are
-supported**, such as those created with the `ssh-keygen` utility. Using an SSH
-key does not remove the requirement for a password. In order to authenticate to
-the server process, a password must be specified regardless of whether or not a
-key is used to connect via SSH.
+started either explicitly by the user or through a key management program such
+as Seahorse prior to starting King Phisher.
+
+If the user has multiple SSH keys then one can be specified in the
+`~/.config/king_phisher/config.json` file under the `ssh_preferred_key` setting.
+**Only DSA and RSA OpenSSH-style keys are supported**, such as those created
+with the `ssh-keygen` utility. Using an SSH key does not remove the requirement
+for a password. In order to authenticate to the server process, a password must
+be specified regardless of whether or not a key is used to connect via SSH.
 
 The `ssh_preferred_key` option accepts the following formats:
 

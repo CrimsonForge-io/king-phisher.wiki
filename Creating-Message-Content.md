@@ -1,3 +1,21 @@
+## Tracking Links
+Possibly the most important [Jinja Variable][jinja-vars] to include when 
+creating message content is the `url.webserver` which is a link containing the
+message's unique identifier. This ID value is required to track incoming web
+requests and associate them with a sent message and by extension, a campaign.
+
+Without this value, the King Phisher server can not track any information
+leading to empty visit and credential tables. This Jinja variable is most often
+included as part of an HTML link using the standard `a` tag with an `href`
+attribute.
+
+For example, the following HTML tag would create a link to the configured Target
+URL containing a unique link rendered as "Click me!" in the HTML.
+
+```html
+<a href="{{ url.webserver }}">Click me!</a>
+```
+
 ## Dynamic Subjects
 The subject line used for messages is also treated as a template just like the
 message body is. This can be used to render dynamic subject lines for each

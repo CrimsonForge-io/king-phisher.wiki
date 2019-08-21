@@ -123,7 +123,7 @@ Additionally, the `certbot` utility must create a directory within the webroot.
 To avoid permission issues, use a group and the `setgid` bit on the webroot as
 outlined in the [File Permissions][2] section of the wiki. This will ensure that
 the default permissions for new directories retain access for the King Phisher
-server to create this directory.
+server.
 
 [1]: https://letsencrypt.readthedocs.io/en/latest/using.html
 [2]: https://github.com/securestate/king-phisher/wiki/Creating-Server-Content#file-permissions

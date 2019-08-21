@@ -24,14 +24,27 @@ root for the request.
 ### File Permissions
 The King Phisher server user (either `root` or the user specified in the server
 configuration's `server.setuid_username` field) must be able to read the files
-in the webroot. Typically, on Linux new files are readable by the everyone group
-and by extension the King Phisher server user, however to explicitly provide
+in the webroot. Typically on Linux, new files are readable by the everyone group
+and by extension the King Phisher server user. However, to explicitly provide
 permission to the King Phisher server user, it's recommended to create a group.
 The King Phisher server user and regular users should be members of this group.
+
 In a multi user environment, the `setgid` bit can be used in conjunction with
 setting the owner of the webroot to the King Phisher group. This will ensure
 that new directories in the webroot are owned by the King Phisher group and that
 the members of the group retain access to make changes.
+
+To set the webroot permissions (using "KP" as the King Phisher group and
+`/var/www` as the webroot):
+
+```
+# Set the group to "KP"
+chown :KP /var/www
+# Set setgid bit and the permissions to allow the KP group read write and execute access
+chmod 2775 /var/www
+# Set the default directory permissions to be 775
+setfacl -R -d -m u::rwx -m g::rwx -m o::r-x /var/www/
+```
 
 ## Configuring Landing Pages
 Landing pages are HTML pages which are presented to users when they are enticed

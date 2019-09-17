@@ -43,7 +43,10 @@ for individual hostnames. This leverages SSL's Server Name Indicator (SNI)
 extension. This feature requires Python 2.7.9 / 3.4 or newer and for Python to
 have been compiled with SNI support. Python's SNI support can be checked by
 running the command:
-`python3 -c "import ssl; print('Has SNI support: ' + ('Yes' if getattr('ssl', 'HAS_SNI', False) else 'No'))"`
+
+```bash
+import ssl; print('Has SNI support: ' + repr(getattr(ssl, 'HAS_SNI', False)))
+```
 
 To specify additional certificates for hostnames, add an entry into the
 `ssl_hosts` server section. This list takes entries with at least a `host` and

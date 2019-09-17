@@ -45,7 +45,7 @@ have been compiled with SNI support. Python's SNI support can be checked by
 running the command:
 
 ```bash
-import ssl; print('Has SNI support: ' + repr(getattr(ssl, 'HAS_SNI', False)))
+python3 -c "import ssl; print('Has SNI support: ' + repr(getattr(ssl, 'HAS_SNI', False)))"
 ```
 
 To specify additional certificates for hostnames, add an entry into the

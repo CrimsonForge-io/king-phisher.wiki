@@ -79,6 +79,9 @@ enabled:
 * The `letsencrypt` section of the server configuration file must be specified.
 * The `certbot` utility must be installed, functional and either in the PATH or
   defined in the `letsencrypt.cerbot_path` setting.
+    * **NOTICE:** The `certbot` utility must be run at least one time from the
+      command line to allow it to prompt the user for configuration and to agree
+      to a series of prompts.
 * The server's version of Python must support SNI.
 * At least one default certificate must be defined in the server's configuration
   file to enabled SSL.

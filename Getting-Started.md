@@ -16,7 +16,7 @@ authenticate with SSH keys.
 ### Database
 The server needs to be configured with a database connection which is used to
 store campaign information. Starting in version 0.1.6, postgresql is the
-recommended backend. See the [[Database Wiki Page|Database]] for more
+recommended backend. See the [Database Wiki Page](Database) for more
 details.
 
 ## SMTP Server
@@ -24,7 +24,7 @@ In order for the King Phisher client to send emails it needs to be configured
 with an SMTP server. This SMTP server is often either an open relay that the
 client can connect to or another SMTP server that is can forward messages which
 typically requires the user to authenticate. See the
-[Public SMTP Servers][Public-SMTP-Servers] page for connections configuration
+[Public SMTP Servers](Public-SMTP-Servers) page for connections configuration
 details for common public SMTP servers. If an SMTP server requires
 authentication, then the Username field within the SMTP tab under
 `Edit > Preferences` needs to be specified. When the sending operation starts,

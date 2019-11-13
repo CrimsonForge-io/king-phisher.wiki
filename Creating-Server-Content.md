@@ -97,6 +97,16 @@ configuration of lowercase uppercase or title-case.
 | `username`     | `username`, `user`, `u`, `login`                |
 | `mfa-token`    | `mfa`, `mfa-token`, `otp`, `otp-token`, `token` |
 
+#### Using Basic Auth
+Instead of using form based authentication and collecting credentials that are
+submitted, the King Phisher server can prompt for users to authenticate to it
+using Basic access authentication. To do this, set the template variable
+`require_basic_auth` to `True`. This will prompt visitors to this page to
+authenticate to the King Phisher server, and the credentials will be stored in
+the database in the same manner as if they had been submitted via the previously
+described form-based authentication. See [Requiring Basic Authentication][2] for
+more details.
+
 #### Pages For Not Logging Passwords
 Sometimes it's desirable to only know what users submitted their credentials and
 not actually log and store them on the King Phisher server. HTML forms for
@@ -235,3 +245,4 @@ pages:
 [beef-project]: https://github.com/beefproject/beef
 [templates-repo]: https://github.com/securestate/king-phisher-templates/tree/master/Website_Templates
 [1]: https://king-phisher.readthedocs.io/en/latest/development/classifiers.html
+[2]: https://github.com/securestate/king-phisher/wiki/Server-Pages-With-Jinja#requiring-basic-authentication
